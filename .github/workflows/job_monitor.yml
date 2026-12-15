@@ -1,0 +1,62 @@
+name: Job Monitor
+
+on:
+  schedule:
+    # Every hour at minute 17 (GitHub delays or drops runs that start exactly on the hour).
+    # Free-minute math for a PRIVATE repo: 24 runs x 31 days = 744 runs/month. Each run is kept
+    # under 2 billed minutes (the script stops itself after RUN_BUDGET_SECONDS), so a month uses
+    # at most ~1,490 of the 2,000 free minutes. Public repos don't use minutes at all.
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      budget_seconds:
+        description: "Time budget in seconds. Use 900 once after setup to warm up all companies."
+        required: false
+        default: "75"
+
+permissions:
+  contents: write
+
+# Never let two runs overlap (avoids duplicate alerts and push conflicts)
+concurrency:
+  group: job-monitor
+  cancel-in-progress: false
+
+jobs:
+  check-jobs:
+    runs-on: ubuntu-latest
+    # Hard stop so a stuck run can never burn minutes: 4 for hourly runs, 20 for a manual warm-up.
+    timeout-minutes: ${{ github.event_name == 'workflow_dispatch' && 20 || 4 }}
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install --disable-pip-version-check -q -r requirements.txt
+
+      - name: Run monitor
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RUN_BUDGET_SECONDS: ${{ inputs.budget_seconds || '75' }}
+        run: python monitor.py
+
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add seen_jobs.json
+          git diff --staged --quiet && exit 0
+          git commit -q -m "Update seen jobs [skip ci]"
+          # Rebase onto anything you pushed in the meantime, then push (3 tries).
+          for i in 1 2 3; do
+            git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q && exit 0
+            sleep 5
+          done
+          exit 1

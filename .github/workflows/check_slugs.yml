@@ -1,0 +1,21 @@
+name: Check Job Slugs
+
+# Manual only: checks every company in monitor.py and tries the CANDIDATES in check_slugs.py.
+# The report appears on the run's Summary page.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install --disable-pip-version-check -q -r requirements.txt
+      - run: python check_slugs.py

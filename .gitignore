@@ -1,0 +1,7 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+seen_jobs.json.tmp
+matching_jobs.csv
+matches.csv
