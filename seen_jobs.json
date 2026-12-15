@@ -166,6 +166,10 @@
   "sr:BoschGroup:744000166829988": "2026-12-15",
   "sr:BoschGroup:744000166936350": "2026-12-15",
   "sr:BoschGroup:744000166937879": "2026-12-15",
+  "sr:BoschGroup:744000167086098": "2026-12-15",
+  "sr:BoschGroup:744000167093763": "2026-12-15",
+  "sr:BoschGroup:744000167094298": "2026-12-15",
+  "sr:BoschGroup:744000167094478": "2026-12-15",
   "sr:Experian:744000161237189": "2026-12-15",
   "sr:Experian:744000164364395": "2026-12-15",
   "sr:NielsenIQ:744000162730608": "2026-12-15",
@@ -204,7 +208,96 @@
   "sr:ixigo:744000156277867": "2026-12-15",
   "sr:ixigo:744000166373859": "2026-12-15",
   "sr:unacademy:743999672726735": "2026-12-15",
-  "sr:wise:744000155771274": "2026-12-15"
+  "sr:wise:744000155771274": "2026-12-15",
+  "wd:salesforce:": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore---Remote/Customer-Success-Manager--Manager_JR363721": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Business-Development-Representative_JR351752": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Business-Development-Representative_JR362074": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Customer-Success-Manager--Informatica---ETL-implementation-_JR364032": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Director---AI-and-Innovation-Lab_JR372189": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Director---Technical-Consulting----Salesforce-Financial-Services-Cloud--_JR343709-1": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Director--Strategy---Programs_JR368053": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Director--Technical-Consulting---FSC-Cloud-and--Financial-Services_JR371259": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Director--Technical-Consulting--AI---Data_JR372173": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Director--Technical-Consulting--Salesforce-Field-Service-Data-Cloud-_JR356454": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Manager--Technical-Consulting--Slack_JR363642": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Manager--Technical-Consulting_JR359325": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Manager-Senior-Manager---Technical-Consulting--Revenue-Cloud-Comms-Cloud-exp-_JR372187": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Manager-Technical-Consulting--Salesforce-Financial-Services-_JR372339": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Salesforce-DevOps---Technical-Architect_JR353962": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Salesforce-Health-Cloud---Manager---Senior-Manager_JR372194": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Salesforce-Senior-Technical-Consultant--SF-B2B-Commerce-Cloud-exp-mandatory-_JR368748": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Salesforce-Technical-Architect----Life-Sciences-Industry-exp-mandate-_JR336963": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Salesforce-Technical-Architect---Consumer-Goods_JR372181": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Salesforce-Technical-Architect--Consumer-goods--REX-or-TPM-or-CG-Cloud-exp-mandatory-_JR327810": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Salesforce-Technical-Architect--FSC-Cloud-exp-mandatory-_JR372183": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Salesforce-Technical-Architect--Revenue-Cloud-Or-Salesforce-CPQ-_JR327393": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Senior-Manager--Technical-Consulting--Telecom-Comms-domain--Salesforce-Technical-Architect-exp-mandatory-_JR359305": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Senior-Salesforce-Developer-Consultant--Health-Cloud-_JR370474": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Senior-Salesforce-Technical-Architect---Life-Sciences_JR355019": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Senior-Technical-Architect--Revenue-CPQ-_JR362399": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Senior-Technical-Consultant---Loyalty-Cloud_JR368509-1": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Senior-Technical-Consultant---Revenue-Cloud----Consumer-Goods--Open-_JR361950": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Senior-Technical-Consultant---Revenue-Fins-Communications-Health-Cloud_JR368019": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Senior-Technical-Consultant---Salesforce-Health-Cloud---Healthcare-Domain-Experience-Mandatory_JR369943-1": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Senior-Technical-Consultant---Salesforce-Revenue-Cloud---CPQ-Experience-Mandatory_JR370076": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Solution-Architect---Slack-exp-mandatory_JR367014": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Solution-Builder--Technical-Builder----BLR_JR371417": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Strategic-Builder_JR362385-1": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Technical-Architect---Slack-Exp-mandatory_JR367012": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Territory-Account-Executive---IT-ITES_JR342430": "2026-12-15",
+  "wd:salesforce:/job/India---Gurgaon/Account-Executive---Public-Sector_JR368339": "2026-12-15",
+  "wd:salesforce:/job/India---Gurgaon/Director--Solutions-Builder--Builder-Portfolio-Leader-_JR366109": "2026-12-15",
+  "wd:salesforce:/job/India---Gurgaon/Senior-Salesforce-Technical-Architect_JR369704": "2026-12-15",
+  "wd:salesforce:/job/India---Gurgaon/Solution-Builder--Strategic-Builder-_JR371415": "2026-12-15",
+  "wd:salesforce:/job/India---Gurgaon/Solution-Builder--Technical-Builder----MUM_JR371414": "2026-12-15",
+  "wd:salesforce:/job/India---Gurgaon/Solution-Builder--Technical-Builder-_JR371416": "2026-12-15",
+  "wd:salesforce:/job/India---Gurgaon/Territory-Account-Executive---Travel--Transportation---Hospitality_JR371844": "2026-12-15",
+  "wd:salesforce:/job/India---Gurgaon/Territory-Account-Executive_JR368335": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Agentforce-Technical-Architect--Salesforce-exp-is-a-must-_JR369900": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Customer-Success-Manager--Marketing-Cloud_JR358525-1": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Customer-Success-Manager--Salesforce-Commerce-Cloud---Demandware-exp-mandatory-_JR331777": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Customer-Success-Manager--Salesforce-technical-exp-mandatory-_JR323967": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Director--Delivery-Management_JR340412": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Director--Technical-Consulting---Salesforce-Principal-Architect--Consumer-Goods-Domain-_JR371761": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Director--Technical-Consulting_JR340414": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Manager--Technical-Consulting--Salesforce-Lifesciences-exp-mandatory-_JR361157": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/SFMC-Salesforce-Marketing-Cloud-Technical-Architect_JR328379": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Salesforce-Senior-Technical-Architect--CTA-Aspirants-_JR347031": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Salesforce-Senior-Technical-Architect--Technical-Architect_JR342766": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Salesforce-Senior-Technical-Manager_JR327146": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Salesforce-Success-Architect---AMER-Shifts--Salesforce-Exp-is-mandatory-_JR355094": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Salesforce-Technical-Architect---B2B-Commerce_JR369342": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Salesforce-Technical-Architect--Automotive-Cloud_JR367834": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Salesforce-Technical-Architect-Healthcare-Domain--SF-Tech-Arch-exp-mandatory-_JR368458": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Salesforce-Technical-Architect_JR355716": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Salesforce-Technical-Architect_JR369742": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Salesforce-Technical-Consultant---Life-Sciences_JR358505": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Salesforce-Technical-Manager_JR334118": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Senior-Manager--Technical-Consulting---Consumer-goods_JR371760": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Senior-Salesforce-Solution-Architect---Lifesciences_JR354108": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Senior-Technical-Consultant--Migration-Revenue-Cloud-Marketing-Cloud_JR360365": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Senior-Technical-Consultant_JR347355": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Senior-Technical-Consultant_JR362083": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Social-Experience-Analyst_JR367933": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Success-Architect-Service-FY27-Q3-5_JR352696": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Systems-Engineer---Workday---Finance-ERP_JR363887": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Technical-Architect---Communication-Cloud_JR372195": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Technical-Architect---Tableau-Next_JR351729": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Technical-Writer--Critical-Incident-Communications_JR352053": "2026-12-15",
+  "wd:salesforce:/job/India---Mumbai/Account-Executive_JR350379": "2026-12-15",
+  "wd:salesforce:/job/India---Mumbai/Agentforce-and-Data360-Consumption-Lead_JR367548": "2026-12-15",
+  "wd:salesforce:/job/India---Mumbai/Cloud-Account-Executive---Marketing-cloud--BFSI_JR369762": "2026-12-15",
+  "wd:salesforce:/job/India---Mumbai/Customer-Success-Manager--Marketing-cloud_JR353553": "2026-12-15",
+  "wd:salesforce:/job/India---Mumbai/Distinguished--Enterprise-Architect_JR369875": "2026-12-15",
+  "wd:salesforce:/job/India---Mumbai/Named-Account-Executive---Automotive-Industry_JR355536": "2026-12-15",
+  "wd:salesforce:/job/India---Mumbai/Named-Account-Executive---Public-Sector_JR368147": "2026-12-15",
+  "wd:salesforce:/job/India---Mumbai/Principal--Account-SE---IT-ITES_JR344881": "2026-12-15",
+  "wd:salesforce:/job/India---Mumbai/Solution-Builder--Strategic-Builder--MUM_JR371412": "2026-12-15",
+  "wd:salesforce:/job/India---Pune/Mulesoft-Technical-Manager_JR327156": "2026-12-15"
  },
  "backlog": {},
  "queue": [
@@ -261,115 +354,6 @@
    "score": 4
   },
   {
-   "id": "as:sarvam:0371342b-5cb8-487b-9310-4d0eb5b37f47",
-   "company": "Sarvam AI",
-   "title": "Software Development Engineer 2, Model API Platform",
-   "location": "Bengaluru",
-   "url": "https://jobs.ashbyhq.com/sarvam/0371342b-5cb8-487b-9310-4d0eb5b37f47",
-   "date": "2026-10-13",
-   "family": "Software Engineer",
-   "queued": "2026-12-15",
-   "exp": "not specified",
-   "stack": [
-    "Go"
-   ],
-   "skills": [
-    "Kubernetes",
-    "PostgreSQL",
-    "Redis",
-    "CI/CD",
-    "Payments / Fintech",
-    "LLM / RAG"
-   ],
-   "score": 9
-  },
-  {
-   "id": "as:sarvam:1dd07b8b-0c0b-422a-8ff4-c99bdc5add68",
-   "company": "Sarvam AI",
-   "title": "Software Development Engineer 3, Infrastructure Security (DevSecOps)",
-   "location": "Bengaluru",
-   "url": "https://jobs.ashbyhq.com/sarvam/1dd07b8b-0c0b-422a-8ff4-c99bdc5add68",
-   "date": "2026-10-26",
-   "family": "Software Engineer",
-   "queued": "2026-12-15",
-   "exp": "not specified",
-   "stack": [
-    "Go"
-   ],
-   "skills": [
-    "Kubernetes",
-    "AWS",
-    "CI/CD",
-    "GitOps / Argo CD",
-    "Payments / Fintech",
-    "LLM / RAG"
-   ],
-   "score": 9
-  },
-  {
-   "id": "as:sarvam:fd9ca9f7-c546-4264-acc6-ee4e58c0e693",
-   "company": "Sarvam AI",
-   "title": "Software Development Engineer 2, API Platform",
-   "location": "Bengaluru",
-   "url": "https://jobs.ashbyhq.com/sarvam/fd9ca9f7-c546-4264-acc6-ee4e58c0e693",
-   "date": "2026-10-29",
-   "family": "Software Engineer",
-   "queued": "2026-12-15",
-   "exp": "not specified",
-   "stack": [
-    "Go"
-   ],
-   "skills": [
-    "Kubernetes",
-    "PostgreSQL",
-    "Redis",
-    "LLM / RAG"
-   ],
-   "score": 7
-  },
-  {
-   "id": "as:sarvam:98a3eeee-68b8-4555-bdc6-3dd683980343",
-   "company": "Sarvam AI",
-   "title": "Software Development Engineer 3, Data Infrastructure",
-   "location": "Bengaluru",
-   "url": "https://jobs.ashbyhq.com/sarvam/98a3eeee-68b8-4555-bdc6-3dd683980343",
-   "date": "2026-11-11",
-   "family": "Software Engineer",
-   "queued": "2026-12-15",
-   "exp": "2-5 years",
-   "stack": [
-    "Go"
-   ],
-   "skills": [
-    "Kubernetes",
-    "AWS",
-    "Kafka",
-    "Helm",
-    "LLM / RAG"
-   ],
-   "score": 8
-  },
-  {
-   "id": "as:supa:2469490c-2025-4f67-8bc1-f75dbf75be68",
-   "company": "Supa",
-   "title": "Product Engineer (Bangalore)",
-   "location": "Bangalore",
-   "url": "https://jobs.ashbyhq.com/supa/2469490c-2025-4f67-8bc1-f75dbf75be68",
-   "date": "2026-06-22",
-   "family": "Software Engineer",
-   "queued": "2026-12-15",
-   "exp": "not specified",
-   "stack": [
-    "React",
-    "TypeScript"
-   ],
-   "skills": [
-    "PostgreSQL",
-    "LLM / RAG"
-   ],
-   "score": 8
-  },
-  {
    "id": "as:signoz:d8fd6b52-8499-4dad-9903-f231e39c996d",
    "company": "SigNoz",
    "title": "Sr Backend Engineer - AI",
@@ -402,27 +386,6 @@
    "stack": [],
    "skills": [],
    "score": 0
-  },
-  {
-   "id": "lv:fampay:9b8d4eaa-cd29-4aec-8dcc-a33fd78d5657",
-   "company": "FamPay",
-   "title": "SDE 2 Infra",
-   "location": "Bengaluru",
-   "url": "https://jobs.lever.co/fampay/9b8d4eaa-cd29-4aec-8dcc-a33fd78d5657",
-   "date": "2026-10-01",
-   "family": "Software Engineer",
-   "queued": "2026-12-15",
-   "exp": "not specified",
-   "stack": [
-    "Go"
-   ],
-   "skills": [
-    "Kubernetes",
-    "CI/CD",
-    "GitOps / Argo CD",
-    "Payments / Fintech"
-   ],
-   "score": 7
   },
   {
    "id": "lv:hevodata:4eccaf98-ba19-42ea-b040-e0976d4dadfe",
@@ -473,74 +436,6 @@
    ],
    "skills": [],
    "score": 3
-  },
-  {
-   "id": "lv:zeta:4dfd3df1-9520-4e20-9b9b-3a1fa80ad323",
-   "company": "Zeta",
-   "title": "Site Reliability Engineer II",
-   "location": "Hyderabad",
-   "url": "https://jobs.lever.co/zeta/4dfd3df1-9520-4e20-9b9b-3a1fa80ad323",
-   "date": "2026-10-28",
-   "family": "Platform / DevOps",
-   "queued": "2026-12-15",
-   "exp": "2-4 years",
-   "stack": [
-    "Go"
-   ],
-   "skills": [
-    "Kubernetes",
-    "Docker",
-    "AWS",
-    "CI/CD",
-    "Payments / Fintech"
-   ],
-   "score": 8
-  },
-  {
-   "id": "lv:zeta:4348c6d2-1d2e-487e-ba16-ea48881de935",
-   "company": "Zeta",
-   "title": "Site Reliability Engineer- II",
-   "location": "Mumbai",
-   "url": "https://jobs.lever.co/zeta/4348c6d2-1d2e-487e-ba16-ea48881de935",
-   "date": "2026-12-09",
-   "family": "Platform / DevOps",
-   "queued": "2026-12-15",
-   "exp": "2+ years",
-   "stack": [
-    "Go"
-   ],
-   "skills": [
-    "Kubernetes",
-    "AWS",
-    "Microservices",
-    "Distributed systems",
-    "CI/CD",
-    "Payments / Fintech"
-   ],
-   "score": 9
-  },
-  {
-   "id": "lv:zeta:f827a249-2537-4f7f-aade-25b829fc13f2",
-   "company": "Zeta",
-   "title": "Site Reliability Engineer- II",
-   "location": "Bangalore",
-   "url": "https://jobs.lever.co/zeta/f827a249-2537-4f7f-aade-25b829fc13f2",
-   "date": "2026-11-18",
-   "family": "Platform / DevOps",
-   "queued": "2026-12-15",
-   "exp": "2+ years",
-   "stack": [
-    "Go"
-   ],
-   "skills": [
-    "Kubernetes",
-    "AWS",
-    "Microservices",
-    "Distributed systems",
-    "CI/CD",
-    "Payments / Fintech"
-   ],
-   "score": 9
   },
   {
    "id": "lv:mindtickle:2f32712f-bc84-4485-b2fb-99e167f54e21",
@@ -630,95 +525,6 @@
    "score": 6
   },
   {
-   "id": "gh:okta:7963271",
-   "company": "Okta",
-   "title": "Senior Site Reliability Engineer",
-   "location": "Bengaluru, India",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7963271",
-   "date": "2026-05-28",
-   "family": "Platform / DevOps",
-   "queued": "2026-12-15",
-   "exp": "3+ years",
-   "stack": [
-    "Go"
-   ],
-   "skills": [
-    "Kubernetes",
-    "Docker",
-    "AWS",
-    "Microservices"
-   ],
-   "score": 7
-  },
-  {
-   "id": "gh:okta:8242984",
-   "company": "Okta",
-   "title": "Senior Site Reliability Engineer",
-   "location": "Bengaluru, India",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242984",
-   "date": "2026-10-01",
-   "family": "Platform / DevOps",
-   "queued": "2026-12-15",
-   "exp": "not specified",
-   "stack": [
-    "Go"
-   ],
-   "skills": [
-    "Kubernetes",
-    "AWS",
-    "PostgreSQL",
-    "Redis",
-    "CI/CD",
-    "GitOps / Argo CD",
-    "Helm"
-   ],
-   "score": 10
-  },
-  {
-   "id": "gh:superapp:8829724002",
-   "company": "SuperApp",
-   "title": "Software Engineer, Backend Core Services (Mid Level)",
-   "location": "Bengaluru, India",
-   "url": "https://job-boards.greenhouse.io/superapp/jobs/8829724002",
-   "date": "2026-10-01",
-   "family": "Backend",
-   "queued": "2026-12-15",
-   "exp": "2-4 years",
-   "stack": [
-    "Go"
-   ],
-   "skills": [
-    "gRPC",
-    "Kafka",
-    "Redis",
-    "Microservices",
-    "Distributed systems"
-   ],
-   "score": 8
-  },
-  {
-   "id": "gh:superapp:8859685002",
-   "company": "SuperApp",
-   "title": "Software Engineer, Backend (Early Careers)",
-   "location": "Bengaluru, India",
-   "url": "https://job-boards.greenhouse.io/superapp/jobs/8859685002",
-   "date": "2026-10-01",
-   "family": "Backend",
-   "queued": "2026-12-15",
-   "exp": "1-2 years",
-   "stack": [
-    "Go"
-   ],
-   "skills": [
-    "gRPC",
-    "Kafka",
-    "Redis",
-    "Microservices",
-    "Distributed systems"
-   ],
-   "score": 8
-  },
-  {
    "id": "gh:superapp:8829824002",
    "company": "SuperApp",
    "title": "Software Engineer, Full-Stack (Early Careers)",
@@ -736,51 +542,6 @@
    "score": 6
   },
   {
-   "id": "gh:zscaler:5298643007",
-   "company": "Zscaler",
-   "title": "Senior Software Development Engineer",
-   "location": "Bangalore, IND; Mohali, IND",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298643007",
-   "date": "2026-12-01",
-   "family": "Software Engineer",
-   "queued": "2026-12-15",
-   "exp": "3+ years",
-   "stack": [
-    "Go"
-   ],
-   "skills": [
-    "Kubernetes",
-    "Docker",
-    "gRPC",
-    "Microservices",
-    "LLM / RAG"
-   ],
-   "score": 8
-  },
-  {
-   "id": "gh:mongodb:8071475",
-   "company": "MongoDB",
-   "title": "Senior Platform Engineer",
-   "location": "Gurugram",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8071475",
-   "date": "2026-07-22",
-   "family": "Platform / DevOps",
-   "queued": "2026-12-15",
-   "exp": "not specified",
-   "stack": [
-    "Go"
-   ],
-   "skills": [
-    "Kubernetes",
-    "AWS",
-    "MongoDB",
-    "Distributed systems",
-    "CI/CD",
-    "Helm"
-   ],
-   "score": 9
-  },
-  {
    "id": "gh:sumologic:8288761",
    "company": "Sumo Logic",
    "title": "Senior Site Reliability Engineer - I",
@@ -793,185 +554,6 @@
    "stack": [],
    "skills": [],
    "score": 0
-  },
-  {
-   "id": "gh:harnessinc:5047997007",
-   "company": "Harness",
-   "title": "Senior Devops Engineer - Customer Engineering Team",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.harness.io/company/jobs/apply?gh_jid=5047997007&gh_jid=5047997007",
-   "date": "2026-03-19",
-   "family": "Platform / DevOps",
-   "queued": "2026-12-15",
-   "exp": "3+ years",
-   "stack": [
-    "Go"
-   ],
-   "skills": [
-    "Kubernetes",
-    "AWS",
-    "CI/CD",
-    "Helm",
-    "Payments / Fintech"
-   ],
-   "score": 8
-  },
-  {
-   "id": "gh:purestorage:8382538",
-   "company": "Pure Storage",
-   "title": "Member of Technical staff, Backend (Product Security)",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8382538",
-   "date": "2026-11-20",
-   "family": "Backend",
-   "queued": "2026-12-15",
-   "exp": "not specified",
-   "stack": [
-    "Go",
-    "Java"
-   ],
-   "skills": [
-    "Distributed systems"
-   ],
-   "score": 7
-  },
-  {
-   "id": "gh:purestorage:8273641",
-   "company": "Pure Storage",
-   "title": "Member of Technical Staff, Backend (Product Security) ",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8273641",
-   "date": "2026-11-20",
-   "family": "Backend",
-   "queued": "2026-12-15",
-   "exp": "not specified",
-   "stack": [
-    "Go",
-    "Java"
-   ],
-   "skills": [
-    "Distributed systems"
-   ],
-   "score": 7
-  },
-  {
-   "id": "gh:purestorage:8382294",
-   "company": "Pure Storage",
-   "title": "Member of Technical Staff, FA/FB",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8382294",
-   "date": "2026-11-12",
-   "family": "Software Engineer",
-   "queued": "2026-12-15",
-   "exp": "3+ years",
-   "stack": [
-    "Go",
-    "Java"
-   ],
-   "skills": [
-    "Kafka",
-    "Distributed systems"
-   ],
-   "score": 8
-  },
-  {
-   "id": "gh:purestorage:8226182",
-   "company": "Pure Storage",
-   "title": "Member of Technical Staff - FlashArray",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8226182",
-   "date": "2026-10-05",
-   "family": "Software Engineer",
-   "queued": "2026-12-15",
-   "exp": "not specified",
-   "stack": [
-    "Go",
-    "Java"
-   ],
-   "skills": [
-    "Distributed systems"
-   ],
-   "score": 7
-  },
-  {
-   "id": "gh:purestorage:8226163",
-   "company": "Pure Storage",
-   "title": "Member of Technical Staff - FlashArray ",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8226163",
-   "date": "2026-10-07",
-   "family": "Software Engineer",
-   "queued": "2026-12-15",
-   "exp": "not specified",
-   "stack": [
-    "Go",
-    "Java"
-   ],
-   "skills": [
-    "AWS",
-    "Distributed systems"
-   ],
-   "score": 8
-  },
-  {
-   "id": "gh:purestorage:8395028",
-   "company": "Pure Storage",
-   "title": "Member of Technical Staff - Flash Array (Files)",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8395028",
-   "date": "2026-11-25",
-   "family": "Software Engineer",
-   "queued": "2026-12-15",
-   "exp": "3+ years",
-   "stack": [
-    "Go",
-    "Java"
-   ],
-   "skills": [
-    "Kafka",
-    "Distributed systems"
-   ],
-   "score": 8
-  },
-  {
-   "id": "gh:purestorage:8438517",
-   "company": "Pure Storage",
-   "title": "Member of Technical Staff, Flash Blade (File Data Services)",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8438517",
-   "date": "2026-12-04",
-   "family": "Software Engineer",
-   "queued": "2026-12-15",
-   "exp": "3+ years",
-   "stack": [
-    "Go",
-    "Java"
-   ],
-   "skills": [
-    "Kafka",
-    "Distributed systems"
-   ],
-   "score": 8
-  },
-  {
-   "id": "gh:purestorage:8437264",
-   "company": "Pure Storage",
-   "title": "Member of Technical Staff, Flash Blade (File Protocols) ",
-   "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8437264",
-   "date": "2026-12-04",
-   "family": "Software Engineer",
-   "queued": "2026-12-15",
-   "exp": "3+ years",
-   "stack": [
-    "Go",
-    "Java"
-   ],
-   "skills": [
-    "Kafka",
-    "Distributed systems"
-   ],
-   "score": 8
   },
   {
    "id": "gh:purestorage:8394951",
@@ -1004,48 +586,6 @@
    "stack": [],
    "skills": [],
    "score": 0
-  },
-  {
-   "id": "sr:ixigo:744000166373859",
-   "company": "ixigo",
-   "title": "Sr. Software Engineer (Voice AI)",
-   "location": "Gurugram, , India",
-   "url": "https://jobs.smartrecruiters.com/ixigo/744000166373859",
-   "date": "2026-12-10",
-   "family": "Software Engineer",
-   "queued": "2026-12-15",
-   "exp": "3-4 years",
-   "stack": [
-    "TypeScript",
-    "Node.js"
-   ],
-   "skills": [
-    "Distributed systems",
-    "Event-driven",
-    "LLM / RAG"
-   ],
-   "score": 9
-  },
-  {
-   "id": "sr:ixigo:744000156277867",
-   "company": "ixigo",
-   "title": "Senior Software Developer - Backend",
-   "location": "Gurugram, , India",
-   "url": "https://jobs.smartrecruiters.com/ixigo/744000156277867",
-   "date": "2026-10-19",
-   "family": "Backend",
-   "queued": "2026-12-15",
-   "exp": "3-6 years",
-   "stack": [
-    "Java"
-   ],
-   "skills": [
-    "PostgreSQL",
-    "MongoDB",
-    "Microservices",
-    "Distributed systems"
-   ],
-   "score": 7
   },
   {
    "id": "sr:wise:744000155771274",
@@ -1083,27 +623,6 @@
    "score": 4
   },
   {
-   "id": "sr:PHONEPELIMITED:1000000000008144",
-   "company": "PhonePe",
-   "title": "Site Reliability Engineer - Big Data (1 to 3 Years)",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008144",
-   "date": "2026-12-08",
-   "family": "Platform / DevOps",
-   "queued": "2026-12-15",
-   "exp": "1-3 years",
-   "stack": [
-    "Go"
-   ],
-   "skills": [
-    "Docker",
-    "AWS",
-    "Distributed systems",
-    "Payments / Fintech"
-   ],
-   "score": 7
-  },
-  {
    "id": "sr:PHONEPELIMITED:1000000000008138",
    "company": "PhonePe",
    "title": "Site Reliability Engineer - AWS (1 to 4 Years) - Bangalore",
@@ -1122,45 +641,6 @@
     "Payments / Fintech"
    ],
    "score": 6
-  },
-  {
-   "id": "sr:PHONEPELIMITED:1000000000008132",
-   "company": "PhonePe",
-   "title": "Software Engineer (2 to 4 Years) - SRE Tools",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008132",
-   "date": "2026-12-08",
-   "family": "Software Engineer",
-   "queued": "2026-12-15",
-   "exp": "2-4 years",
-   "stack": [
-    "Go",
-    "Rust"
-   ],
-   "skills": [
-    "Payments / Fintech"
-   ],
-   "score": 7
-  },
-  {
-   "id": "sr:PHONEPELIMITED:1000000000007130",
-   "company": "PhonePe",
-   "title": "Software Engineer (3 to 5 Years) - SRE Tools",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000007130",
-   "date": "2026-12-01",
-   "family": "Software Engineer",
-   "queued": "2026-12-15",
-   "exp": "3-5 years",
-   "stack": [
-    "Go",
-    "Rust"
-   ],
-   "skills": [
-    "AWS",
-    "Payments / Fintech"
-   ],
-   "score": 8
   },
   {
    "id": "sr:PHONEPELIMITED:1000000000007003",
@@ -1287,6 +767,58 @@
     "Payments / Fintech"
    ],
    "score": 4
+  },
+  {
+   "id": "sr:BoschGroup:744000167094478",
+   "company": "Bosch",
+   "title": "Devops - CI/CD Engineer",
+   "location": "bengaluru, , India",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167094478",
+   "date": "2026-12-15",
+   "family": "Platform / DevOps",
+   "queued": "2026-12-15",
+   "exp": "not specified",
+   "stack": [],
+   "skills": [
+    "Docker",
+    "CI/CD"
+   ],
+   "score": 2
+  },
+  {
+   "id": "sr:BoschGroup:744000167093763",
+   "company": "Bosch",
+   "title": "Devops - CI/CD Engineer",
+   "location": "bengaluru, , India",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167093763",
+   "date": "2026-12-15",
+   "family": "Platform / DevOps",
+   "queued": "2026-12-15",
+   "exp": "not specified",
+   "stack": [],
+   "skills": [
+    "Docker",
+    "CI/CD"
+   ],
+   "score": 2
+  },
+  {
+   "id": "sr:BoschGroup:744000167094298",
+   "company": "Bosch",
+   "title": "Devops - CI/CD Engineer",
+   "location": "bangalore, , India",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167094298",
+   "date": "2026-12-15",
+   "family": "Platform / DevOps",
+   "queued": "2026-12-15",
+   "exp": "not specified",
+   "stack": [],
+   "skills": [
+    "Kubernetes",
+    "Docker",
+    "CI/CD"
+   ],
+   "score": 3
   }
  ],
  "retries": {},
@@ -1367,7 +899,8 @@
   "sr/NielsenIQ": 0,
   "sr/PHONEPELIMITED": 0,
   "sr/BoschGroup": 0,
-  "lv/mindtickle": 0
+  "lv/mindtickle": 0,
+  "wd/Salesforce": 0
  },
  "baselined": [
   "gh/razorpaysoftwareprivatelimited",
@@ -1446,16 +979,40 @@
   "sr/NielsenIQ",
   "sr/PHONEPELIMITED",
   "sr/BoschGroup",
-  "lv/mindtickle"
+  "lv/mindtickle",
+  "wd/Salesforce"
  ],
  "wd": {
   "wd/NVIDIA": {
    "attempt": "2026-12-15T04:21:38.665058+00:00"
+  },
+  "wd/Salesforce": {
+   "facets": {
+    "locations": [
+     "1038e944b1101012453f5b10dc370000",
+     "1038e944b1101012453a0fff44b80000",
+     "8772d0b5bde71001d43f73ac65140000",
+     "37ea977633951002114b1c3f316f0000",
+     "1038e944b11010124539eb4950f50000",
+     "8ef61f627eb01012453a9ce004d20000",
+     "1038e944b1101012453f89de05cf0000",
+     "1038e944b11010124540abb921b00000",
+     "2c2bf80869591012453ab08dba870000",
+     "1038e944b1101012453d94a739200000",
+     "1038e944b1101012453acb52a3810000"
+    ]
+   },
+   "facets_day": "2026-12-15",
+   "complete": true,
+   "attempt": "2026-12-15T07:09:41.272346+00:00"
+  },
+  "wd/Mastercard": {
+   "attempt": "2026-12-15T07:09:54.441797+00:00"
   }
  },
  "stats": {
   "day": "2026-12-15",
-  "runs": 1,
-  "sent": 25
+  "runs": 2,
+  "sent": 50
  }
 }
