@@ -30,6 +30,10 @@ jobs:
     steps:
       - name: Checkout repo
         uses: actions/checkout@v5
+        with:
+          # The branch's latest commit, not the one from when this run was queued: a run that
+          # waited behind another must see that run's saved state, or it would resend its alerts.
+          ref: ${{ github.ref_name }}
 
       - name: Set up Python
         uses: actions/setup-python@v6
