@@ -216,6 +216,14 @@
   "sr:ixigo:744000166373859": "2026-12-15",
   "sr:unacademy:743999672726735": "2026-12-15",
   "sr:wise:744000155771274": "2026-12-15",
+  "wd:blackline:/job/Bengaluru/Senior-Salesforce-Administrator_001911": "2026-12-15",
+  "wd:blackline:/job/Bengaluru/Senior-Software-Engineer---Fullstack--Python-Reactjs-_000273": "2026-12-15",
+  "wd:blackline:/job/Bengaluru/Senior-Software-Engineer---Python-Agentic-AI_001553-1": "2026-12-15",
+  "wd:blackline:/job/Bengaluru/Staff-II-Software-Engineer---C----Python_001729": "2026-12-15",
+  "wd:blackline:/job/Bengaluru/Staff-II-Software-Engineer---C-_001600": "2026-12-15",
+  "wd:blackline:/job/Bengaluru/Value-Assurance-Consultant_002099": "2026-12-15",
+  "wd:blackline:/job/Bengaluru/Value-Assurance-Manager_002081": "2026-12-15",
+  "wd:blackline:/job/Bengaluru/Value-Assurance-Senior-Consultant_002098": "2026-12-15",
   "wd:jiostar:/job/Bengaluru---EGL/Manager---Entertainment-Ad-Sales--Digital_JR12708": "2026-12-15",
   "wd:jiostar:/job/Bengaluru---EGL/Senior-Director---Entertainment-Ad-Sales--Telugu_JR12500": "2026-12-15",
   "wd:jiostar:/job/Bengaluru---EGL/Senior-Executive---Entertainment-Ad-Sales--Malayalam_JR12706-1": "2026-12-15",
@@ -626,7 +634,8 @@
   "lv/mindtickle": 0,
   "wd/Salesforce": 0,
   "wd/Walmart": 0,
-  "wd/JioStar": 0
+  "wd/JioStar": 0,
+  "wd/BlackLine": 0
  },
  "baselined": [
   "gh/razorpaysoftwareprivatelimited",
@@ -708,7 +717,8 @@
   "lv/mindtickle",
   "wd/Salesforce",
   "wd/Walmart",
-  "wd/JioStar"
+  "wd/JioStar",
+  "wd/BlackLine"
  ],
  "wd": {
   "wd/NVIDIA": {
@@ -786,11 +796,25 @@
   },
   "wd/Sabre": {
    "attempt": "2026-12-15T12:01:10.039125+00:00"
+  },
+  "wd/BlackLine": {
+   "facets": {
+    "locations": [
+     "9574f3b33005100115a9633a90c20000",
+     "b14bb3de74cd1000ac197f6985480000"
+    ]
+   },
+   "facets_day": "2026-12-15",
+   "complete": true,
+   "attempt": "2026-12-15T12:30:39.696083+00:00"
+  },
+  "wd/Vertex": {
+   "attempt": "2026-12-15T12:30:52.791619+00:00"
   }
  },
  "stats": {
   "day": "2026-12-15",
-  "runs": 9,
+  "runs": 10,
   "sent": 79
  }
 }
