@@ -825,11 +825,23 @@
   },
   "wd/Motorola Solutions": {
    "attempt": "2026-12-15T15:01:02.098058+00:00"
+  },
+  "wd/Thomson Reuters": {
+   "facets": {
+    "locationHierarchy2": [
+     "63dc53d82e03420bb798033a1826628b",
+     "06779b523791107c3ecfb40df14280ce",
+     "df2583de14f248e2b250d6ec510495c4",
+     "3617b94c54d94d7a8189cd009de815df"
+    ]
+   },
+   "facets_day": "2026-12-15",
+   "attempt": "2026-12-15T15:30:55.836797+00:00"
   }
  },
  "stats": {
   "day": "2026-12-15",
-  "runs": 15,
+  "runs": 16,
   "sent": 79
  }
 }
