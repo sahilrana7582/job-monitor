@@ -1,6 +1,6 @@
 # Job Monitor
 
-A personal job alert bot. Every hour a GitHub Actions run reads the careers boards of ~110 companies, keeps **Go, Java/Spring Boot, full-stack (React) and platform/DevOps roles in India that ask for 1-3 years of experience**, and sends each one to Telegram with an **Apply** button. It needs no server and fits in GitHub's free minutes.
+A personal job alert bot. Every hour a GitHub Actions run reads the careers boards of ~110 companies, keeps **Go, Java/Spring Boot, full-stack (React) and platform/DevOps roles in India that ask for 1-3 years of experience and were posted in the last 3 days**, and sends each one to Telegram with an **Apply** button. It needs no server and fits in GitHub's free minutes.
 
 ## What an alert looks like
 
@@ -28,6 +28,7 @@ Software Engineer II (Backend)          <- tap to open the posting
 |---|---|
 | **Title** | Must be one of the `ROLE_FAMILIES`: Go, Java, Rust, React, Full Stack, Backend, Software Engineer (SDE, SWE, MTS, …), Platform/DevOps/SRE. Excluded: managers, leads, staff/principal, intern/junior, QA/SDET, data/ML, mobile, embedded, sales, support, and titles naming another stack ("Python Developer", ".NET"). |
 | **Location** | India: any major Indian city or state, or "Remote - India". Workday companies are filtered to India by Workday itself. |
+| **Posted** | Published in the last `MAX_POSTING_AGE_DAYS = 3` days (today counts as day 0). The date comes from the board: Greenhouse `first_published`, Lever `createdAt`, Ashby `publishedAt`, SmartRecruiters `releasedDate`, Workday "Posted N Days Ago". Postings with no date are skipped (`ALLOW_UNKNOWN_POST_DATE`). Alerts still waiting in the queue are dropped once they pass 3 days. |
 | **Experience** | Read from the title first ("SDE (2 to 4 Years)"), then from the description ("3+ years of experience"; "preferred" mentions are ignored). It is skipped if the minimum is above `MAX_YEARS = 3` or the maximum is below `MIN_YEARS = 1`. Postings that don't say are kept. |
 | **Stack** | Generic titles ("Software Engineer II", "Backend Engineer", "Full Stack") are kept only if the description mentions your stack, or names no language at all. A "Software Engineer" posting that asks only for Python, C/C++ or embedded work is skipped. |
 
@@ -61,7 +62,7 @@ In the repo, go to **Settings → Secrets and variables → Actions → New repo
 Go to **Settings → Actions → General → Workflow permissions** and choose **Read and write permissions**. Without this, saving `seen_jobs.json` fails with a 403 error.
 
 ### 5. Warm up once
-Go to **Actions → Job Monitor → Run workflow**, set the budget to **900**, and run it. This one 15-minute run reads every company in full, so the hourly runs only need to check what's new. After that the schedule runs it every hour. For the first several hours you'll get up to 25 alerts an hour while the existing openings are delivered. After that you'll only get new postings.
+Go to **Actions → Job Monitor → Run workflow**, set the budget to **900**, and run it. This one 15-minute run reads every company in full, so the hourly runs only need to check what's new. After that the schedule runs it every hour. The first runs deliver the openings from the last 3 days, up to 25 alerts an hour. After that you'll only get new postings.
 
 ## Schedule and GitHub free minutes
 
@@ -87,7 +88,7 @@ Each run stops itself after `RUN_BUDGET_SECONDS = 75` (whole run ≈ 1.5 min wit
   pip install -r requirements.txt
   python monitor.py --dry-run --csv matches.csv
   ```
-- **Tune it:** edit the PROFILE section of `monitor.py`. For example, set `MAX_YEARS = 4` to see more senior roles, or delete the `"Platform / DevOps"` line to stop SRE/DevOps alerts. If you tighten or loosen the filters and want already-skipped postings reconsidered, bump `STATE_VERSION`. The next run then starts fresh and resends the current matches.
+- **Tune it:** edit the PROFILE section of `monitor.py`. For example, set `MAX_YEARS = 4` to see more senior roles, set `MAX_POSTING_AGE_DAYS = 7` to see a week of postings, or delete the `"Platform / DevOps"` line to stop SRE/DevOps alerts. If you tighten or loosen the filters and want already-skipped postings reconsidered, bump `STATE_VERSION`. The next run then starts fresh and resends the current matches.
 - **Run locally with Telegram:** put `TELEGRAM_BOT_TOKEN=...` and `TELEGRAM_CHAT_ID=...` in a `.env` file and run `python monitor.py`. Don't do this while the scheduled workflow is active: both would write `seen_jobs.json`.
 
 ## Adding companies
@@ -117,7 +118,7 @@ Companies with their own careers site (Google, Microsoft, Amazon, Flipkart, Swig
 ## Notes and limits
 
 - **Experience and stack detection** use regular expressions, so unusual wording can be misread. Postings with no stated experience are still sent (`ALLOW_UNKNOWN_EXPERIENCE`).
-- **Workday** reads up to the newest 200 India postings per company and visits a few companies per run, so a new Workday posting can take a few hours to arrive. Other boards are read in full every hour.
+- **Workday** reads the newest India postings per company (up to 200, and it stops at the first page that is entirely older than 3 days) and visits a few companies per run, so a new Workday posting can take a few hours to arrive. Other boards are read in full every hour.
 - **Broken companies:** a company failing 3 runs in a row triggers a Telegram warning (the slug changed, or the company moved platforms). Failures also appear as `::warning::` lines in the Actions log.
 - **Inactivity:** in *public* repos, GitHub turns off schedules after 60 days without activity. The hourly state commits count as activity, and private repos aren't affected.
 - **Secrets:** the bot token never appears in logs. If it leaks, send `/revoke` to @BotFather and update the secret.
