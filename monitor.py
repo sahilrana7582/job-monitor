@@ -3,7 +3,8 @@ Job Monitor: Go, Java and full-stack (React) roles in India, delivered to Telegr
 
 Every hour (GitHub Actions, see .github/workflows/job_monitor.yml) this script:
   1. lists open roles from company job boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workday)
-  2. keeps new postings whose title, location, experience and tech stack fit the PROFILE below
+  2. keeps postings from the last few days whose title, location, experience and tech stack fit
+     the PROFILE below
   3. sends each match to Telegram with an Apply button, strongest CV matches first
   4. records every posting it has handled in seen_jobs.json, so nothing is sent twice
 
@@ -40,6 +41,8 @@ MIN_YEARS = 1                    # skip jobs whose MAXIMUM required experience i
 MAX_YEARS = 3                    # skip jobs whose MINIMUM required experience is above this ("4+ yrs")
 ALLOW_UNKNOWN_EXPERIENCE = True  # still alert when a posting doesn't state years of experience
 INCLUDE_SENIOR_TITLES = True     # "Senior Software Engineer" passes when its stated years fit MAX_YEARS
+MAX_POSTING_AGE_DAYS = 3         # only postings published in the last N days (today counts as 0)
+ALLOW_UNKNOWN_POST_DATE = False  # True: also keep postings whose board gives no publish date
 
 # Role families, matched against the job TITLE in this order (first match = the alert's tag).
 # needs_stack=True: the title names no language, so the DESCRIPTION must mention your stack
@@ -310,6 +313,15 @@ def in_india(job: dict) -> bool:
     return bool(job.get("india")) or bool(LOCATION_RE.search(job.get("location") or ""))
 
 
+def too_old(job: dict, cutoff: str) -> bool:
+    """True if the posting was published before cutoff (ISO date). Workday's "30+ days ago" is
+    always too old; a missing date follows ALLOW_UNKNOWN_POST_DATE."""
+    d = job.get("date") or ""
+    if not re.match(r"\d{4}-\d\d-\d\d$", d):
+        return bool(d) or not ALLOW_UNKNOWN_POST_DATE
+    return d < cutoff
+
+
 def to_text(raw) -> str:
     s = html.unescape(raw or "")
     s = re.sub(r"<[^>]+>", " ", s)
@@ -530,6 +542,7 @@ def fetch_workday(name, host, tenant, site, wst: dict, is_known, today: date):
         wst["facets_day"] = today.isoformat()
     facets = wst["facets"]
     early_stop = bool(facets) and wst.get("complete", False)  # text search isn't date-sorted
+    cutoff = (today - timedelta(days=MAX_POSTING_AGE_DAYS)).isoformat()
     out, offset, total, full = [], 0, None, False
     try:
         while offset < WORKDAY_MAX_JOBS:
@@ -562,6 +575,8 @@ def fetch_workday(name, host, tenant, site, wst: dict, is_known, today: date):
                 break
             if early_stop and is_known(page[-1]["id"]):
                 break
+            if facets and all(too_old(p, cutoff) for p in page):
+                break  # newest first: every later page is older than MAX_POSTING_AGE_DAYS
         else:
             full = True  # read up to WORKDAY_MAX_JOBS
     except RateLimited as e:
@@ -759,6 +774,7 @@ class Monitor:
         self.now = datetime.now(timezone.utc)
         self.today = self.now.date()
         self.today_s = self.today.isoformat()
+        self.age_cutoff = (self.today - timedelta(days=MAX_POSTING_AGE_DAYS)).isoformat()
         self.budget = int(os.environ.get("RUN_BUDGET_SECONDS") or (300 if dry_run else RUN_BUDGET_SECONDS))
         self.state = empty_state() if dry_run else load_state()
         self.seen, self.backlog = self.state["seen"], self.state["backlog"]
@@ -771,6 +787,16 @@ class Monitor:
     # ---- listing ----
     def is_known(self, jid: str) -> bool:
         return jid in self.seen or jid in self.backlog
+
+    def drop_if_old(self, jid: str) -> bool:
+        """Remove a backlog posting that is now older than MAX_POSTING_AGE_DAYS."""
+        if not too_old(self.backlog[jid], self.age_cutoff):
+            return False
+        self.backlog.pop(jid)
+        self.state["retries"].pop(jid, None)
+        if jid.startswith("wd:"):
+            self.seen[jid] = self.today_s  # Workday's early stop must recognise it
+        return True
 
     def list_workday(self, batch: list, deadline: float) -> list:
         """Workday companies one at a time, least recently checked first. The first company always
@@ -830,12 +856,16 @@ class Monitor:
                 self.seen[jid] = self.today_s  # still open: keep it from being pruned
             elif jid in self.backlog:
                 self.backlog[jid].update({k: v for k, v in j.items() if k != "added"})
-                out.append(self.backlog[jid])
+                if not self.drop_if_old(jid):
+                    out.append(self.backlog[jid])
             else:
                 fam = classify_title(j["title"])
+                if fam and in_india(j) and too_old(j, self.age_cutoff):
+                    self.skip_reasons[f"posted over {MAX_POSTING_AGE_DAYS} days ago"] += 1
+                    fam = None
                 if not fam or not in_india(j):
-                    # Not a fit. Titles are re-checked every run (cheap), so only Workday IDs are
-                    # remembered: its early stop needs to recognise postings it has already read.
+                    # Not a fit. Titles and dates are re-checked every run (cheap), so only Workday
+                    # IDs are remembered: its early stop needs to recognise postings already read.
                     if jid.startswith("wd:"):
                         self.seen[jid] = self.today_s
                     continue
@@ -956,6 +986,9 @@ class Monitor:
         wd_deadline = self.t0 + max(25, self.budget * 0.4)
         list_deadline = self.t0 + max(35, self.budget * 0.5)
 
+        for jid in list(self.backlog):  # left over from earlier runs and too old by now
+            self.drop_if_old(jid)
+
         list_pool, eval_pool, wd_pool = ThreadPoolExecutor(16), ThreadPoolExecutor(8), ThreadPoolExecutor(1)
         wd_batch = sorted(wd_srcs, key=lambda s: st["wd"].get(s["label"], {}).get("attempt", ""))
         prior_wd = [j for j in self.backlog.values()
@@ -1015,13 +1048,15 @@ class Monitor:
         st["backlog"] = self.backlog = {k: v for k, v in self.backlog.items()
                                         if k not in self.seen and v.get("added", "") >= backlog_cutoff}
         queue_cutoff = (self.today - timedelta(days=QUEUE_MAX_DAYS)).isoformat()
-        st["queue"] = [q for q in st["queue"] if q["queued"] >= queue_cutoff]
+        st["queue"] = [q for q in st["queue"]
+                       if q["queued"] >= queue_cutoff and not too_old(q, self.age_cutoff)]
 
         if first_run:
             self.notify(
                 f"👋 <b>Job monitor is live</b>\nWatching {len(sources)} companies for Go, Java, "
-                f"full-stack (React) and platform roles in India, {MIN_YEARS}-{MAX_YEARS} years.\n"
-                f"Existing openings come first, best CV match first, up to {MAX_ALERTS_PER_RUN} per hour.\n"
+                f"full-stack (React) and platform roles in India, {MIN_YEARS}-{MAX_YEARS} years, "
+                f"posted in the last {MAX_POSTING_AGE_DAYS} days.\n"
+                f"Best CV match first, up to {MAX_ALERTS_PER_RUN} per hour.\n"
                 f"🔥 strong · ✅ good · 🔹 possible match")
         sent = self.send_alerts()
 
