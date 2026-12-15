@@ -2,11 +2,11 @@ name: Job Monitor
 
 on:
   schedule:
-    # Every hour at minute 17 (GitHub delays or drops runs that start exactly on the hour).
+    # Every hour at minute 23 (GitHub delays or drops runs that start exactly on the hour).
     # Free-minute math for a PRIVATE repo: 24 runs x 31 days = 744 runs/month. Each run is kept
     # under 2 billed minutes (the script stops itself after RUN_BUDGET_SECONDS), so a month uses
     # at most ~1,490 of the 2,000 free minutes. Public repos don't use minutes at all.
-    - cron: "17 * * * *"
+    - cron: "23 * * * *"
   workflow_dispatch:
     inputs:
       budget_seconds:

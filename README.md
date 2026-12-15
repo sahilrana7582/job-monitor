@@ -65,7 +65,7 @@ Go to **Actions → Job Monitor → Run workflow**, set the budget to **900**, a
 
 ## Schedule and GitHub free minutes
 
-The schedule is `cron: "17 * * * *"`: every hour at minute 17. GitHub delays runs that start exactly on the hour.
+The schedule is `cron: "23 * * * *"`: every hour at minute 23 (UTC), which is :53 past every hour in India. GitHub delays runs that start exactly on the hour.
 
 | | Private repo (recommended) | Public repo |
 |---|---|---|
