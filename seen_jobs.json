@@ -822,11 +822,14 @@
   },
   "wd/CrowdStrike": {
    "attempt": "2026-12-15T14:30:57.301053+00:00"
+  },
+  "wd/Motorola Solutions": {
+   "attempt": "2026-12-15T15:01:02.098058+00:00"
   }
  },
  "stats": {
   "day": "2026-12-15",
-  "runs": 14,
+  "runs": 15,
   "sent": 79
  }
 }
