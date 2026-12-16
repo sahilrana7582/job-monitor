@@ -231,6 +231,7 @@
   "wd:cisco:/job/Bangalore-India/Account-Executive---Identity-Security--Duo-_2026811-1": "2026-12-16",
   "wd:cisco:/job/Bangalore-India/Account-Executive---Splunk_2022871-1": "2026-12-16",
   "wd:cisco:/job/Bangalore-India/Account-Executive--Cybersecurity-Architecture_2027877-1": "2026-12-16",
+  "wd:cisco:/job/Bangalore-India/Cloud-Engineer_2034686": "2026-12-16",
   "wd:cisco:/job/Bangalore-India/Hardware-Program-Manager---Compliance---Regularoy-program-manager--EMC---5-to-8-Years---Bangalore_2030537-1": "2026-12-16",
   "wd:cisco:/job/Bangalore-India/Security-Engineer_2028059-1": "2026-12-16",
   "wd:cisco:/job/Bangalore-India/Software-Security-Engineer_2026767-1": "2026-12-16",
@@ -625,25 +626,6 @@
   "wd:walmart:/job/IN-TN-CHENNAI-Home-Office-TECCI-Park/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728714": "2026-12-15"
  },
  "backlog": {
-  "wd:cisco:/job/Bangalore-India/Cloud-Engineer_2034686": {
-   "id": "wd:cisco:/job/Bangalore-India/Cloud-Engineer_2034686",
-   "company": "Cisco",
-   "title": "Cloud Engineer",
-   "location": "2 Locations",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Cloud-Engineer_2034686",
-   "date": "2026-12-16",
-   "india": true,
-   "meta": [
-    "wd",
-    "cisco.wd5.myworkdayjobs.com",
-    "cisco",
-    "Cisco_Careers",
-    "/job/Bangalore-India/Cloud-Engineer_2034686"
-   ],
-   "family": "Platform / DevOps",
-   "needs_stack": false,
-   "added": "2026-12-16"
-  },
   "wd:cisco:/job/Bangalore-India/Software-Engineer_2025669": {
    "id": "wd:cisco:/job/Bangalore-India/Software-Engineer_2025669",
    "company": "Cisco",
@@ -1043,7 +1025,7 @@
    "attempt": "2026-12-16T07:30:56.440485+00:00"
   },
   "wd/TransUnion": {
-   "attempt": "2026-12-15T18:00:59.024213+00:00"
+   "attempt": "2026-12-16T08:01:00.682476+00:00"
   },
   "wd/BlackRock": {
    "attempt": "2026-12-15T18:30:52.602207+00:00"
@@ -1078,7 +1060,7 @@
  },
  "stats": {
   "day": "2026-12-16",
-  "runs": 27,
-  "sent": 0
+  "runs": 28,
+  "sent": 1
  }
 }
