@@ -224,6 +224,21 @@
   "wd:blackline:/job/Bengaluru/Value-Assurance-Consultant_002099": "2026-12-15",
   "wd:blackline:/job/Bengaluru/Value-Assurance-Manager_002081": "2026-12-15",
   "wd:blackline:/job/Bengaluru/Value-Assurance-Senior-Consultant_002098": "2026-12-15",
+  "wd:cisco:/job/Bangalore-India/ASIC-Engineer---Spring-Internship-hiring_2032859-1": "2026-12-16",
+  "wd:cisco:/job/Bangalore-India/ASIC-Engineer--RTL-2-GDS--power-integrity--static-timing---physical-verification--5-to-7-Years_2034073-1": "2026-12-16",
+  "wd:cisco:/job/Bangalore-India/ASIC-Engineer--RTL-2-GDS--power-integrity--static-timing---physical-verification--8--Years_2033841": "2026-12-16",
+  "wd:cisco:/job/Bangalore-India/Account-Executive---Cybersecurity-Architecture--Public-Sector_2032293": "2026-12-16",
+  "wd:cisco:/job/Bangalore-India/Account-Executive---Identity-Security--Duo-_2026811-1": "2026-12-16",
+  "wd:cisco:/job/Bangalore-India/Account-Executive---Splunk_2022871-1": "2026-12-16",
+  "wd:cisco:/job/Bangalore-India/Account-Executive--Cybersecurity-Architecture_2027877-1": "2026-12-16",
+  "wd:cisco:/job/Bangalore-India/Hardware-Program-Manager---Compliance---Regularoy-program-manager--EMC---5-to-8-Years---Bangalore_2030537-1": "2026-12-16",
+  "wd:cisco:/job/Bangalore-India/Security-Engineer_2028059-1": "2026-12-16",
+  "wd:cisco:/job/Bangalore-India/Software-Security-Engineer_2026767-1": "2026-12-16",
+  "wd:cisco:/job/Bayan-Lepas-Malaysia/Manufacturing-Operations-Fulfillment-Project-Manager_2032597": "2026-12-16",
+  "wd:cisco:/job/Chennai-India/Inside-Account-Executive_2030055": "2026-12-16",
+  "wd:cisco:/job/Mumbai-India/Account-Executive---Portfolio--Service-Provider_2028535-1": "2026-12-16",
+  "wd:cisco:/job/Mumbai-India/Account-Executive---Portfolio--Service-Provider_2031882": "2026-12-16",
+  "wd:cisco:/job/New-Delhi-India/Account-Executive---Portfolio_2032209": "2026-12-16",
   "wd:jiostar:/job/Bengaluru---EGL/Manager---Entertainment-Ad-Sales--Digital_JR12708": "2026-12-15",
   "wd:jiostar:/job/Bengaluru---EGL/Senior-Director---Entertainment-Ad-Sales--Telugu_JR12500": "2026-12-15",
   "wd:jiostar:/job/Bengaluru---EGL/Senior-Executive---Entertainment-Ad-Sales--Malayalam_JR12706-1": "2026-12-15",
@@ -607,7 +622,103 @@
   "wd:walmart:/job/IN-TN-CHENNAI-Home-Office-TECCI-Park/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728705": "2026-12-15",
   "wd:walmart:/job/IN-TN-CHENNAI-Home-Office-TECCI-Park/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728714": "2026-12-15"
  },
- "backlog": {},
+ "backlog": {
+  "wd:cisco:/job/Bangalore-India/Cloud-Engineer_2034686": {
+   "id": "wd:cisco:/job/Bangalore-India/Cloud-Engineer_2034686",
+   "company": "Cisco",
+   "title": "Cloud Engineer",
+   "location": "2 Locations",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Cloud-Engineer_2034686",
+   "date": "2026-12-16",
+   "india": true,
+   "meta": [
+    "wd",
+    "cisco.wd5.myworkdayjobs.com",
+    "cisco",
+    "Cisco_Careers",
+    "/job/Bangalore-India/Cloud-Engineer_2034686"
+   ],
+   "family": "Platform / DevOps",
+   "needs_stack": false,
+   "added": "2026-12-16"
+  },
+  "wd:cisco:/job/Bangalore-India/Software-Engineer_2025669": {
+   "id": "wd:cisco:/job/Bangalore-India/Software-Engineer_2025669",
+   "company": "Cisco",
+   "title": "Software Engineer",
+   "location": "Bangalore, India",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2025669",
+   "date": "2026-12-16",
+   "india": true,
+   "meta": [
+    "wd",
+    "cisco.wd5.myworkdayjobs.com",
+    "cisco",
+    "Cisco_Careers",
+    "/job/Bangalore-India/Software-Engineer_2025669"
+   ],
+   "family": "Software Engineer",
+   "needs_stack": true,
+   "added": "2026-12-16"
+  },
+  "wd:cisco:/job/Bangalore-India/Software-Engineer_2031495": {
+   "id": "wd:cisco:/job/Bangalore-India/Software-Engineer_2031495",
+   "company": "Cisco",
+   "title": "Software Engineer",
+   "location": "Bangalore, India",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031495",
+   "date": "2026-12-15",
+   "india": true,
+   "meta": [
+    "wd",
+    "cisco.wd5.myworkdayjobs.com",
+    "cisco",
+    "Cisco_Careers",
+    "/job/Bangalore-India/Software-Engineer_2031495"
+   ],
+   "family": "Software Engineer",
+   "needs_stack": true,
+   "added": "2026-12-16"
+  },
+  "wd:cisco:/job/Bangalore-India/Software-Engineer---LLMs--MCPs--APIs--orchestration--telemetry-and-distributed-systems_2031494": {
+   "id": "wd:cisco:/job/Bangalore-India/Software-Engineer---LLMs--MCPs--APIs--orchestration--telemetry-and-distributed-systems_2031494",
+   "company": "Cisco",
+   "title": "Software Engineer - LLMs, MCPs, APIs, orchestration, telemetry and distributed systems",
+   "location": "Bangalore, India",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer---LLMs--MCPs--APIs--orchestration--telemetry-and-distributed-systems_2031494",
+   "date": "2026-12-15",
+   "india": true,
+   "meta": [
+    "wd",
+    "cisco.wd5.myworkdayjobs.com",
+    "cisco",
+    "Cisco_Careers",
+    "/job/Bangalore-India/Software-Engineer---LLMs--MCPs--APIs--orchestration--telemetry-and-distributed-systems_2031494"
+   ],
+   "family": "Software Engineer",
+   "needs_stack": true,
+   "added": "2026-12-16"
+  },
+  "wd:cisco:/job/Bangalore-India/Software-Engineer_2027270-1": {
+   "id": "wd:cisco:/job/Bangalore-India/Software-Engineer_2027270-1",
+   "company": "Cisco",
+   "title": "Software Engineer",
+   "location": "Bangalore, India",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2027270-1",
+   "date": "2026-12-15",
+   "india": true,
+   "meta": [
+    "wd",
+    "cisco.wd5.myworkdayjobs.com",
+    "cisco",
+    "Cisco_Careers",
+    "/job/Bangalore-India/Software-Engineer_2027270-1"
+   ],
+   "family": "Software Engineer",
+   "needs_stack": true,
+   "added": "2026-12-16"
+  }
+ },
  "queue": [],
  "retries": {},
  "fail_counts": {
@@ -776,7 +887,8 @@
   "wd/Walmart",
   "wd/JioStar",
   "wd/BlackLine",
-  "wd/Medtronic"
+  "wd/Medtronic",
+  "wd/Cisco"
  ],
  "wd": {
   "wd/NVIDIA": {
@@ -831,7 +943,21 @@
    "attempt": "2026-12-16T01:00:55.576348+00:00"
   },
   "wd/Cisco": {
-   "attempt": "2026-12-15T11:30:49.447680+00:00"
+   "attempt": "2026-12-16T01:30:53.664316+00:00",
+   "facets": {
+    "locations": [
+     "0696c83bbe641001f4f0800dae0d0000",
+     "662e524adea41001f4d0bd5a1ddd0000",
+     "3dbd26f9e73e1001f4d59df763f20000",
+     "026fa05becb01001f506953e0df00000",
+     "ef8a5a22403d1001f4fde228ba110000",
+     "6bed8334bf4b1001f4f15a1f787a0000",
+     "8676de3331b41001f4f96625fdde0000",
+     "3419053a4e7d1001f4fcf98005600000",
+     "8676de3331b41001f4eaac80a6280000"
+    ]
+   },
+   "facets_day": "2026-12-16"
   },
   "wd/JioStar": {
    "facets": {
@@ -944,7 +1070,7 @@
  },
  "stats": {
   "day": "2026-12-16",
-  "runs": 14,
+  "runs": 15,
   "sent": 0
  }
 }
