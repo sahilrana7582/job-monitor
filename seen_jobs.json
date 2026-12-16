@@ -953,7 +953,7 @@
  },
  "queue": [],
  "retries": {
-  "wd:cisco:/job/Bangalore-India/Software-Engineer_2025669": 1
+  "wd:cisco:/job/Bangalore-India/Software-Engineer_2025669": 2
  },
  "fail_counts": {
   "gh/razorpaysoftwareprivatelimited": 0,
@@ -1336,7 +1336,13 @@
    "attempt": "2026-12-16T18:30:50.466320+00:00"
   },
   "wd/Equifax": {
-   "attempt": "2026-12-16T07:30:56.440485+00:00"
+   "attempt": "2026-12-16T19:00:59.777682+00:00",
+   "facets": {
+    "locationCountry": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "facets_day": "2026-12-16"
   },
   "wd/TransUnion": {
    "attempt": "2026-12-16T08:01:00.682476+00:00"
@@ -1383,7 +1389,7 @@
  },
  "stats": {
   "day": "2026-12-17",
-  "runs": 1,
+  "runs": 2,
   "sent": 0
  }
 }
