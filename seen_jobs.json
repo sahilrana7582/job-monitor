@@ -319,6 +319,7 @@
   "wd:intel:/job/India-Bangalore/Software-Technical-Consulting-Engineer_JR0289411": "2026-12-16",
   "wd:intel:/job/India-Bangalore/Supply-Chain-Technical-Analyst_JR0289657": "2026-12-16",
   "wd:intel:/job/India-Bangalore/Systems-and-Solutions-Engineer_JR0289787": "2026-12-16",
+  "wd:jiostar:/job/Bengaluru---EGL/Associate-Director---Content-Strategy-and-Analytics--Digital_JR12622": "2026-12-16",
   "wd:jiostar:/job/Bengaluru---EGL/Manager---Entertainment-Ad-Sales--Digital_JR12708": "2026-12-16",
   "wd:jiostar:/job/Bengaluru---EGL/Senior-Director---Entertainment-Ad-Sales--Telugu_JR12500": "2026-12-15",
   "wd:jiostar:/job/Bengaluru---EGL/Senior-Executive---Entertainment-Ad-Sales--Malayalam_JR12706-1": "2026-12-16",
@@ -354,13 +355,18 @@
   "wd:jiostar:/job/Mumbai---Urmi/Assistant-Manager---Entertainment-Ad-Sales--Hindi-Movies-01_JR12677": "2026-12-16",
   "wd:jiostar:/job/Mumbai---Urmi/Assistant-Manager---Entertainment-Ad-Sales--Hindi-Movies-01_JR12680": "2026-12-16",
   "wd:jiostar:/job/Mumbai---Urmi/Assistant-Manager---Impact-Solutions--Entertainment-Ad-Sales_JR12039": "2026-12-16",
+  "wd:jiostar:/job/Mumbai---Urmi/Associate-Creative-Director---Creative-Communications--On-Air-Promos---Colors_JR12718": "2026-12-16",
   "wd:jiostar:/job/Mumbai---Urmi/Associate-Creative-Director---Entertainment-Ad-Sales--Brand-Solutions_JR12700": "2026-12-16",
+  "wd:jiostar:/job/Mumbai---Urmi/Associate-Director---Entertainment-Ad-Sales--Content-Ips_JR12727": "2026-12-16",
   "wd:jiostar:/job/Mumbai---Urmi/Associate-Director---Entertainment-Ad-Sales--Digital--LCS_JR12716": "2026-12-16",
   "wd:jiostar:/job/Mumbai---Urmi/Creator-Facilitator-II_JR12672": "2026-12-16",
   "wd:jiostar:/job/Mumbai---Urmi/Manager---Distribution-Strategy_JR12179": "2026-12-16",
   "wd:jiostar:/job/Mumbai---Urmi/Manager---Entertainment-Ad-Sales--HGEC-Pay_JR12699": "2026-12-16",
   "wd:jiostar:/job/Mumbai---Urmi/Manager---Entertainment-Ad-Sales--Hindi-Movies-01_JR12679": "2026-12-16",
+  "wd:jiostar:/job/Mumbai---Urmi/Senior-Director---Entertainment-Ad-Sales--Content-IPs--South-_JR12732": "2026-12-16",
+  "wd:jiostar:/job/Mumbai---Urmi/Senior-Director---Entertainment-Ad-Sales--Content-Ips--Hindi-_JR12733": "2026-12-16",
   "wd:jiostar:/job/Mumbai---Urmi/Senior-Executive---Entertainment-Ad-Sales--Kannada_JR12704": "2026-12-16",
+  "wd:jiostar:/job/Mumbai---Urmi/Senior-Producer---Entertainment-Ad-Sales--Brand-Solutions_JR12723": "2026-12-16",
   "wd:medtronic:/job/Ahmedabad-Gujarat-India/Sales-Executive---Surgical-Innovation-Therapies_R82977-1": "2026-12-15",
   "wd:medtronic:/job/Bangalore--Karnataka-India/Remote-Sales-Representative-1---Virtual-Engagement-Solutions_R82848-1": "2026-12-15",
   "wd:medtronic:/job/Chennai-Kilpaak-Tamil-Nadu-India/Sales-Representative--I_R81589-1": "2026-12-15",
@@ -1008,10 +1014,10 @@
     ]
    },
    "facets_day": "2026-12-15",
-   "attempt": "2026-12-16T02:00:47.725084+00:00"
+   "attempt": "2026-12-16T15:30:49.557076+00:00"
   },
   "wd/Sabre": {
-   "attempt": "2026-12-16T02:01:01.060477+00:00"
+   "attempt": "2026-12-16T15:31:02.677960+00:00"
   },
   "wd/BlackLine": {
    "facets": {
@@ -1117,7 +1123,7 @@
  },
  "stats": {
   "day": "2026-12-16",
-  "runs": 42,
+  "runs": 43,
   "sent": 4
  }
 }
