@@ -216,14 +216,14 @@
   "sr:ixigo:744000166373859": "2026-12-16",
   "sr:unacademy:743999672726735": "2026-12-16",
   "sr:wise:744000155771274": "2026-12-16",
-  "wd:blackline:/job/Bengaluru/Senior-Salesforce-Administrator_001911": "2026-12-15",
-  "wd:blackline:/job/Bengaluru/Senior-Software-Engineer---Fullstack--Python-Reactjs-_000273": "2026-12-15",
-  "wd:blackline:/job/Bengaluru/Senior-Software-Engineer---Python-Agentic-AI_001553-1": "2026-12-15",
-  "wd:blackline:/job/Bengaluru/Staff-II-Software-Engineer---C----Python_001729": "2026-12-15",
-  "wd:blackline:/job/Bengaluru/Staff-II-Software-Engineer---C-_001600": "2026-12-15",
-  "wd:blackline:/job/Bengaluru/Value-Assurance-Consultant_002099": "2026-12-15",
-  "wd:blackline:/job/Bengaluru/Value-Assurance-Manager_002081": "2026-12-15",
-  "wd:blackline:/job/Bengaluru/Value-Assurance-Senior-Consultant_002098": "2026-12-15",
+  "wd:blackline:/job/Bengaluru/Senior-Salesforce-Administrator_001911": "2026-12-16",
+  "wd:blackline:/job/Bengaluru/Senior-Software-Engineer---Fullstack--Python-Reactjs-_000273": "2026-12-16",
+  "wd:blackline:/job/Bengaluru/Senior-Software-Engineer---Python-Agentic-AI_001553-1": "2026-12-16",
+  "wd:blackline:/job/Bengaluru/Staff-II-Software-Engineer---C----Python_001729": "2026-12-16",
+  "wd:blackline:/job/Bengaluru/Staff-II-Software-Engineer---C-_001600": "2026-12-16",
+  "wd:blackline:/job/Bengaluru/Value-Assurance-Consultant_002099": "2026-12-16",
+  "wd:blackline:/job/Bengaluru/Value-Assurance-Manager_002081": "2026-12-16",
+  "wd:blackline:/job/Bengaluru/Value-Assurance-Senior-Consultant_002098": "2026-12-16",
   "wd:cisco:/job/Bangalore-India/ASIC-Engineer---Spring-Internship-hiring_2032859-1": "2026-12-16",
   "wd:cisco:/job/Bangalore-India/ASIC-Engineer--RTL-2-GDS--power-integrity--static-timing---physical-verification--5-to-7-Years_2034073-1": "2026-12-16",
   "wd:cisco:/job/Bangalore-India/ASIC-Engineer--RTL-2-GDS--power-integrity--static-timing---physical-verification--8--Years_2033841": "2026-12-16",
@@ -992,10 +992,16 @@
    },
    "facets_day": "2026-12-15",
    "complete": true,
-   "attempt": "2026-12-15T12:30:39.696083+00:00"
+   "attempt": "2026-12-16T02:30:41.550200+00:00"
   },
   "wd/Vertex": {
-   "attempt": "2026-12-15T12:30:52.791619+00:00"
+   "attempt": "2026-12-16T02:31:08.532019+00:00",
+   "facets": {
+    "locationCountry": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "facets_day": "2026-12-16"
   },
   "wd/Visa": {
    "attempt": "2026-12-15T13:00:59.287916+00:00"
@@ -1072,7 +1078,7 @@
  },
  "stats": {
   "day": "2026-12-16",
-  "runs": 16,
+  "runs": 17,
   "sent": 0
  }
 }
