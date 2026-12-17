@@ -218,6 +218,9 @@
   "sr:PHONEPELIMITED:1000000000008144": "2026-12-17",
   "sr:PHONEPELIMITED:1000000000008588": "2026-12-17",
   "sr:PHONEPELIMITED:1000000000008763": "2026-12-17",
+  "sr:PHONEPELIMITED:1000000000008872": "2026-12-17",
+  "sr:PHONEPELIMITED:1000000000008878": "2026-12-17",
+  "sr:PHONEPELIMITED:1000000000008884": "2026-12-17",
   "sr:grab:744000149229199": "2026-12-17",
   "sr:grab:744000167600669": "2026-12-17",
   "sr:ixigo:744000156277867": "2026-12-17",
@@ -304,6 +307,19 @@
   "wd:broadridge:/job/Hyderabad-Hi-Tec-City/Technology-Specialist_JR1046262": "2026-12-16",
   "wd:broadridge:/job/Mumbai---Times-Square---Andheri-East/MS-SQL-Developer_JR1088097": "2026-12-17",
   "wd:broadridge:/job/Mumbai---Times-Square---Andheri-East/Technical-Account-Manager_JR1085619": "2026-12-17",
+  "wd:ciena:/job/Gurugram/AI-Engineer-Cyber-Security-Transformation_R031817": "2026-12-17",
+  "wd:ciena:/job/Gurugram/Analyst--Treasury-Operations_R032085": "2026-12-17",
+  "wd:ciena:/job/Gurugram/Analyst-Service-Business-operations_R031887": "2026-12-17",
+  "wd:ciena:/job/Gurugram/Manager--Treasury-Operations_R032026": "2026-12-17",
+  "wd:ciena:/job/Gurugram/Senior-Manager--Credit-Management_R032025": "2026-12-17",
+  "wd:ciena:/job/Gurugram/Software-Engineer--C-Netconf-Yang_R032028": "2026-12-17",
+  "wd:ciena:/job/Gurugram/Specialist--Commercial-Management_R031903": "2026-12-17",
+  "wd:ciena:/job/Gurugram/Talent-Sourcer_R031904": "2026-12-17",
+  "wd:ciena:/job/Mumbai/Account-Manager-Leader_R031574-1": "2026-12-17",
+  "wd:ciena:/job/Mumbai/Senior-Systems-Engineer_R031621": "2026-12-17",
+  "wd:ciena:/job/Remote-Philippines/Compliance-Operations---Technology-Analyst_R031880": "2026-12-17",
+  "wd:ciena:/job/Remote-Philippines/Insider-Risk-Senior-Associate--Corporate-Security-_R032136": "2026-12-17",
+  "wd:ciena:/job/Remote-Philippines/Insider-Risk-Specialist--Corporate-Security-_R032135": "2026-12-17",
   "wd:cisco:/job/Bangalore-India/ASIC-Engineer---Spring-Internship-hiring_2032859-1": "2026-12-16",
   "wd:cisco:/job/Bangalore-India/ASIC-Engineer--RTL-2-GDS--power-integrity--static-timing---physical-verification--5-to-7-Years_2034073-1": "2026-12-16",
   "wd:cisco:/job/Bangalore-India/ASIC-Engineer--RTL-2-GDS--power-integrity--static-timing---physical-verification--8--Years_2033841": "2026-12-16",
@@ -1137,7 +1153,27 @@
   "wd:workday:/job/India-Mumbai/Enterprise-Account-Executive---Large-Enterprise_JR-0106386": "2026-12-16",
   "wd:workday:/job/India-Mumbai/Principal-Solutions-Consultant---HCM_JR-0112141": "2026-12-16"
  },
- "backlog": {},
+ "backlog": {
+  "wd:ciena:/job/Gurugram/Software-Developer---Python---Go_R032234": {
+   "id": "wd:ciena:/job/Gurugram/Software-Developer---Python---Go_R032234",
+   "company": "Ciena",
+   "title": "Software Developer | Python | Go",
+   "location": "Gurugram",
+   "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Gurugram/Software-Developer---Python---Go_R032234",
+   "date": "2026-12-14",
+   "india": true,
+   "meta": [
+    "wd",
+    "ciena.wd5.myworkdayjobs.com",
+    "ciena",
+    "Careers",
+    "/job/Gurugram/Software-Developer---Python---Go_R032234"
+   ],
+   "family": "Go",
+   "needs_stack": false,
+   "added": "2026-12-17"
+  }
+ },
  "queue": [],
  "retries": {},
  "fail_counts": {
@@ -1232,7 +1268,8 @@
   "wd/NVIDIA": 0,
   "wd/Mastercard": 0,
   "wd/Workday": 0,
-  "wd/S&P Global": 0
+  "wd/S&P Global": 0,
+  "wd/Ciena": 0
  },
  "baselined": [
   "gh/razorpaysoftwareprivatelimited",
@@ -1329,7 +1366,8 @@
   "wd/Mastercard",
   "wd/Workday",
   "wd/Vertex",
-  "wd/S&P Global"
+  "wd/S&P Global",
+  "wd/Ciena"
  ],
  "wd": {
   "wd/NVIDIA": {
@@ -1606,10 +1644,19 @@
    "facets_day": "2026-12-16"
   },
   "wd/Ciena": {
-   "attempt": "2026-12-16T22:30:59.769043+00:00"
+   "attempt": "2026-12-17T10:00:59.358366+00:00",
+   "facets": {
+    "locations": [
+     "9eac21cde25301502614d907edad62e4",
+     "9eac21cde2530154b880c72defadefe9",
+     "d7b0daaa3a000182f7a92b8bdd017160"
+    ]
+   },
+   "facets_day": "2026-12-17",
+   "complete": true
   },
   "wd/Sprinklr": {
-   "attempt": "2026-12-16T23:00:59.186163+00:00"
+   "attempt": "2026-12-17T10:01:12.460119+00:00"
   },
   "wd/Medtronic": {
    "facets": {
@@ -1623,7 +1670,7 @@
  },
  "stats": {
   "day": "2026-12-17",
-  "runs": 31,
+  "runs": 32,
   "sent": 4
  }
 }
