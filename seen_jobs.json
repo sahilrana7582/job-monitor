@@ -331,14 +331,24 @@
   "wd:cisco:/job/Bangalore-India/Account-Executive---Identity-Security--Duo-_2026811-1": "2026-12-16",
   "wd:cisco:/job/Bangalore-India/Account-Executive---Splunk_2022871-1": "2026-12-16",
   "wd:cisco:/job/Bangalore-India/Account-Executive--Cybersecurity-Architecture_2027877-1": "2026-12-16",
-  "wd:cisco:/job/Bangalore-India/Cloud-Engineer_2034686": "2026-12-16",
+  "wd:cisco:/job/Bangalore-India/Cloud-Engineer_2034686": "2026-12-18",
+  "wd:cisco:/job/Bangalore-India/Consulting-Engineer_2028534-1": "2026-12-18",
+  "wd:cisco:/job/Bangalore-India/Data-Analyst_2033384": "2026-12-18",
+  "wd:cisco:/job/Bangalore-India/Electrical-Engineer_2026968-1": "2026-12-18",
+  "wd:cisco:/job/Bangalore-India/Electrical-Engineer_2026969": "2026-12-18",
+  "wd:cisco:/job/Bangalore-India/Engineering-Project-Manager_2031210": "2026-12-18",
   "wd:cisco:/job/Bangalore-India/Hardware-Program-Manager---Compliance---Regularoy-program-manager--EMC---5-to-8-Years---Bangalore_2030537-1": "2026-12-16",
-  "wd:cisco:/job/Bangalore-India/Security-Engineer_2028059-1": "2026-12-16",
+  "wd:cisco:/job/Bangalore-India/Security-Engineer_2028059-1": "2026-12-18",
+  "wd:cisco:/job/Bangalore-India/Software-Development-Test-Engineer---8-to-12yrs---L2-L3-Networking-SDWAN--Automation--Python_2030453-1": "2026-12-18",
   "wd:cisco:/job/Bangalore-India/Software-Engineer---LLMs--MCPs--APIs--orchestration--telemetry-and-distributed-systems_2031494": "2026-12-16",
+  "wd:cisco:/job/Bangalore-India/Software-Engineer--Embedded-C--forwarding-protocols---4-10-years---Bangalore-_2025101-1": "2026-12-18",
   "wd:cisco:/job/Bangalore-India/Software-Engineer_2025669": "2026-12-16",
   "wd:cisco:/job/Bangalore-India/Software-Engineer_2027270-1": "2026-12-16",
   "wd:cisco:/job/Bangalore-India/Software-Engineer_2031495": "2026-12-16",
+  "wd:cisco:/job/Bangalore-India/Software-Engineering-Technical-Leader---Golang--Networking---Cloud-Security---12-to-16-yrs_2021800": "2026-12-18",
   "wd:cisco:/job/Bangalore-India/Software-Security-Engineer_2026767-1": "2026-12-16",
+  "wd:cisco:/job/Bangalore-India/Supply-Chain-Regulatory-Program-Manager---EMEA---APJC-ESS-and-India-Regulations_2031429-1": "2026-12-18",
+  "wd:cisco:/job/Bangalore-India/Technical-Marketing-Engineer--TAC---IS-IS--BGP--NX-OS---ACI_2032100": "2026-12-18",
   "wd:cisco:/job/Bayan-Lepas-Malaysia/Manufacturing-Operations-Fulfillment-Project-Manager_2032597": "2026-12-16",
   "wd:cisco:/job/Chennai-India/Inside-Account-Executive_2030055": "2026-12-16",
   "wd:cisco:/job/Mumbai-India/Account-Executive---Portfolio--Service-Provider_2028535-1": "2026-12-16",
@@ -823,6 +833,45 @@
   "wd:statestreet:/job/Mumbai-India/Transfer-Agency---Manager_R-802319": "2026-12-17",
   "wd:statestreet:/job/Mumbai-India/Transfer-Agency---Manager_R-802464": "2026-12-17",
   "wd:statestreet:/job/Mumbai/Inventory-Management---Senior-Manager_R-795070-1": "2026-12-17",
+  "wd:target:": "2026-12-18",
+  "wd:target:/job/BangaloreIndia/Business-Insights-Partner_R0000447102": "2026-12-18",
+  "wd:target:/job/BangaloreIndia/Designer_R0000447543": "2026-12-18",
+  "wd:target:/job/BangaloreIndia/Lead-Specialist-HR-Shared-Services--Target-India_R0000477737": "2026-12-18",
+  "wd:target:/job/BangaloreIndia/Marketplace-New-Business-Development-Associate-1_R0000481148": "2026-12-18",
+  "wd:target:/job/BangaloreIndia/Marketplace-Support---Capability-Development-Specialist_R0000476721": "2026-12-18",
+  "wd:target:/job/BangaloreIndia/Principal-Engineer---Target-India_R0000475692-1": "2026-12-18",
+  "wd:target:/job/BangaloreIndia/Principal-Engineer_R0000374071": "2026-12-18",
+  "wd:target:/job/BangaloreIndia/Principal-Engineer_R0000478195": "2026-12-18",
+  "wd:target:/job/BangaloreIndia/Product-Manager---Organic-Social_R0000481753": "2026-12-18",
+  "wd:target:/job/BangaloreIndia/Senior-Data-Analyst_R0000479233": "2026-12-18",
+  "wd:target:/job/BangaloreIndia/Senior-Engineering-Manager---AdTech_R0000482222": "2026-12-18",
+  "wd:target:/job/BangaloreIndia/Sr-Art-Director_R0000448009": "2026-12-18",
+  "wd:target:/job/BangaloreIndia/Sr-Data-Scientist-Merch_R0000482284": "2026-12-18",
+  "wd:target:/job/BangaloreIndia/Sr-Engineer---Ad-Tech_R0000443600": "2026-12-18",
+  "wd:target:/job/BangaloreIndia/Sr-Engineer---Managed-Kubernetes_R0000453849": "2026-12-18",
+  "wd:target:/job/BangaloreIndia/Sr-Engineer_R0000477032": "2026-12-18",
+  "wd:target:/job/BangaloreIndia/Sr-Engineering-Manager---Target-India_R0000482434": "2026-12-18",
+  "wd:target:/job/BangaloreIndia/Sr-Engineering-Manager_R0000431693": "2026-12-18",
+  "wd:target:/job/BangaloreIndia/Sr-HROC-Specialist---Target-India_R0000476023": "2026-12-18",
+  "wd:target:/job/BangaloreIndia/Sr-Product-Designer_R0000481755": "2026-12-18",
+  "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Analyst---Marketplace-Partner-Experience_R0000480707-1": "2026-12-18",
+  "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Retail-Ops_R0000483035": "2026-12-18",
+  "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Technology_R0000483032-1": "2026-12-18",
+  "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Director--Product-Management---Enterprise-Data-Platform_R0000479728": "2026-12-18",
+  "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Labor-Planning-and-Optimization-Analyst_R0000483939": "2026-12-18",
+  "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Lead-Engineer---Target-India_R0000477452": "2026-12-18",
+  "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Lead-Specialist-Assets-Management-1_R0000483231": "2026-12-18",
+  "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Lead-Specialist-Promo_R0000479555-1": "2026-12-18",
+  "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Principal-Engineer---Target-India_R0000477714-1": "2026-12-18",
+  "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Senior-Marketplace-New-Business-Development-Manager_R0000481773-1": "2026-12-18",
+  "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Sr-Engineer_R0000477711": "2026-12-18",
+  "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Sr-Engineering-Manager---Target-India_R0000442590": "2026-12-18",
+  "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Sr-Engineering-Manager_R0000452216-1": "2026-12-18",
+  "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Sr-Marketplace-Operations-Analyst_R0000481088": "2026-12-18",
+  "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Sr-Product-manager_R0000480930": "2026-12-18",
+  "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/UX-Designer_R0000482200": "2026-12-18",
+  "wd:target:/job/Tower-02-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Director-Product-Management_R0000483366": "2026-12-18",
+  "wd:target:/job/Tower-02-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Lead-Engineer--Backend_R0000387028": "2026-12-18",
   "wd:vertexinc:/job/Hyderabad-India/Delivery-Director_JR102770-1": "2026-12-17",
   "wd:vertexinc:/job/Hyderabad-India/Delivery-Innovitaion-Associate_JR102792": "2026-12-17",
   "wd:vertexinc:/job/Hyderabad-India/Director---Software-Engineering_JR102707-1": "2026-12-17",
@@ -1206,7 +1255,179 @@
   "wd:workday:/job/India-Mumbai/Enterprise-Account-Executive---Large-Enterprise_JR-0106386": "2026-12-16",
   "wd:workday:/job/India-Mumbai/Principal-Solutions-Consultant---HCM_JR-0112141": "2026-12-16"
  },
- "backlog": {},
+ "backlog": {
+  "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Engineer---Target-India_R0000482679": {
+   "id": "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Engineer---Target-India_R0000482679",
+   "company": "Target",
+   "title": "Engineer - Target India",
+   "location": "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
+   "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Engineer---Target-India_R0000482679",
+   "date": "2026-12-17",
+   "india": true,
+   "meta": [
+    "wd",
+    "target.wd5.myworkdayjobs.com",
+    "target",
+    "targetcareers",
+    "/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Engineer---Target-India_R0000482679"
+   ],
+   "family": "Software Engineer",
+   "needs_stack": true,
+   "added": "2026-12-18"
+  },
+  "wd:cisco:/job/Bangalore-India/DevOps-Infrastructure-Engineer_2033530-1": {
+   "id": "wd:cisco:/job/Bangalore-India/DevOps-Infrastructure-Engineer_2033530-1",
+   "company": "Cisco",
+   "title": "DevOps Infrastructure Engineer",
+   "location": "Bangalore, India",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/DevOps-Infrastructure-Engineer_2033530-1",
+   "date": "2026-12-18",
+   "india": true,
+   "meta": [
+    "wd",
+    "cisco.wd5.myworkdayjobs.com",
+    "cisco",
+    "Cisco_Careers",
+    "/job/Bangalore-India/DevOps-Infrastructure-Engineer_2033530-1"
+   ],
+   "family": "Platform / DevOps",
+   "needs_stack": false,
+   "added": "2026-12-18"
+  },
+  "wd:cisco:/job/Bangalore-India/Software-Engineer_2026385": {
+   "id": "wd:cisco:/job/Bangalore-India/Software-Engineer_2026385",
+   "company": "Cisco",
+   "title": "Software Engineer",
+   "location": "Bangalore, India",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2026385",
+   "date": "2026-12-18",
+   "india": true,
+   "meta": [
+    "wd",
+    "cisco.wd5.myworkdayjobs.com",
+    "cisco",
+    "Cisco_Careers",
+    "/job/Bangalore-India/Software-Engineer_2026385"
+   ],
+   "family": "Software Engineer",
+   "needs_stack": true,
+   "added": "2026-12-18"
+  },
+  "wd:cisco:/job/Bangalore-India/Software-Engineer--IS-IS--BGP--SR-and-MPLS--CCIE--8---Years_2033001-1": {
+   "id": "wd:cisco:/job/Bangalore-India/Software-Engineer--IS-IS--BGP--SR-and-MPLS--CCIE--8---Years_2033001-1",
+   "company": "Cisco",
+   "title": "Software Engineer- IS-IS, BGP, SR and MPLS- CCIE- 8 + Years",
+   "location": "Bangalore, India",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer--IS-IS--BGP--SR-and-MPLS--CCIE--8---Years_2033001-1",
+   "date": "2026-12-18",
+   "india": true,
+   "meta": [
+    "wd",
+    "cisco.wd5.myworkdayjobs.com",
+    "cisco",
+    "Cisco_Careers",
+    "/job/Bangalore-India/Software-Engineer--IS-IS--BGP--SR-and-MPLS--CCIE--8---Years_2033001-1"
+   ],
+   "family": "Software Engineer",
+   "needs_stack": true,
+   "added": "2026-12-18"
+  },
+  "wd:cisco:/job/Bangalore-India/Software-Engineer_2030976": {
+   "id": "wd:cisco:/job/Bangalore-India/Software-Engineer_2030976",
+   "company": "Cisco",
+   "title": "Software Engineer",
+   "location": "Bangalore, India",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2030976",
+   "date": "2026-12-17",
+   "india": true,
+   "meta": [
+    "wd",
+    "cisco.wd5.myworkdayjobs.com",
+    "cisco",
+    "Cisco_Careers",
+    "/job/Bangalore-India/Software-Engineer_2030976"
+   ],
+   "family": "Software Engineer",
+   "needs_stack": true,
+   "added": "2026-12-18"
+  },
+  "wd:cisco:/job/Bangalore-India/Software-Engineer_2030983": {
+   "id": "wd:cisco:/job/Bangalore-India/Software-Engineer_2030983",
+   "company": "Cisco",
+   "title": "Software Engineer",
+   "location": "Bangalore, India",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2030983",
+   "date": "2026-12-17",
+   "india": true,
+   "meta": [
+    "wd",
+    "cisco.wd5.myworkdayjobs.com",
+    "cisco",
+    "Cisco_Careers",
+    "/job/Bangalore-India/Software-Engineer_2030983"
+   ],
+   "family": "Software Engineer",
+   "needs_stack": true,
+   "added": "2026-12-18"
+  },
+  "wd:cisco:/job/Bangalore-India/Software-Engineer_2031093-1": {
+   "id": "wd:cisco:/job/Bangalore-India/Software-Engineer_2031093-1",
+   "company": "Cisco",
+   "title": "Software Engineer",
+   "location": "Bangalore, India",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031093-1",
+   "date": "2026-12-17",
+   "india": true,
+   "meta": [
+    "wd",
+    "cisco.wd5.myworkdayjobs.com",
+    "cisco",
+    "Cisco_Careers",
+    "/job/Bangalore-India/Software-Engineer_2031093-1"
+   ],
+   "family": "Software Engineer",
+   "needs_stack": true,
+   "added": "2026-12-18"
+  },
+  "wd:cisco:/job/Bangalore-India/Software-Engineer---Python--Go-and-Java---cloud-platforms------7-10-Years-_2029845-1": {
+   "id": "wd:cisco:/job/Bangalore-India/Software-Engineer---Python--Go-and-Java---cloud-platforms------7-10-Years-_2029845-1",
+   "company": "Cisco",
+   "title": "Software Engineer | Python, Go and Java | cloud platforms  :: (7-10 Years)",
+   "location": "Bangalore, India",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer---Python--Go-and-Java---cloud-platforms------7-10-Years-_2029845-1",
+   "date": "2026-12-17",
+   "india": true,
+   "meta": [
+    "wd",
+    "cisco.wd5.myworkdayjobs.com",
+    "cisco",
+    "Cisco_Careers",
+    "/job/Bangalore-India/Software-Engineer---Python--Go-and-Java---cloud-platforms------7-10-Years-_2029845-1"
+   ],
+   "family": "Go",
+   "needs_stack": false,
+   "added": "2026-12-18"
+  },
+  "wd:cisco:/job/Bangalore-India/Software-Engineer_2032995-1": {
+   "id": "wd:cisco:/job/Bangalore-India/Software-Engineer_2032995-1",
+   "company": "Cisco",
+   "title": "Software Engineer",
+   "location": "Bangalore, India",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2032995-1",
+   "date": "2026-12-17",
+   "india": true,
+   "meta": [
+    "wd",
+    "cisco.wd5.myworkdayjobs.com",
+    "cisco",
+    "Cisco_Careers",
+    "/job/Bangalore-India/Software-Engineer_2032995-1"
+   ],
+   "family": "Software Engineer",
+   "needs_stack": true,
+   "added": "2026-12-18"
+  }
+ },
  "queue": [],
  "retries": {},
  "fail_counts": {
@@ -1302,7 +1523,8 @@
   "wd/Mastercard": 0,
   "wd/Workday": 0,
   "wd/S&P Global": 0,
-  "wd/Ciena": 0
+  "wd/Ciena": 0,
+  "wd/Target": 0
  },
  "baselined": [
   "gh/razorpaysoftwareprivatelimited",
@@ -1400,7 +1622,8 @@
   "wd/Workday",
   "wd/Vertex",
   "wd/S&P Global",
-  "wd/Ciena"
+  "wd/Ciena",
+  "wd/Target"
  ],
  "wd": {
   "wd/NVIDIA": {
@@ -1487,10 +1710,19 @@
    "attempt": "2026-12-18T04:01:08.552247+00:00"
   },
   "wd/Target": {
-   "attempt": "2026-12-17T14:01:02.658731+00:00"
+   "attempt": "2026-12-18T04:30:49.809920+00:00",
+   "facets": {
+    "locations": [
+     "daccab9f1d2501dacfb791d63b57fc1f",
+     "daccab9f1d2501a2d37c03e63b579a27",
+     "59e9621f606d1021c2443eeeafba0000",
+     "e2db0579f9c901fb155473b09f056c7a"
+    ]
+   },
+   "facets_day": "2026-12-18"
   },
   "wd/Cisco": {
-   "attempt": "2026-12-17T14:30:51.340475+00:00",
+   "attempt": "2026-12-18T04:31:04.792429+00:00",
    "facets": {
     "locations": [
      "0696c83bbe641001f4f0800dae0d0000",
@@ -1703,7 +1935,7 @@
  },
  "stats": {
   "day": "2026-12-18",
-  "runs": 20,
+  "runs": 21,
   "sent": 0
  }
 }
