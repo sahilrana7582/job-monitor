@@ -965,6 +965,7 @@
   "wd:visa:/job/IN---Mumbai-India/Sr-Business-Development-Manager_REF091119W": "2026-12-16",
   "wd:walmart:": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/Director--Data-Science_R-2728016-1": "2026-12-17",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/GROUP-DIRECTOR--SOFTWARE-ENGINEERING_R-2740674-1": "2026-12-18",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/MANAGER--FINANCE_R-2720633": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/MANAGER--SECURITY_R-2615952": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/MANAGER--SECURITY_R-2617462": "2026-12-15",
@@ -992,6 +993,7 @@
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Manager--Administrative-Support_R-2606240": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--PRINCIPAL--SOFTWARE-ENGINEER_R-2370470": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--PRINCIPAL--SOFTWARE-ENGINEER_R-2727238": "2026-12-15",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--SENIOR--SOFTWARE-ENGINEER_R-2655375-1": "2026-12-18",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2370464": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2600904-1": "2026-12-17",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2614527": "2026-12-15",
@@ -1072,6 +1074,7 @@
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--DATA-SCIENTIST_R-2697734": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--DATA-SCIENTIST_R-2713980": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--PRODUCT-MANAGER_R-2680131": "2026-12-15",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--PRODUCT-MANAGER_R-2725910": "2026-12-18",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--SOFTWARE-ENGINEER--Spark--Hive--BigQuery--Python-_R-2697645": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--SOFTWARE-ENGINEER_R-2628247": "2026-12-18",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--SOFTWARE-ENGINEER_R-2682694": "2026-12-15",
@@ -1104,6 +1107,8 @@
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/XMLNAME--IND--PRINCIPAL--SOFTWARE-ENGINEER_R-2677809": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/XMLNAME--IND--PRINCIPAL--SOFTWARE-ENGINEER_R-2700012": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/XMLNAME--IND--PRINCIPAL--SOFTWARE-ENGINEER_R-2728006": "2026-12-15",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/XMLNAME--IND--SENIOR--DATA-SCIENTIST_R-2731229-1": "2026-12-18",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/XMLNAME--IND--SENIOR-DIRECTOR--TECHNICAL-PROGRAM-MANAGEMENT_R-2611361-1": "2026-12-18",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/XMLNAME--IND--SENIOR-MANAGER--SOFTWARE-ENGINEERING_R-2701348": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2656781": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2656784": "2026-12-15",
@@ -1760,10 +1765,10 @@
    },
    "facets_day": "2026-12-15",
    "complete": true,
-   "attempt": "2026-12-18T03:00:51.694260+00:00"
+   "attempt": "2026-12-18T16:00:57.310589+00:00"
   },
   "wd/Intel": {
-   "attempt": "2026-12-18T03:01:04.785475+00:00",
+   "attempt": "2026-12-18T16:01:10.465681+00:00",
    "facets": {
     "locations": [
      "1e4a4eb3adf101f44070f976bf8184cf",
@@ -2004,7 +2009,7 @@
  },
  "stats": {
   "day": "2026-12-18",
-  "runs": 43,
+  "runs": 44,
   "sent": 2
  }
 }
