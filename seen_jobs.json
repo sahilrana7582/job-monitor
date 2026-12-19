@@ -778,6 +778,7 @@
   "wd:paypal:/job/Bangalore-Karnataka-India/Sr-Manager--Accounting--Product-Controllership-_R0138613": "2026-12-19",
   "wd:paypal:/job/Bangalore-Karnataka-India/Sr-Manager--Technical-Account-Management_R0139560-1": "2026-12-19",
   "wd:paypal:/job/Bangalore-Karnataka-India/Sr-Recruiter_R0138298": "2026-12-19",
+  "wd:paypal:/job/Bangalore-Karnataka-India/Sr-Software-Engineer--Back-End_R0139594-1": "2026-12-19",
   "wd:paypal:/job/Bangalore-Karnataka-India/Sr-Software-Engineer--Python_R0139087-1": "2026-12-19",
   "wd:paypal:/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139465": "2026-12-19",
   "wd:paypal:/job/Bangalore-Karnataka-India/Staff-Machine-Learning-Engineer--Fraud--Crypto---Debit-Card-_R0139151": "2026-12-19",
@@ -1454,25 +1455,6 @@
   "wd:workday:/job/India-Mumbai/Principal-Solutions-Consultant---HCM_JR-0112141": "2026-12-16"
  },
  "backlog": {
-  "wd:paypal:/job/Bangalore-Karnataka-India/Sr-Software-Engineer--Back-End_R0139594-1": {
-   "id": "wd:paypal:/job/Bangalore-Karnataka-India/Sr-Software-Engineer--Back-End_R0139594-1",
-   "company": "PayPal",
-   "title": "Sr Software Engineer, Back End",
-   "location": "2 Locations",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer--Back-End_R0139594-1",
-   "date": "2026-12-18",
-   "india": true,
-   "meta": [
-    "wd",
-    "paypal.wd1.myworkdayjobs.com",
-    "paypal",
-    "jobs",
-    "/job/Bangalore-Karnataka-India/Sr-Software-Engineer--Back-End_R0139594-1"
-   ],
-   "family": "Backend",
-   "needs_stack": true,
-   "added": "2026-12-19"
-  },
   "wd:paypal:/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138645-1": {
    "id": "wd:paypal:/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138645-1",
    "company": "PayPal",
@@ -2025,10 +2007,10 @@
    },
    "facets_day": "2026-12-15",
    "complete": true,
-   "attempt": "2026-12-19T09:30:39.716839+00:00"
+   "attempt": "2026-12-19T22:31:02.141688+00:00"
   },
   "wd/Vertex": {
-   "attempt": "2026-12-19T09:30:52.913990+00:00",
+   "attempt": "2026-12-19T22:31:15.245451+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2200,7 +2182,7 @@
  },
  "stats": {
   "day": "2026-12-20",
-  "runs": 8,
-  "sent": 1
+  "runs": 9,
+  "sent": 2
  }
 }
