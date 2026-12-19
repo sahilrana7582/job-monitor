@@ -346,6 +346,7 @@
   "wd:cisco:/job/Bangalore-India/Security-Engineer_2028059-1": "2026-12-18",
   "wd:cisco:/job/Bangalore-India/Software-Development-Test-Engineer---8-to-12yrs---L2-L3-Networking-SDWAN--Automation--Python_2030453-1": "2026-12-18",
   "wd:cisco:/job/Bangalore-India/Software-Engineer---LLMs--MCPs--APIs--orchestration--telemetry-and-distributed-systems_2031494": "2026-12-16",
+  "wd:cisco:/job/Bangalore-India/Software-Engineer---Python--Go-and-Java---cloud-platforms------7-10-Years-_2029845-1": "2026-12-19",
   "wd:cisco:/job/Bangalore-India/Software-Engineer--Embedded-C--forwarding-protocols---4-10-years---Bangalore-_2025101-1": "2026-12-18",
   "wd:cisco:/job/Bangalore-India/Software-Engineer--IS-IS--BGP--SR-and-MPLS--CCIE--8---Years_2033001-1": "2026-12-19",
   "wd:cisco:/job/Bangalore-India/Software-Engineer_2025669": "2026-12-16",
@@ -355,6 +356,7 @@
   "wd:cisco:/job/Bangalore-India/Software-Engineer_2030983": "2026-12-19",
   "wd:cisco:/job/Bangalore-India/Software-Engineer_2031093-1": "2026-12-19",
   "wd:cisco:/job/Bangalore-India/Software-Engineer_2031495": "2026-12-16",
+  "wd:cisco:/job/Bangalore-India/Software-Engineer_2032995-1": "2026-12-19",
   "wd:cisco:/job/Bangalore-India/Software-Engineering-Technical-Leader---Golang--Networking---Cloud-Security---12-to-16-yrs_2021800": "2026-12-18",
   "wd:cisco:/job/Bangalore-India/Software-Security-Engineer_2026767-1": "2026-12-16",
   "wd:cisco:/job/Bangalore-India/Supply-Chain-Regulatory-Program-Manager---EMEA---APJC-ESS-and-India-Regulations_2031429-1": "2026-12-18",
@@ -1315,46 +1317,7 @@
   "wd:workday:/job/India-Mumbai/Enterprise-Account-Executive---Large-Enterprise_JR-0106386": "2026-12-16",
   "wd:workday:/job/India-Mumbai/Principal-Solutions-Consultant---HCM_JR-0112141": "2026-12-16"
  },
- "backlog": {
-  "wd:cisco:/job/Bangalore-India/Software-Engineer---Python--Go-and-Java---cloud-platforms------7-10-Years-_2029845-1": {
-   "id": "wd:cisco:/job/Bangalore-India/Software-Engineer---Python--Go-and-Java---cloud-platforms------7-10-Years-_2029845-1",
-   "company": "Cisco",
-   "title": "Software Engineer | Python, Go and Java | cloud platforms  :: (7-10 Years)",
-   "location": "Bangalore, India",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer---Python--Go-and-Java---cloud-platforms------7-10-Years-_2029845-1",
-   "date": "2026-12-17",
-   "india": true,
-   "meta": [
-    "wd",
-    "cisco.wd5.myworkdayjobs.com",
-    "cisco",
-    "Cisco_Careers",
-    "/job/Bangalore-India/Software-Engineer---Python--Go-and-Java---cloud-platforms------7-10-Years-_2029845-1"
-   ],
-   "family": "Go",
-   "needs_stack": false,
-   "added": "2026-12-18"
-  },
-  "wd:cisco:/job/Bangalore-India/Software-Engineer_2032995-1": {
-   "id": "wd:cisco:/job/Bangalore-India/Software-Engineer_2032995-1",
-   "company": "Cisco",
-   "title": "Software Engineer",
-   "location": "Bangalore, India",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2032995-1",
-   "date": "2026-12-17",
-   "india": true,
-   "meta": [
-    "wd",
-    "cisco.wd5.myworkdayjobs.com",
-    "cisco",
-    "Cisco_Careers",
-    "/job/Bangalore-India/Software-Engineer_2032995-1"
-   ],
-   "family": "Software Engineer",
-   "needs_stack": true,
-   "added": "2026-12-18"
-  }
- },
+ "backlog": {},
  "queue": [],
  "retries": {},
  "fail_counts": {
@@ -1727,7 +1690,7 @@
    "facets_day": "2026-12-16"
   },
   "wd/Wells Fargo": {
-   "attempt": "2026-12-18T21:01:07.016397+00:00",
+   "attempt": "2026-12-19T11:01:02.481098+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -1863,7 +1826,7 @@
  },
  "stats": {
   "day": "2026-12-19",
-  "runs": 32,
-  "sent": 4
+  "runs": 33,
+  "sent": 5
  }
 }
