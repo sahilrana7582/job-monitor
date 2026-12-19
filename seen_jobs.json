@@ -927,6 +927,25 @@
   "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/UX-Designer_R0000482200": "2026-12-18",
   "wd:target:/job/Tower-02-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Director-Product-Management_R0000483366": "2026-12-18",
   "wd:target:/job/Tower-02-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Lead-Engineer--Backend_R0000387028": "2026-12-18",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Associate-Editorial-Operations-Administrator--Bangalore_JREQ202697": "2026-12-19",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Associate-Solutions-Architect--M-A-_JREQ202802": "2026-12-19",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Correspondent---Tech--Media---Telecommunications--TMT-_JREQ202860-1": "2026-12-19",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Director--Supplier---Contract-Management_JREQ205243-1": "2026-12-19",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Internal-Audit---Senior---Manager_JREQ206716": "2026-12-19",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Lead-AI-Forward-Engineer_JREQ197282": "2026-12-19",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Lead-Penetration-Tester_JREQ206221-1": "2026-12-19",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Lead-Security-Engineer_JREQ202804": "2026-12-19",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Polling-Correspondent_JREQ204519": "2026-12-19",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Senior-Business-Development-Manager---Hunting-for-SaaS-Sales_JREQ204470": "2026-12-19",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Senior-Lead-Analysts---Data-Management-and-Modeling_JREQ203595": "2026-12-19",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Senior-Privacy-Engineer---Automation---Data-Mapping_JREQ204436": "2026-12-19",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Senior-Software-Engineer---AI-I_JREQ199503": "2026-12-19",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Senior-Software-Engineer-I_JREQ204760": "2026-12-19",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Staff-Engineer-I_JREQ206432": "2026-12-19",
+  "wd:thomsonreuters:/job/India-Hyderabad-Telangana/Analyst---Global-Trade-Content_JREQ203845": "2026-12-19",
+  "wd:thomsonreuters:/job/India-Hyderabad-Telangana/Associate-QA---E-File-Analyst--1120---1065-Tax-Forms-_JREQ206223": "2026-12-19",
+  "wd:thomsonreuters:/job/India-Hyderabad-Telangana/Implementation-Consultant--ERP_JREQ206731": "2026-12-19",
+  "wd:thomsonreuters:/job/United-States-of-America-Eagan-Minnesota/Lead-Applied-Scientist_JREQ198519-1": "2026-12-19",
   "wd:vertexinc:/job/Hyderabad-India/Delivery-Director_JR102770-1": "2026-12-17",
   "wd:vertexinc:/job/Hyderabad-India/Delivery-Innovitaion-Associate_JR102792": "2026-12-17",
   "wd:vertexinc:/job/Hyderabad-India/Director---Software-Engineering_JR102707-1": "2026-12-17",
@@ -1317,7 +1336,27 @@
   "wd:workday:/job/India-Mumbai/Enterprise-Account-Executive---Large-Enterprise_JR-0106386": "2026-12-16",
   "wd:workday:/job/India-Mumbai/Principal-Solutions-Consultant---HCM_JR-0112141": "2026-12-16"
  },
- "backlog": {},
+ "backlog": {
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Senior-Software-Engineer-I_JREQ204786-1": {
+   "id": "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Senior-Software-Engineer-I_JREQ204786-1",
+   "company": "Thomson Reuters",
+   "title": "Senior Software Engineer - NodeJS/GenAI",
+   "location": "Unknown",
+   "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/India-Bengaluru-Karnataka/Senior-Software-Engineer-I_JREQ204786-1",
+   "date": "2026-12-18",
+   "india": true,
+   "meta": [
+    "wd",
+    "thomsonreuters.wd5.myworkdayjobs.com",
+    "thomsonreuters",
+    "External_Career_Site",
+    "/job/India-Bengaluru-Karnataka/Senior-Software-Engineer-I_JREQ204786-1"
+   ],
+   "family": "Software Engineer",
+   "needs_stack": true,
+   "added": "2026-12-19"
+  }
+ },
  "queue": [],
  "retries": {},
  "fail_counts": {
@@ -1514,7 +1553,8 @@
   "wd/Vertex",
   "wd/S&P Global",
   "wd/Ciena",
-  "wd/Target"
+  "wd/Target",
+  "wd/Thomson Reuters"
  ],
  "wd": {
   "wd/NVIDIA": {
@@ -1715,7 +1755,7 @@
     ]
    },
    "facets_day": "2026-12-15",
-   "attempt": "2026-12-18T22:30:59.756750+00:00"
+   "attempt": "2026-12-19T12:30:55.037602+00:00"
   },
   "wd/Broadcom": {
    "attempt": "2026-12-18T23:01:07.454119+00:00",
@@ -1826,7 +1866,7 @@
  },
  "stats": {
   "day": "2026-12-19",
-  "runs": 35,
+  "runs": 36,
   "sent": 5
  }
 }
