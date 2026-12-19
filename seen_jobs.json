@@ -242,6 +242,26 @@
   "wd:blackline:/job/Bengaluru/Value-Assurance-Consultant_002099": "2026-12-19",
   "wd:blackline:/job/Bengaluru/Value-Assurance-Manager_002081": "2026-12-19",
   "wd:blackline:/job/Bengaluru/Value-Assurance-Senior-Consultant_002098": "2026-12-19",
+  "wd:blackrock:/job/Bengaluru-India/Associate---Fund-Accounting_R267305": "2026-12-19",
+  "wd:blackrock:/job/Bengaluru-India/Director---Private-Markets-Data-Services_R266778": "2026-12-19",
+  "wd:blackrock:/job/Bengaluru-India/Vice-President--Alternatives-Fund-Accounting--NE--2973_R267306": "2026-12-19",
+  "wd:blackrock:/job/Gurugram-India/Associate--Data-Engineer-Workplace-Data---Insights_R266668": "2026-12-19",
+  "wd:blackrock:/job/Gurugram-India/Associate--Enterprise-Resilience_R267098": "2026-12-19",
+  "wd:blackrock:/job/Gurugram-India/Corporate-Actions--Tech---Ops--Associate_R266995": "2026-12-19",
+  "wd:blackrock:/job/Gurugram-India/Data-Steward--Vice-President_R267039": "2026-12-19",
+  "wd:blackrock:/job/Gurugram-India/Global-Revenue--Associate_R267127": "2026-12-19",
+  "wd:blackrock:/job/Gurugram-India/HR-Risk-and-Operational-Excellence---Vice-President_R267244-1": "2026-12-19",
+  "wd:blackrock:/job/Gurugram-India/Python-Developer--Securities-Lending---BlackRock-Global-Markets--Associate_R267053": "2026-12-19",
+  "wd:blackrock:/job/Gurugram-India/Travel---Expense--Finance---Strategy--Associate_R267393": "2026-12-19",
+  "wd:blackrock:/job/MU8-South-A-Wing-7-10-Floor-Nesco-IT-Park-Tower-4-Western-Express-Highway-Mumbai/Fund-Accounting--Private-Credit--Associate_R266171": "2026-12-19",
+  "wd:blackrock:/job/Mumbai-India/Analyst-Associate---Private-Credit--Middle-Office-Operations_R266727": "2026-12-19",
+  "wd:blackrock:/job/Mumbai-India/Associate---Capital-Deployment-and-Liquidity-Management_R267378": "2026-12-19",
+  "wd:blackrock:/job/Mumbai-India/Associate--Full-Stack-Engineer_R260054": "2026-12-19",
+  "wd:blackrock:/job/Mumbai-India/Associate--Investment-Accounting_R266326": "2026-12-19",
+  "wd:blackrock:/job/Mumbai-India/Risk---Quantitative-Strats--Private-Financing-Solutions--PFS---Vice-President_R267273": "2026-12-19",
+  "wd:blackrock:/job/Mumbai-India/Risk---Quantitative-Strats--Public-Markets---Associate_R267275": "2026-12-19",
+  "wd:blackrock:/job/Mumbai-India/VP---Senior-Data-Engineer--Python-Snowflake-Apache-Airflow-_R264460": "2026-12-19",
+  "wd:blackrock:/job/Mumbai-India/Valuation-Governance--Tech---Ops--Associate_R267301": "2026-12-19",
   "wd:broadcom:/job/IND-Bangalore-Electronic-City---S1/BackEnd-Physical-Design-Engineer_R028094": "2026-12-17",
   "wd:broadcom:/job/IND-Bangalore-Electronic-City---S1/BackEnd-Physical-Design-Engineer_R028095": "2026-12-17",
   "wd:broadcom:/job/IND-Bangalore-Electronic-City---S1/BackEnd-Physical-Design-Engineer_R028096": "2026-12-17",
@@ -1554,7 +1574,8 @@
   "wd/S&P Global",
   "wd/Ciena",
   "wd/Target",
-  "wd/Thomson Reuters"
+  "wd/Thomson Reuters",
+  "wd/BlackRock"
  ],
  "wd": {
   "wd/NVIDIA": {
@@ -1804,7 +1825,16 @@
    "attempt": "2026-12-19T15:01:13.193492+00:00"
   },
   "wd/BlackRock": {
-   "attempt": "2026-12-19T01:30:57.405717+00:00"
+   "attempt": "2026-12-19T15:31:11.560587+00:00",
+   "facets": {
+    "locations": [
+     "131d7f8fcf9f0108d331d757f750f5cd",
+     "131d7f8fcf9f01c37cbb7257f7507dcd",
+     "21690a179f6401eb5b518547bb009a8c",
+     "131d7f8fcf9f014033ba3257f75037cd"
+    ]
+   },
+   "facets_day": "2026-12-19"
   },
   "wd/LSEG": {
    "attempt": "2026-12-19T02:01:03.333508+00:00"
@@ -1866,7 +1896,7 @@
  },
  "stats": {
   "day": "2026-12-19",
-  "runs": 41,
+  "runs": 42,
   "sent": 5
  }
 }
