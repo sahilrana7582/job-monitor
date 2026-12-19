@@ -338,6 +338,7 @@
   "wd:cisco:/job/Bangalore-India/Cloud-Engineer_2034686": "2026-12-18",
   "wd:cisco:/job/Bangalore-India/Consulting-Engineer_2028534-1": "2026-12-18",
   "wd:cisco:/job/Bangalore-India/Data-Analyst_2033384": "2026-12-18",
+  "wd:cisco:/job/Bangalore-India/DevOps-Infrastructure-Engineer_2033530-1": "2026-12-19",
   "wd:cisco:/job/Bangalore-India/Electrical-Engineer_2026968-1": "2026-12-18",
   "wd:cisco:/job/Bangalore-India/Electrical-Engineer_2026969": "2026-12-18",
   "wd:cisco:/job/Bangalore-India/Engineering-Project-Manager_2031210": "2026-12-18",
@@ -903,6 +904,7 @@
   "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Retail-Ops_R0000483035": "2026-12-18",
   "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Technology_R0000483032-1": "2026-12-18",
   "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Director--Product-Management---Enterprise-Data-Platform_R0000479728": "2026-12-18",
+  "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Engineer---Target-India_R0000482679": "2026-12-19",
   "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Labor-Planning-and-Optimization-Analyst_R0000483939": "2026-12-18",
   "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Lead-Engineer---Target-India_R0000477452": "2026-12-18",
   "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Lead-Specialist-Assets-Management-1_R0000483231": "2026-12-18",
@@ -1306,44 +1308,6 @@
   "wd:workday:/job/India-Mumbai/Principal-Solutions-Consultant---HCM_JR-0112141": "2026-12-16"
  },
  "backlog": {
-  "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Engineer---Target-India_R0000482679": {
-   "id": "wd:target:/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Engineer---Target-India_R0000482679",
-   "company": "Target",
-   "title": "Engineer - Target India",
-   "location": "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
-   "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Engineer---Target-India_R0000482679",
-   "date": "2026-12-17",
-   "india": true,
-   "meta": [
-    "wd",
-    "target.wd5.myworkdayjobs.com",
-    "target",
-    "targetcareers",
-    "/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Engineer---Target-India_R0000482679"
-   ],
-   "family": "Software Engineer",
-   "needs_stack": true,
-   "added": "2026-12-18"
-  },
-  "wd:cisco:/job/Bangalore-India/DevOps-Infrastructure-Engineer_2033530-1": {
-   "id": "wd:cisco:/job/Bangalore-India/DevOps-Infrastructure-Engineer_2033530-1",
-   "company": "Cisco",
-   "title": "DevOps Infrastructure Engineer",
-   "location": "Bangalore, India",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/DevOps-Infrastructure-Engineer_2033530-1",
-   "date": "2026-12-18",
-   "india": true,
-   "meta": [
-    "wd",
-    "cisco.wd5.myworkdayjobs.com",
-    "cisco",
-    "Cisco_Careers",
-    "/job/Bangalore-India/DevOps-Infrastructure-Engineer_2033530-1"
-   ],
-   "family": "Platform / DevOps",
-   "needs_stack": false,
-   "added": "2026-12-18"
-  },
   "wd:cisco:/job/Bangalore-India/Software-Engineer_2026385": {
    "id": "wd:cisco:/job/Bangalore-India/Software-Engineer_2026385",
    "company": "Cisco",
@@ -1978,7 +1942,7 @@
    "facets_day": "2026-12-16"
   },
   "wd/Ciena": {
-   "attempt": "2026-12-18T14:01:32.350023+00:00",
+   "attempt": "2026-12-19T04:01:06.386109+00:00",
    "facets": {
     "locations": [
      "9eac21cde25301502614d907edad62e4",
@@ -2004,7 +1968,7 @@
  },
  "stats": {
   "day": "2026-12-19",
-  "runs": 18,
-  "sent": 2
+  "runs": 19,
+  "sent": 3
  }
 }
