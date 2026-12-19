@@ -1451,7 +1451,8 @@
   "wd/Workday": 0,
   "wd/S&P Global": 0,
   "wd/Ciena": 0,
-  "wd/Target": 0
+  "wd/Target": 0,
+  "wd/Adobe": 1
  },
  "baselined": [
   "gh/razorpaysoftwareprivatelimited",
@@ -1634,10 +1635,10 @@
    "attempt": "2026-12-19T07:30:54.560709+00:00"
   },
   "wd/Adobe": {
-   "attempt": "2026-12-18T17:01:11.516877+00:00"
+   "attempt": "2026-12-19T08:00:46.597941+00:00"
   },
   "wd/Target": {
-   "attempt": "2026-12-18T17:31:03.700141+00:00",
+   "attempt": "2026-12-19T08:00:59.716543+00:00",
    "facets": {
     "locations": [
      "daccab9f1d2501dacfb791d63b57fc1f",
@@ -1862,7 +1863,7 @@
  },
  "stats": {
   "day": "2026-12-19",
-  "runs": 26,
+  "runs": 27,
   "sent": 4
  }
 }
