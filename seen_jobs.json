@@ -389,20 +389,21 @@
   "wd:broadridge:/job/Hyderabad-Hi-Tec-City/Technology-Specialist_JR1046262": "2026-12-16",
   "wd:broadridge:/job/Mumbai---Times-Square---Andheri-East/MS-SQL-Developer_JR1088097": "2026-12-17",
   "wd:broadridge:/job/Mumbai---Times-Square---Andheri-East/Technical-Account-Manager_JR1085619": "2026-12-17",
-  "wd:ciena:/job/Gurugram/AI-Engineer-Cyber-Security-Transformation_R031817": "2026-12-17",
-  "wd:ciena:/job/Gurugram/Analyst--Treasury-Operations_R032085": "2026-12-17",
-  "wd:ciena:/job/Gurugram/Analyst-Service-Business-operations_R031887": "2026-12-17",
-  "wd:ciena:/job/Gurugram/Manager--Treasury-Operations_R032026": "2026-12-17",
-  "wd:ciena:/job/Gurugram/Senior-Manager--Credit-Management_R032025": "2026-12-17",
+  "wd:ciena:/job/Gurugram/AI-Engineer-Cyber-Security-Transformation_R031817": "2026-12-20",
+  "wd:ciena:/job/Gurugram/Analyst--Treasury-Operations_R032085": "2026-12-20",
+  "wd:ciena:/job/Gurugram/Analyst-Service-Business-operations_R031887": "2026-12-20",
+  "wd:ciena:/job/Gurugram/Manager--Treasury-Operations_R032026": "2026-12-20",
+  "wd:ciena:/job/Gurugram/Senior-Manager--Credit-Management_R032025": "2026-12-20",
   "wd:ciena:/job/Gurugram/Software-Developer---Python---Go_R032234": "2026-12-18",
-  "wd:ciena:/job/Gurugram/Software-Engineer--C-Netconf-Yang_R032028": "2026-12-17",
-  "wd:ciena:/job/Gurugram/Specialist--Commercial-Management_R031903": "2026-12-17",
-  "wd:ciena:/job/Gurugram/Talent-Sourcer_R031904": "2026-12-17",
-  "wd:ciena:/job/Mumbai/Account-Manager-Leader_R031574-1": "2026-12-17",
-  "wd:ciena:/job/Mumbai/Senior-Systems-Engineer_R031621": "2026-12-17",
-  "wd:ciena:/job/Remote-Philippines/Compliance-Operations---Technology-Analyst_R031880": "2026-12-17",
-  "wd:ciena:/job/Remote-Philippines/Insider-Risk-Senior-Associate--Corporate-Security-_R032136": "2026-12-17",
-  "wd:ciena:/job/Remote-Philippines/Insider-Risk-Specialist--Corporate-Security-_R032135": "2026-12-17",
+  "wd:ciena:/job/Gurugram/Software-Engineer--C-Netconf-Yang_R032028": "2026-12-20",
+  "wd:ciena:/job/Gurugram/Software-Program-Manager---Telecom_R032294": "2026-12-20",
+  "wd:ciena:/job/Gurugram/Specialist--Commercial-Management_R031903": "2026-12-20",
+  "wd:ciena:/job/Gurugram/Talent-Sourcer_R031904": "2026-12-20",
+  "wd:ciena:/job/Mumbai/Account-Manager-Leader_R031574-1": "2026-12-20",
+  "wd:ciena:/job/Mumbai/Senior-Systems-Engineer_R031621": "2026-12-20",
+  "wd:ciena:/job/Remote-Philippines/Compliance-Operations---Technology-Analyst_R031880": "2026-12-20",
+  "wd:ciena:/job/Remote-Philippines/Insider-Risk-Senior-Associate--Corporate-Security-_R032136": "2026-12-20",
+  "wd:ciena:/job/Remote-Philippines/Insider-Risk-Specialist--Corporate-Security-_R032135": "2026-12-20",
   "wd:cisco:/job/Bangalore-India/ASIC-Engineer---Spring-Internship-hiring_2032859-1": "2026-12-16",
   "wd:cisco:/job/Bangalore-India/ASIC-Engineer--RTL-2-GDS--power-integrity--static-timing---physical-verification--5-to-7-Years_2034073-1": "2026-12-19",
   "wd:cisco:/job/Bangalore-India/ASIC-Engineer--RTL-2-GDS--power-integrity--static-timing---physical-verification--8--Years_2033841": "2026-12-19",
@@ -2054,7 +2055,7 @@
    "facets_day": "2026-12-16"
   },
   "wd/Ciena": {
-   "attempt": "2026-12-19T18:01:03.829373+00:00",
+   "attempt": "2026-12-20T06:30:55.169089+00:00",
    "facets": {
     "locations": [
      "9eac21cde25301502614d907edad62e4",
@@ -2066,7 +2067,7 @@
    "complete": true
   },
   "wd/Sprinklr": {
-   "attempt": "2026-12-19T18:30:55.448930+00:00"
+   "attempt": "2026-12-20T06:31:08.304242+00:00"
   },
   "wd/Medtronic": {
    "facets": {
@@ -2080,7 +2081,7 @@
  },
  "stats": {
   "day": "2026-12-20",
-  "runs": 24,
+  "runs": 25,
   "sent": 6
  }
 }
