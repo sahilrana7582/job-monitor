@@ -273,15 +273,15 @@
   "wd:adobe:/job/Remote-India/Renewal-Sales-Specialist_R173883": "2026-12-20",
   "wd:adobe:/job/Remote-India/Sales---Solutions-Specialist_R173917": "2026-12-20",
   "wd:adobe:/job/Remote-India/Senior-Technical-Support-Engineer_R171852": "2026-12-20",
-  "wd:blackline:/job/Bengaluru/QE-Engineer--SAP---Automation---Selenium-Playwright--_002116": "2026-12-19",
-  "wd:blackline:/job/Bengaluru/Senior-Salesforce-Administrator_001911": "2026-12-19",
-  "wd:blackline:/job/Bengaluru/Senior-Software-Engineer---Fullstack--Python-Reactjs-_000273": "2026-12-19",
-  "wd:blackline:/job/Bengaluru/Senior-Software-Engineer---Python-Agentic-AI_001553-1": "2026-12-19",
-  "wd:blackline:/job/Bengaluru/Staff-II-Software-Engineer---C----Python_001729": "2026-12-19",
-  "wd:blackline:/job/Bengaluru/Staff-II-Software-Engineer---C-_001600": "2026-12-19",
-  "wd:blackline:/job/Bengaluru/Value-Assurance-Consultant_002099": "2026-12-19",
-  "wd:blackline:/job/Bengaluru/Value-Assurance-Manager_002081": "2026-12-19",
-  "wd:blackline:/job/Bengaluru/Value-Assurance-Senior-Consultant_002098": "2026-12-19",
+  "wd:blackline:/job/Bengaluru/QE-Engineer--SAP---Automation---Selenium-Playwright--_002116": "2026-12-20",
+  "wd:blackline:/job/Bengaluru/Senior-Salesforce-Administrator_001911": "2026-12-20",
+  "wd:blackline:/job/Bengaluru/Senior-Software-Engineer---Fullstack--Python-Reactjs-_000273": "2026-12-20",
+  "wd:blackline:/job/Bengaluru/Senior-Software-Engineer---Python-Agentic-AI_001553-1": "2026-12-20",
+  "wd:blackline:/job/Bengaluru/Staff-II-Software-Engineer---C----Python_001729": "2026-12-20",
+  "wd:blackline:/job/Bengaluru/Staff-II-Software-Engineer---C-_001600": "2026-12-20",
+  "wd:blackline:/job/Bengaluru/Value-Assurance-Consultant_002099": "2026-12-20",
+  "wd:blackline:/job/Bengaluru/Value-Assurance-Manager_002081": "2026-12-20",
+  "wd:blackline:/job/Bengaluru/Value-Assurance-Senior-Consultant_002098": "2026-12-20",
   "wd:blackrock:/job/Bengaluru-India/Associate---Fund-Accounting_R266780": "2026-12-20",
   "wd:blackrock:/job/Bengaluru-India/Associate---Fund-Accounting_R267305": "2026-12-20",
   "wd:blackrock:/job/Bengaluru-India/Director---Private-Markets-Data-Services_R266778": "2026-12-20",
@@ -860,6 +860,11 @@
   "wd:paypal:/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139727-1": "2026-12-20",
   "wd:paypal:/job/Chennai-Tamil-Nadu-India/Sr-Staff-Software-Engineer_R0138916-1": "2026-12-19",
   "wd:paypal:/job/Chennai-Tamil-Nadu-India/Staff-Data-Scientist_R0138621": "2026-12-19",
+  "wd:sabre:/job/Bengaluru-Karnataka-India/Intern_JR109041": "2026-12-20",
+  "wd:sabre:/job/Bengaluru-Karnataka-India/Intern_JR109042": "2026-12-20",
+  "wd:sabre:/job/Bengaluru-Karnataka-India/Intern_JR109044": "2026-12-20",
+  "wd:sabre:/job/Bengaluru-Karnataka-India/Intern_JR109045": "2026-12-20",
+  "wd:sabre:/job/Bengaluru-Karnataka-India/Software-Engineer-II_JR109084": "2026-12-20",
   "wd:salesforce:": "2026-12-15",
   "wd:salesforce:/job/India---Bangalore---Remote/Customer-Success-Manager--Manager_JR363721": "2026-12-15",
   "wd:salesforce:/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191": "2026-12-18",
@@ -1622,7 +1627,8 @@
   "wd/PayPal": 0,
   "wd/CrowdStrike": 0,
   "wd/BlackRock": 0,
-  "wd/Cisco": 0
+  "wd/Cisco": 0,
+  "wd/Sabre": 0
  },
  "baselined": [
   "gh/razorpaysoftwareprivatelimited",
@@ -1726,7 +1732,8 @@
   "wd/BlackRock",
   "wd/PayPal",
   "wd/Adobe",
-  "wd/CrowdStrike"
+  "wd/CrowdStrike",
+  "wd/Sabre"
  ],
  "wd": {
   "wd/NVIDIA": {
@@ -1875,7 +1882,14 @@
    "attempt": "2026-12-20T08:31:10.888536+00:00"
   },
   "wd/Sabre": {
-   "attempt": "2026-12-19T22:01:11.005823+00:00"
+   "attempt": "2026-12-20T09:00:57.287639+00:00",
+   "facets": {
+    "locations": [
+     "3f7b85291400100e37ff01c169ce0000"
+    ]
+   },
+   "facets_day": "2026-12-20",
+   "complete": true
   },
   "wd/BlackLine": {
    "facets": {
@@ -1886,10 +1900,10 @@
    },
    "facets_day": "2026-12-15",
    "complete": true,
-   "attempt": "2026-12-19T22:31:02.141688+00:00"
+   "attempt": "2026-12-20T09:00:59.327283+00:00"
   },
   "wd/Vertex": {
-   "attempt": "2026-12-19T22:31:15.245451+00:00",
+   "attempt": "2026-12-20T09:01:12.523493+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2069,7 +2083,7 @@
  },
  "stats": {
   "day": "2026-12-20",
-  "runs": 29,
+  "runs": 30,
   "sent": 6
  }
 }
