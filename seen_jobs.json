@@ -1249,7 +1249,7 @@
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/Senior--Data-Scientist_R-2698722": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/Senior-Network-Engineer_R-2731401": "2026-12-20",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/Senior-Technology-Strategy_R-2719799": "2026-12-15",
-  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/Staff--Software-Engineer_R-2731650": "2026-12-18",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/Staff--Software-Engineer_R-2731650": "2026-12-20",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/Staff--Software-Engineer_R-2731656": "2026-12-18",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--DISTINGUISHED--DATA-SCIENTIST_R-2732490-1": "2026-12-17",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--Grad-Intern---No-Work-Experience_R-2557935": "2026-12-15",
@@ -1838,7 +1838,7 @@
    "facets_day": "2026-12-16"
   },
   "wd/Workday": {
-   "attempt": "2026-12-20T08:30:44.960786+00:00",
+   "attempt": "2026-12-20T18:30:59.790559+00:00",
    "facets": {
     "locations": [
      "91e43cc2ca1a01d1a4aa05e58d0e252b",
@@ -1856,10 +1856,10 @@
    },
    "facets_day": "2026-12-15",
    "complete": true,
-   "attempt": "2026-12-20T08:30:47.612822+00:00"
+   "attempt": "2026-12-20T18:31:02.433161+00:00"
   },
   "wd/Intel": {
-   "attempt": "2026-12-20T08:30:51.852507+00:00",
+   "attempt": "2026-12-20T18:31:15.539297+00:00",
    "facets": {
     "locations": [
      "1e4a4eb3adf101f44070f976bf8184cf",
@@ -2145,8 +2145,8 @@
   }
  },
  "stats": {
-  "day": "2026-12-20",
-  "runs": 48,
-  "sent": 7
+  "day": "2026-12-21",
+  "runs": 1,
+  "sent": 0
  }
 }
