@@ -502,6 +502,7 @@
   "wd:equifax:/job/IND-Pune-Equifax-Analytics-PEC/Senior-Data-Analyst_J00180440-1": "2026-12-20",
   "wd:equifax:/job/IND-Pune-Equifax-Analytics-PEC/Software-Engineer---Career_J00170267": "2026-12-20",
   "wd:equifax:/job/IND-Pune-Equifax-Analytics-PEC/Software-Engineer-II_J00180036": "2026-12-20",
+  "wd:equifax:/job/IND-Pune-Equifax-Analytics-PEC/Software-Engineer-II_J00180770": "2026-12-20",
   "wd:equifax:/job/IND-Pune-Equifax-Analytics-PEC/Technical-Delivery-Consultant-Product-Owner_J00179984-1": "2026-12-20",
   "wd:equifax:/job/IND-Pune-Equifax-Analytics-PEC/Technical-Project-Manager_J00173713": "2026-12-20",
   "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Principal-Engineer---Agentic-Engineering_J00178117-1": "2026-12-20",
@@ -1619,25 +1620,6 @@
   "wd:workday:/job/India-Mumbai/Principal-Solutions-Consultant---HCM_JR-0112141": "2026-12-20"
  },
  "backlog": {
-  "wd:equifax:/job/IND-Pune-Equifax-Analytics-PEC/Software-Engineer-II_J00180770": {
-   "id": "wd:equifax:/job/IND-Pune-Equifax-Analytics-PEC/Software-Engineer-II_J00180770",
-   "company": "Equifax",
-   "title": "Software Engineer II",
-   "location": "IND-Pune-Equifax Analytics-PEC",
-   "url": "https://equifax.wd5.myworkdayjobs.com/External/job/IND-Pune-Equifax-Analytics-PEC/Software-Engineer-II_J00180770",
-   "date": "2026-12-17",
-   "india": true,
-   "meta": [
-    "wd",
-    "equifax.wd5.myworkdayjobs.com",
-    "equifax",
-    "External",
-    "/job/IND-Pune-Equifax-Analytics-PEC/Software-Engineer-II_J00180770"
-   ],
-   "family": "Software Engineer",
-   "needs_stack": true,
-   "added": "2026-12-20"
-  },
   "wd:visa:/job/IN---Bengaluru-India/Sr-SW-Engineer---3---5-years-of-exp-in-Java--Spring-Boot--Microservices--Angular---React--GenAI-_REF091845W": {
    "id": "wd:visa:/job/IN---Bengaluru-India/Sr-SW-Engineer---3---5-years-of-exp-in-Java--Spring-Boot--Microservices--Angular---React--GenAI-_REF091845W",
    "company": "Visa",
@@ -2178,7 +2160,7 @@
    "facets_day": "2026-12-16"
   },
   "wd/State Street": {
-   "attempt": "2026-12-20T13:00:55.206715+00:00",
+   "attempt": "2026-12-20T23:31:07.279489+00:00",
    "facets": {
     "locations": [
      "8c182d98fcf801cd1491982e1244be61",
@@ -2292,7 +2274,7 @@
  },
  "stats": {
   "day": "2026-12-21",
-  "runs": 10,
-  "sent": 0
+  "runs": 11,
+  "sent": 1
  }
 }
