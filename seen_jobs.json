@@ -2110,7 +2110,7 @@
    "complete": true
   },
   "wd/Fidelity": {
-   "attempt": "2026-12-20T06:00:58.502973+00:00",
+   "attempt": "2026-12-20T15:31:15.369513+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2145,7 +2145,7 @@
  },
  "stats": {
   "day": "2026-12-20",
-  "runs": 42,
+  "runs": 43,
   "sent": 6
  }
 }
