@@ -485,6 +485,29 @@
   "wd:crowdstrike:/job/India---Remote/Engineer-II---Virtualization_R30168": "2026-12-20",
   "wd:crowdstrike:/job/India---Remote/Regional-Sales-Manager--Chennai--Remote--IND-_R30339": "2026-12-20",
   "wd:crowdstrike:/job/Pune/Senior-Consultant---AIDR_R30701": "2026-12-20",
+  "wd:equifax:/job/IND-Bangalore-Equifax-Credit-Information-Services/Senior-Data-Engineer_J00180761": "2026-12-20",
+  "wd:equifax:/job/IND-Mumbai-Equifax-Analytics/Data-Analyst_J00180132": "2026-12-20",
+  "wd:equifax:/job/IND-Mumbai-Equifax-Credit-Information-Services/AVP-Infosec-India_J00180281": "2026-12-20",
+  "wd:equifax:/job/IND-Mumbai-Equifax-Credit-Information-Services/Associate---Data-Analyst_J00180859": "2026-12-20",
+  "wd:equifax:/job/IND-Mumbai-Equifax-Credit-Information-Services/Deputy-Manager---Operations_J00179969-1": "2026-12-20",
+  "wd:equifax:/job/IND-Mumbai-Equifax-Credit-Information-Services/Lead---Operations_J00180465": "2026-12-20",
+  "wd:equifax:/job/IND-Mumbai-Equifax-Credit-Information-Services/Manager---Taxation_J00180166": "2026-12-20",
+  "wd:equifax:/job/IND-Mumbai-Equifax-Credit-Information-Services/Sr-Associate---Operations_J00180542": "2026-12-20",
+  "wd:equifax:/job/IND-Mumbai-Equifax-Credit-Information-Services/Sr-Customer-Service-Associate_J00180764": "2026-12-20",
+  "wd:equifax:/job/IND-Mumbai-Equifax-Credit-Information-Services/Sr-Manager---Platform-Products_J00179892": "2026-12-20",
+  "wd:equifax:/job/IND-Pune-Equifax-Analytics-PEC/AI-ML-Specialist_J00180642": "2026-12-20",
+  "wd:equifax:/job/IND-Pune-Equifax-Analytics-PEC/Platform-Architect_J00179931-1": "2026-12-20",
+  "wd:equifax:/job/IND-Pune-Equifax-Analytics-PEC/Product-Support-Engineer---Google-Cloud_J00180640": "2026-12-20",
+  "wd:equifax:/job/IND-Pune-Equifax-Analytics-PEC/Senior-Data-Analyst_J00180440-1": "2026-12-20",
+  "wd:equifax:/job/IND-Pune-Equifax-Analytics-PEC/Software-Engineer---Career_J00170267": "2026-12-20",
+  "wd:equifax:/job/IND-Pune-Equifax-Analytics-PEC/Software-Engineer-II_J00180036": "2026-12-20",
+  "wd:equifax:/job/IND-Pune-Equifax-Analytics-PEC/Technical-Delivery-Consultant-Product-Owner_J00179984-1": "2026-12-20",
+  "wd:equifax:/job/IND-Pune-Equifax-Analytics-PEC/Technical-Project-Manager_J00173713": "2026-12-20",
+  "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Principal-Engineer---Agentic-Engineering_J00178117-1": "2026-12-20",
+  "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer---Career_J00179311": "2026-12-20",
+  "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer---Intermediate_J00180161-1": "2026-12-20",
+  "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-II_J00179309-1": "2026-12-20",
+  "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-II_J00180147": "2026-12-20",
   "wd:intel:/job/India-Bangalore/Android-HAL-Camera-Domain-Engineer_JR0289181": "2026-12-20",
   "wd:intel:/job/India-Bangalore/BT-System-Integration-Engineer_JR0289488": "2026-12-20",
   "wd:intel:/job/India-Bangalore/CPU-Low-Power-Signoff-Engineer_JR0290008": "2026-12-20",
@@ -1134,6 +1157,13 @@
   "wd:thomsonreuters:/job/India-Hyderabad-Telangana/Associate-QA---E-File-Analyst--1120---1065-Tax-Forms-_JREQ206223": "2026-12-19",
   "wd:thomsonreuters:/job/India-Hyderabad-Telangana/Implementation-Consultant--ERP_JREQ206731": "2026-12-19",
   "wd:thomsonreuters:/job/United-States-of-America-Eagan-Minnesota/Lead-Applied-Scientist_JREQ198519-1": "2026-12-19",
+  "wd:transunion:/job/Hyderabad/Lead-AI-Platform-Engineer--Python--Cloud---GenAI-_19042808": "2026-12-20",
+  "wd:transunion:/job/Mumbai---One-World-Center/AVP-Business-Development---Commercial_19042615": "2026-12-20",
+  "wd:transunion:/job/Mumbai---One-World-Center/Consumer-Interactive-Market-Development-Sr-Advisor--INTL_19042536": "2026-12-20",
+  "wd:transunion:/job/Mumbai---One-World-Center/DVP---Application-Support_19043536-1": "2026-12-20",
+  "wd:transunion:/job/Mumbai---One-World-Center/Sr-Manager---DSA--IT-_19043535-1": "2026-12-20",
+  "wd:transunion:/job/Pune/Lead-Developer---React_19042729": "2026-12-20",
+  "wd:transunion:/job/Pune/Senior-Consultant--FinOps-Strategy--Governance---Value-Realization_19042427": "2026-12-20",
   "wd:vertexinc:/job/Hyderabad-India/Delivery-Director_JR102770-1": "2026-12-17",
   "wd:vertexinc:/job/Hyderabad-India/Delivery-Innovitaion-Associate_JR102792": "2026-12-17",
   "wd:vertexinc:/job/Hyderabad-India/Director---Software-Engineering_JR102707-1": "2026-12-17",
@@ -1525,7 +1555,27 @@
   "wd:workday:/job/India-Mumbai/Enterprise-Account-Executive---Large-Enterprise_JR-0106386": "2026-12-20",
   "wd:workday:/job/India-Mumbai/Principal-Solutions-Consultant---HCM_JR-0112141": "2026-12-20"
  },
- "backlog": {},
+ "backlog": {
+  "wd:equifax:/job/IND-Pune-Equifax-Analytics-PEC/Software-Engineer-II_J00180770": {
+   "id": "wd:equifax:/job/IND-Pune-Equifax-Analytics-PEC/Software-Engineer-II_J00180770",
+   "company": "Equifax",
+   "title": "Software Engineer II",
+   "location": "IND-Pune-Equifax Analytics-PEC",
+   "url": "https://equifax.wd5.myworkdayjobs.com/External/job/IND-Pune-Equifax-Analytics-PEC/Software-Engineer-II_J00180770",
+   "date": "2026-12-17",
+   "india": true,
+   "meta": [
+    "wd",
+    "equifax.wd5.myworkdayjobs.com",
+    "equifax",
+    "External",
+    "/job/IND-Pune-Equifax-Analytics-PEC/Software-Engineer-II_J00180770"
+   ],
+   "family": "Software Engineer",
+   "needs_stack": true,
+   "added": "2026-12-20"
+  }
+ },
  "queue": [],
  "retries": {},
  "fail_counts": {
@@ -1628,7 +1678,9 @@
   "wd/CrowdStrike": 0,
   "wd/BlackRock": 0,
   "wd/Cisco": 0,
-  "wd/Sabre": 0
+  "wd/Sabre": 0,
+  "wd/Equifax": 0,
+  "wd/TransUnion": 0
  },
  "baselined": [
   "gh/razorpaysoftwareprivatelimited",
@@ -1733,7 +1785,9 @@
   "wd/PayPal",
   "wd/Adobe",
   "wd/CrowdStrike",
-  "wd/Sabre"
+  "wd/Sabre",
+  "wd/Equifax",
+  "wd/TransUnion"
  ],
  "wd": {
   "wd/NVIDIA": {
@@ -1999,19 +2053,27 @@
    "attempt": "2026-12-20T13:30:51.806209+00:00"
   },
   "wd/Equifax": {
-   "attempt": "2026-12-20T03:30:54.325266+00:00",
+   "attempt": "2026-12-20T14:00:49.778046+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
     ]
    },
-   "facets_day": "2026-12-16"
+   "facets_day": "2026-12-16",
+   "complete": true
   },
   "wd/TransUnion": {
-   "attempt": "2026-12-20T04:01:00.576847+00:00"
+   "attempt": "2026-12-20T14:00:53.987382+00:00",
+   "facets": {
+    "locationCountry": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "facets_day": "2026-12-20",
+   "complete": true
   },
   "wd/BlackRock": {
-   "attempt": "2026-12-20T04:30:45.653652+00:00",
+   "attempt": "2026-12-20T14:00:55.894205+00:00",
    "facets": {
     "locations": [
      "131d7f8fcf9f0108d331d757f750f5cd",
@@ -2024,7 +2086,7 @@
    "complete": true
   },
   "wd/LSEG": {
-   "attempt": "2026-12-20T04:30:59.752100+00:00"
+   "attempt": "2026-12-20T14:01:09.868388+00:00"
   },
   "wd/S&P Global": {
    "attempt": "2026-12-20T05:01:01.711214+00:00",
@@ -2083,7 +2145,7 @@
  },
  "stats": {
   "day": "2026-12-20",
-  "runs": 39,
+  "runs": 40,
   "sent": 6
  }
 }
