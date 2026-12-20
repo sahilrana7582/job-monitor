@@ -434,6 +434,40 @@
   "wd:cisco:/job/Mumbai-India/Account-Executive---Portfolio--Service-Provider_2031882": "2026-12-19",
   "wd:cisco:/job/New-Delhi-India/Account-Executive---Portfolio_2032209": "2026-12-19",
   "wd:cisco:/job/New-Delhi-India/Senior-Security-Solutions-Engineer---Splunk_2033217": "2026-12-19",
+  "wd:crowdstrike:/job/India---Bangalore/Full-Stack-Engineer-III--Remote-_R30167": "2026-12-20",
+  "wd:crowdstrike:/job/India---Bangalore/Infrastructure-Engineer--TechOps-CICD_R29461": "2026-12-20",
+  "wd:crowdstrike:/job/India---Bangalore/Regional-Sales-Engineer---Bangalore_R31068": "2026-12-20",
+  "wd:crowdstrike:/job/India---Bangalore/Regional-Sales-Manager--Digital-Native_R31033": "2026-12-20",
+  "wd:crowdstrike:/job/India---Bangalore/Sr-Engineer---Observability-Tracing--Hybrid-_R29204": "2026-12-20",
+  "wd:crowdstrike:/job/India---Delhi/Regional-Sales-Manager--Public-Sector--Remote--IND-_R31024": "2026-12-20",
+  "wd:crowdstrike:/job/India---Gurugram/Regional-Sales-Engineer---Delhi_R30330": "2026-12-20",
+  "wd:crowdstrike:/job/India---Gurugram/Regional-Sales-Engineer---Delhi_R30745": "2026-12-20",
+  "wd:crowdstrike:/job/India---Gurugram/Regional-Sales-Manager--Digital-Native_R31030": "2026-12-20",
+  "wd:crowdstrike:/job/India---Mumbai/Corporate-Account-Executive--Mumbai_R29832": "2026-12-20",
+  "wd:crowdstrike:/job/India---Mumbai/Regional-Sales-Engineer---Mumbai_R31067": "2026-12-20",
+  "wd:crowdstrike:/job/India---Mumbai/Regional-Sales-Manager--Digital-Native_R31029": "2026-12-20",
+  "wd:crowdstrike:/job/India---Mumbai/Regional-Sales-Manager--Digital-Natve_R31028": "2026-12-20",
+  "wd:crowdstrike:/job/India---Pune-World-Trade-Center---Tower-5/Engineer-III---Cloud_R30128": "2026-12-20",
+  "wd:crowdstrike:/job/India---Pune-World-Trade-Center---Tower-5/Sr-Engineer---Cloud_R30127": "2026-12-20",
+  "wd:crowdstrike:/job/India---Pune/Assistant-Manager--Billing---Revenue-Ops_R30462": "2026-12-20",
+  "wd:crowdstrike:/job/India---Pune/Associate-Counsel--Workstream-Support_R31432": "2026-12-20",
+  "wd:crowdstrike:/job/India---Pune/Backend-Engineer-II---Hybrid_R31307": "2026-12-20",
+  "wd:crowdstrike:/job/India---Pune/Engineer-II---SIEM-Integrations_R28246": "2026-12-20",
+  "wd:crowdstrike:/job/India---Pune/Engineer-II---SRE_R29229": "2026-12-20",
+  "wd:crowdstrike:/job/India---Pune/GBS-Team-Leader-1--Corporate-Travel-Desk--6-00-PM-to-3-00-AM-IST-_R29715-1": "2026-12-20",
+  "wd:crowdstrike:/job/India---Pune/SME-1--Captive-Finance-Accounting_R31149": "2026-12-20",
+  "wd:crowdstrike:/job/India---Pune/SME-1--Commission-Accounting--Statutory-Audit_R31148": "2026-12-20",
+  "wd:crowdstrike:/job/India---Pune/Specialist-2--International-Payroll_R30992": "2026-12-20",
+  "wd:crowdstrike:/job/India---Pune/Specialist-I---Technical-Revenue-Recognition_R30817": "2026-12-20",
+  "wd:crowdstrike:/job/India---Pune/Sr-Analyst-2--Deal-Desk_R30995": "2026-12-20",
+  "wd:crowdstrike:/job/India---Pune/Sr-Engineer-II---Cloud_R31204": "2026-12-20",
+  "wd:crowdstrike:/job/India---Pune/Sr-Salesforce-Developer_R31186": "2026-12-20",
+  "wd:crowdstrike:/job/India---Pune/Workplace-Services-Coordinator--9-00-PM---06-00-AM-IST-_R30256": "2026-12-20",
+  "wd:crowdstrike:/job/India---Remote-AP/Senior-Consultant--Platform-Professional-Services_R30827": "2026-12-20",
+  "wd:crowdstrike:/job/India---Remote-KA/Sr-Software-Engineer---C-----Remote-_R23714": "2026-12-20",
+  "wd:crowdstrike:/job/India---Remote/Engineer-II---Virtualization_R30168": "2026-12-20",
+  "wd:crowdstrike:/job/India---Remote/Regional-Sales-Manager--Chennai--Remote--IND-_R30339": "2026-12-20",
+  "wd:crowdstrike:/job/Pune/Senior-Consultant---AIDR_R30701": "2026-12-20",
   "wd:intel:/job/India-Bangalore/BT-System-Integration-Engineer_JR0289488": "2026-12-16",
   "wd:intel:/job/India-Bangalore/CPU-Low-Power-Signoff-Engineer_JR0290008": "2026-12-19",
   "wd:intel:/job/India-Bangalore/CPU-Physical-Design-Engineer_JR0288387-1": "2026-12-19",
@@ -766,10 +800,12 @@
   "wd:paypal:/job/Bangalore-Karnataka-India/Senior-Software-Engineer---Backend_R0138470": "2026-12-19",
   "wd:paypal:/job/Bangalore-Karnataka-India/Senior-Software-Engineer---Fullstack_R0139037-1": "2026-12-19",
   "wd:paypal:/job/Bangalore-Karnataka-India/Senior-Software-Engineer---Python_R0139076-1": "2026-12-19",
+  "wd:paypal:/job/Bangalore-Karnataka-India/Senior-Software-Engineer_R0138510-1": "2026-12-20",
   "wd:paypal:/job/Bangalore-Karnataka-India/ServiceNow-ITOM-Architect_R0138662-1": "2026-12-19",
   "wd:paypal:/job/Bangalore-Karnataka-India/Software-Engineer--Android_R0139456": "2026-12-19",
   "wd:paypal:/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139494-1": "2026-12-19",
   "wd:paypal:/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139495": "2026-12-19",
+  "wd:paypal:/job/Bangalore-Karnataka-India/Software-Engineer_R0139513": "2026-12-20",
   "wd:paypal:/job/Bangalore-Karnataka-India/Sr-Accountant_R0139430": "2026-12-19",
   "wd:paypal:/job/Bangalore-Karnataka-India/Sr-Analyst--Business-Operations_R0139529": "2026-12-19",
   "wd:paypal:/job/Bangalore-Karnataka-India/Sr-Data-Scientist_R0138340-1": "2026-12-19",
@@ -781,6 +817,8 @@
   "wd:paypal:/job/Bangalore-Karnataka-India/Sr-Recruiter_R0138298": "2026-12-19",
   "wd:paypal:/job/Bangalore-Karnataka-India/Sr-Software-Engineer--Back-End_R0139594-1": "2026-12-19",
   "wd:paypal:/job/Bangalore-Karnataka-India/Sr-Software-Engineer--Python_R0139087-1": "2026-12-19",
+  "wd:paypal:/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138645-1": "2026-12-20",
+  "wd:paypal:/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139397-1": "2026-12-20",
   "wd:paypal:/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139465": "2026-12-19",
   "wd:paypal:/job/Bangalore-Karnataka-India/Staff-Machine-Learning-Engineer--Fraud--Crypto---Debit-Card-_R0139151": "2026-12-19",
   "wd:paypal:/job/Bangalore-Karnataka-India/Staff-Machine-Learning-Engineer_R0139155": "2026-12-19",
@@ -794,6 +832,10 @@
   "wd:paypal:/job/Chennai-Tamil-Nadu-India/Manager--Revenue-Operations_R0139184": "2026-12-19",
   "wd:paypal:/job/Chennai-Tamil-Nadu-India/Senior-Program-Manager_R0139431": "2026-12-19",
   "wd:paypal:/job/Chennai-Tamil-Nadu-India/Senior-Software-Engineer---Backend--Java--_R0137278": "2026-12-19",
+  "wd:paypal:/job/Chennai-Tamil-Nadu-India/Software-Engineer--Fullstack_R0139730-1": "2026-12-20",
+  "wd:paypal:/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139384": "2026-12-20",
+  "wd:paypal:/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139725": "2026-12-20",
+  "wd:paypal:/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139727-1": "2026-12-20",
   "wd:paypal:/job/Chennai-Tamil-Nadu-India/Sr-Staff-Software-Engineer_R0138916-1": "2026-12-19",
   "wd:paypal:/job/Chennai-Tamil-Nadu-India/Staff-Data-Scientist_R0138621": "2026-12-19",
   "wd:salesforce:": "2026-12-15",
@@ -1456,158 +1498,6 @@
   "wd:workday:/job/India-Mumbai/Principal-Solutions-Consultant---HCM_JR-0112141": "2026-12-16"
  },
  "backlog": {
-  "wd:paypal:/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138645-1": {
-   "id": "wd:paypal:/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138645-1",
-   "company": "PayPal",
-   "title": "Sr Software Engineer",
-   "location": "Bangalore, Karnataka, India",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138645-1",
-   "date": "2026-12-18",
-   "india": true,
-   "meta": [
-    "wd",
-    "paypal.wd1.myworkdayjobs.com",
-    "paypal",
-    "jobs",
-    "/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138645-1"
-   ],
-   "family": "Software Engineer",
-   "needs_stack": true,
-   "added": "2026-12-19"
-  },
-  "wd:paypal:/job/Bangalore-Karnataka-India/Senior-Software-Engineer_R0138510-1": {
-   "id": "wd:paypal:/job/Bangalore-Karnataka-India/Senior-Software-Engineer_R0138510-1",
-   "company": "PayPal",
-   "title": "Senior Software Engineer",
-   "location": "Bangalore, Karnataka, India",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Senior-Software-Engineer_R0138510-1",
-   "date": "2026-12-18",
-   "india": true,
-   "meta": [
-    "wd",
-    "paypal.wd1.myworkdayjobs.com",
-    "paypal",
-    "jobs",
-    "/job/Bangalore-Karnataka-India/Senior-Software-Engineer_R0138510-1"
-   ],
-   "family": "Software Engineer",
-   "needs_stack": true,
-   "added": "2026-12-19"
-  },
-  "wd:paypal:/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139727-1": {
-   "id": "wd:paypal:/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139727-1",
-   "company": "PayPal",
-   "title": "Sr Software Engineer",
-   "location": "Chennai, Tamil Nadu, India",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139727-1",
-   "date": "2026-12-18",
-   "india": true,
-   "meta": [
-    "wd",
-    "paypal.wd1.myworkdayjobs.com",
-    "paypal",
-    "jobs",
-    "/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139727-1"
-   ],
-   "family": "Software Engineer",
-   "needs_stack": true,
-   "added": "2026-12-19"
-  },
-  "wd:paypal:/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139725": {
-   "id": "wd:paypal:/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139725",
-   "company": "PayPal",
-   "title": "Sr Software Engineer",
-   "location": "Chennai, Tamil Nadu, India",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139725",
-   "date": "2026-12-18",
-   "india": true,
-   "meta": [
-    "wd",
-    "paypal.wd1.myworkdayjobs.com",
-    "paypal",
-    "jobs",
-    "/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139725"
-   ],
-   "family": "Software Engineer",
-   "needs_stack": true,
-   "added": "2026-12-19"
-  },
-  "wd:paypal:/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139384": {
-   "id": "wd:paypal:/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139384",
-   "company": "PayPal",
-   "title": "Sr Software Engineer",
-   "location": "Chennai, Tamil Nadu, India",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139384",
-   "date": "2026-12-18",
-   "india": true,
-   "meta": [
-    "wd",
-    "paypal.wd1.myworkdayjobs.com",
-    "paypal",
-    "jobs",
-    "/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139384"
-   ],
-   "family": "Software Engineer",
-   "needs_stack": true,
-   "added": "2026-12-19"
-  },
-  "wd:paypal:/job/Bangalore-Karnataka-India/Software-Engineer_R0139513": {
-   "id": "wd:paypal:/job/Bangalore-Karnataka-India/Software-Engineer_R0139513",
-   "company": "PayPal",
-   "title": "Software Engineer",
-   "location": "Bangalore, Karnataka, India",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0139513",
-   "date": "2026-12-18",
-   "india": true,
-   "meta": [
-    "wd",
-    "paypal.wd1.myworkdayjobs.com",
-    "paypal",
-    "jobs",
-    "/job/Bangalore-Karnataka-India/Software-Engineer_R0139513"
-   ],
-   "family": "Software Engineer",
-   "needs_stack": true,
-   "added": "2026-12-19"
-  },
-  "wd:paypal:/job/Chennai-Tamil-Nadu-India/Software-Engineer--Fullstack_R0139730-1": {
-   "id": "wd:paypal:/job/Chennai-Tamil-Nadu-India/Software-Engineer--Fullstack_R0139730-1",
-   "company": "PayPal",
-   "title": "Software Engineer, Fullstack",
-   "location": "Chennai, Tamil Nadu, India",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer--Fullstack_R0139730-1",
-   "date": "2026-12-17",
-   "india": true,
-   "meta": [
-    "wd",
-    "paypal.wd1.myworkdayjobs.com",
-    "paypal",
-    "jobs",
-    "/job/Chennai-Tamil-Nadu-India/Software-Engineer--Fullstack_R0139730-1"
-   ],
-   "family": "Full Stack",
-   "needs_stack": true,
-   "added": "2026-12-19"
-  },
-  "wd:paypal:/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139397-1": {
-   "id": "wd:paypal:/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139397-1",
-   "company": "PayPal",
-   "title": "Sr Software Engineer",
-   "location": "Bangalore, Karnataka, India",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139397-1",
-   "date": "2026-12-17",
-   "india": true,
-   "meta": [
-    "wd",
-    "paypal.wd1.myworkdayjobs.com",
-    "paypal",
-    "jobs",
-    "/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0139397-1"
-   ],
-   "family": "Software Engineer",
-   "needs_stack": true,
-   "added": "2026-12-19"
-  },
   "wd:cisco:/job/Bangalore-India/Software-Engineer_2032557": {
    "id": "wd:cisco:/job/Bangalore-India/Software-Engineer_2032557",
    "company": "Cisco",
@@ -1726,7 +1616,8 @@
   "wd/Ciena": 0,
   "wd/Target": 0,
   "wd/Adobe": 0,
-  "wd/PayPal": 0
+  "wd/PayPal": 0,
+  "wd/CrowdStrike": 0
  },
  "baselined": [
   "gh/razorpaysoftwareprivatelimited",
@@ -1829,7 +1720,8 @@
   "wd/Thomson Reuters",
   "wd/BlackRock",
   "wd/PayPal",
-  "wd/Adobe"
+  "wd/Adobe",
+  "wd/CrowdStrike"
  ],
  "wd": {
   "wd/NVIDIA": {
@@ -2029,7 +1921,14 @@
    "complete": true
   },
   "wd/CrowdStrike": {
-   "attempt": "2026-12-19T11:30:54.367423+00:00"
+   "attempt": "2026-12-20T00:31:12.824283+00:00",
+   "facets": {
+    "locationCountry": [
+     "c4f78be1a8f14da0ab49ce1162348a5e"
+    ]
+   },
+   "facets_day": "2026-12-20",
+   "complete": true
   },
   "wd/Motorola Solutions": {
    "attempt": "2026-12-19T12:01:02.464923+00:00"
@@ -2164,7 +2063,7 @@
  },
  "stats": {
   "day": "2026-12-20",
-  "runs": 12,
-  "sent": 2
+  "runs": 13,
+  "sent": 6
  }
 }
