@@ -1786,7 +1786,7 @@
   "sr/unacademy": 0,
   "sr/cars24": 0,
   "as/airwallex": 0,
-  "lv/zeta": 1,
+  "lv/zeta": 0,
   "lv/paytm": 0,
   "sr/Experian": 0,
   "sr/ixigo": 0,
@@ -1935,7 +1935,7 @@
  ],
  "wd": {
   "wd/NVIDIA": {
-   "attempt": "2026-12-21T05:31:09.883713+00:00",
+   "attempt": "2026-12-21T17:30:56.718807+00:00",
    "facets": {
     "locations": [
      "91336993fab910af6d6fb9748af4c1df",
@@ -2337,7 +2337,7 @@
  },
  "stats": {
   "day": "2026-12-21",
-  "runs": 46,
+  "runs": 47,
   "sent": 7
  }
 }
