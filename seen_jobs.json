@@ -40,6 +40,7 @@
   "gh:databricks:8829029002": "2026-12-21",
   "gh:ethoslife:8961745002": "2026-12-21",
   "gh:gitlab:8916232002": "2026-12-16",
+  "gh:gitlab:8987961002": "2026-12-21",
   "gh:glance:8054888": "2026-12-21",
   "gh:harnessinc:5047997007": "2026-12-21",
   "gh:harnessinc:5266286007": "2026-12-16",
@@ -472,6 +473,7 @@
   "wd:crowdstrike:/job/India---Pune-Gera-Commerzone/SME-1--Captive-Finance-Accounting_R31149": "2026-12-21",
   "wd:crowdstrike:/job/India---Pune-Gera-Commerzone/SME-1--Commission-Accounting--Statutory-Audit_R31148": "2026-12-21",
   "wd:crowdstrike:/job/India---Pune-Gera-Commerzone/Specialist-2--International-Payroll_R30992": "2026-12-21",
+  "wd:crowdstrike:/job/India---Pune-World-Trade-Center---Tower-5/Engineer-II---SRE_R29229": "2026-12-21",
   "wd:crowdstrike:/job/India---Pune-World-Trade-Center---Tower-5/Engineer-III---Cloud_R30128": "2026-12-21",
   "wd:crowdstrike:/job/India---Pune-World-Trade-Center---Tower-5/Sr-Engineer---Cloud_R30127": "2026-12-21",
   "wd:crowdstrike:/job/India---Pune/Assistant-Manager--Billing---Revenue-Ops_R30462": "2026-12-20",
@@ -1267,6 +1269,7 @@
   "wd:visa:/job/IN---Bengaluru-India/Finance-Systems-Manager--Data-Product-Management--Databricks-Lakehouse--Finance-Data-Platform---8-12-years-_REF091607W": "2026-12-21",
   "wd:visa:/job/IN---Bengaluru-India/Financial-Analyst_REF090623W": "2026-12-20",
   "wd:visa:/job/IN---Bengaluru-India/Financial-Analyst_REF090735W-1": "2026-12-21",
+  "wd:visa:/job/IN---Bengaluru-India/Job-Profile-Sr-SW-Engineer--Software-Engineering--Devops_REF092028W": "2026-12-21",
   "wd:visa:/job/IN---Bengaluru-India/Lead-Software-Engineer_REF091910W-1": "2026-12-21",
   "wd:visa:/job/IN---Bengaluru-India/Manager---Card-Portfolio-Optimization-Consulting--VCA-X_REF090510W-1": "2026-12-21",
   "wd:visa:/job/IN---Bengaluru-India/Manager---Data-Engineering--VCA-X_REF088859W": "2026-12-21",
@@ -1689,25 +1692,6 @@
   "wd:workday:/job/India-Mumbai/Principal-Solutions-Consultant---HCM_JR-0112141": "2026-12-20"
  },
  "backlog": {
-  "wd:visa:/job/IN---Bengaluru-India/Job-Profile-Sr-SW-Engineer--Software-Engineering--Devops_REF092028W": {
-   "id": "wd:visa:/job/IN---Bengaluru-India/Job-Profile-Sr-SW-Engineer--Software-Engineering--Devops_REF092028W",
-   "company": "Visa",
-   "title": "Job Profile Sr. SW Engineer; Software Engineering -Devops",
-   "location": "IN - Bengaluru, India",
-   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Job-Profile-Sr-SW-Engineer--Software-Engineering--Devops_REF092028W",
-   "date": "2026-12-21",
-   "india": true,
-   "meta": [
-    "wd",
-    "visa.wd5.myworkdayjobs.com",
-    "visa",
-    "Visa",
-    "/job/IN---Bengaluru-India/Job-Profile-Sr-SW-Engineer--Software-Engineering--Devops_REF092028W"
-   ],
-   "family": "Platform / DevOps",
-   "needs_stack": false,
-   "added": "2026-12-21"
-  },
   "wd:crowdstrike:/job/India---Pune-World-Trade-Center---Tower-5/Engineer-II---SIEM-Integrations_R28246": {
    "id": "wd:crowdstrike:/job/India---Pune-World-Trade-Center---Tower-5/Engineer-II---SIEM-Integrations_R28246",
    "company": "CrowdStrike",
@@ -1726,29 +1710,12 @@
    "family": "Backend",
    "needs_stack": true,
    "added": "2026-12-21"
-  },
-  "wd:crowdstrike:/job/India---Pune-World-Trade-Center---Tower-5/Engineer-II---SRE_R29229": {
-   "id": "wd:crowdstrike:/job/India---Pune-World-Trade-Center---Tower-5/Engineer-II---SRE_R29229",
-   "company": "CrowdStrike",
-   "title": "Engineer III - Cloud",
-   "location": "India - Pune (World Trade Center - Tower 5)",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/India---Pune-World-Trade-Center---Tower-5/Engineer-II---SRE_R29229",
-   "date": "2026-12-21",
-   "india": true,
-   "meta": [
-    "wd",
-    "crowdstrike.wd5.myworkdayjobs.com",
-    "crowdstrike",
-    "crowdstrikecareers",
-    "/job/India---Pune-World-Trade-Center---Tower-5/Engineer-II---SRE_R29229"
-   ],
-   "family": "Software Engineer",
-   "needs_stack": true,
-   "added": "2026-12-21"
   }
  },
  "queue": [],
- "retries": {},
+ "retries": {
+  "wd:crowdstrike:/job/India---Pune-World-Trade-Center---Tower-5/Engineer-II---SIEM-Integrations_R28246": 1
+ },
  "fail_counts": {
   "gh/razorpaysoftwareprivatelimited": 0,
   "gh/twilio": 0,
@@ -2212,7 +2179,7 @@
    "facets_day": "2026-12-16"
   },
   "wd/State Street": {
-   "attempt": "2026-12-20T23:31:07.279489+00:00",
+   "attempt": "2026-12-21T11:31:15.874791+00:00",
    "facets": {
     "locations": [
      "8c182d98fcf801cd1491982e1244be61",
@@ -2368,7 +2335,7 @@
  },
  "stats": {
   "day": "2026-12-21",
-  "runs": 34,
-  "sent": 6
+  "runs": 35,
+  "sent": 7
  }
 }
