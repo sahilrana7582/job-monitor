@@ -1420,6 +1420,7 @@
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--SOFTWARE-ENGINEER--Spark--Hive--BigQuery--Python-_R-2699088": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--SOFTWARE-ENGINEER_R-2694949": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--SOFTWARE-ENGINEER_R-2719550": "2026-12-18",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--SOFTWARE-ENGINEER_R-2719554": "2026-12-21",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR-MANAGER--DATA-ENGINEERING_R-2629869": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR-MANAGER--DATA-SCIENCE_R-2688549": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR-MANAGER--SOFTWARE-ENGINEERING_R-2725907": "2026-12-15",
@@ -1486,6 +1487,7 @@
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP2/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2597765": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP2/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2658118": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP2/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2725924": "2026-12-15",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP2/XMLNAME--IND--Staff--Software-Engineer_R-2724897": "2026-12-21",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PW-II/DIRECTOR--SOFTWARE-ENGINEERING_R-2657061": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PW-II/DISTINGUISHED--SOFTWARE-ENGINEER_R-2656059": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PW-II/DISTINGUISHED--SOFTWARE-ENGINEER_R-2657165-1": "2026-12-15",
@@ -1519,6 +1521,7 @@
   "wd:walmart:/job/IN-TN-CHENNAI-Home-Office-Capita-Land/PRINCIPAL--SOFTWARE-ENGINEER_R-2656792": "2026-12-15",
   "wd:walmart:/job/IN-TN-CHENNAI-Home-Office-Capita-Land/Principal--Data-Engineer_R-2663493": "2026-12-15",
   "wd:walmart:/job/IN-TN-CHENNAI-Home-Office-Capita-Land/Principal--Software-Engineer_R-2697242": "2026-12-15",
+  "wd:walmart:/job/IN-TN-CHENNAI-Home-Office-Capita-Land/SENIOR--DATA-ENGINEER_R-2740495": "2026-12-21",
   "wd:walmart:/job/IN-TN-CHENNAI-Home-Office-Capita-Land/SENIOR--SOFTWARE-ENGINEER_R-2711112": "2026-12-15",
   "wd:walmart:/job/IN-TN-CHENNAI-Home-Office-Capita-Land/SENIOR--SOFTWARE-ENGINEER_R-2726993": "2026-12-15",
   "wd:walmart:/job/IN-TN-CHENNAI-Home-Office-Capita-Land/SOFTWARE-ENGINEER-III--iOS-Engineer-_R-2604865": "2026-12-15",
@@ -1784,7 +1787,7 @@
   "lv/cred": 0,
   "lv/fampay": 0,
   "as/openai": 0,
-  "lv/hevodata": 0,
+  "lv/hevodata": 1,
   "lv/meesho": 0,
   "sr/grab": 0,
   "sr/Freshworks": 0,
@@ -2004,10 +2007,10 @@
    },
    "facets_day": "2026-12-15",
    "complete": true,
-   "attempt": "2026-12-21T07:00:45.722727+00:00"
+   "attempt": "2026-12-21T19:01:13.044343+00:00"
   },
   "wd/Intel": {
-   "attempt": "2026-12-21T07:00:58.859875+00:00",
+   "attempt": "2026-12-21T19:01:26.137394+00:00",
    "facets": {
     "locations": [
      "1e4a4eb3adf101f44070f976bf8184cf",
@@ -2342,7 +2345,7 @@
  },
  "stats": {
   "day": "2026-12-22",
-  "runs": 1,
+  "runs": 2,
   "sent": 0
  }
 }
