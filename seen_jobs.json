@@ -995,7 +995,7 @@
   "wd:salesforce:/job/India---Bangalore/Senior-Technical-Consultant---Salesforce-Health-Cloud---Healthcare-Domain-Experience-Mandatory_JR369943-1": "2026-12-15",
   "wd:salesforce:/job/India---Bangalore/Senior-Technical-Consultant---Salesforce-Revenue-Cloud---CPQ-Experience-Mandatory_JR370076": "2026-12-15",
   "wd:salesforce:/job/India---Bangalore/Software-Engineering-AMTS_JR307116": "2026-12-16",
-  "wd:salesforce:/job/India---Bangalore/Software-Engineering-LMTS_JR338174": "2026-12-18",
+  "wd:salesforce:/job/India---Bangalore/Software-Engineering-LMTS_JR338174": "2026-12-21",
   "wd:salesforce:/job/India---Bangalore/Solution-Architect---Slack-exp-mandatory_JR367014": "2026-12-15",
   "wd:salesforce:/job/India---Bangalore/Solution-Builder--Technical-Builder----BLR_JR371417": "2026-12-21",
   "wd:salesforce:/job/India---Bangalore/Strategic-Builder_JR362385-1": "2026-12-15",
@@ -1004,6 +1004,7 @@
   "wd:salesforce:/job/India---Bangalore/Territory-Account-Executive---IT-ITES_JR342430": "2026-12-15",
   "wd:salesforce:/job/India---Gurgaon/Account-Executive---Public-Sector_JR368339": "2026-12-15",
   "wd:salesforce:/job/India---Gurgaon/Director--Solutions-Builder--Builder-Portfolio-Leader-_JR366109": "2026-12-15",
+  "wd:salesforce:/job/India---Gurgaon/Named-Account-Executive---Realestate---Healthcare_JR371841-1": "2026-12-21",
   "wd:salesforce:/job/India---Gurgaon/Named-Account-Executive---TTH--Aviation_JR371843": "2026-12-21",
   "wd:salesforce:/job/India---Gurgaon/Senior-Salesforce-Technical-Architect_JR369704": "2026-12-15",
   "wd:salesforce:/job/India---Gurgaon/Solution-Builder--Strategic-Builder-_JR371415": "2026-12-21",
@@ -1014,6 +1015,7 @@
   "wd:salesforce:/job/India---Hyderabad/Agentforce-Technical-Architect--Salesforce-exp-is-a-must-_JR369900": "2026-12-15",
   "wd:salesforce:/job/India---Hyderabad/Associate-Technical-Support-Engineer_JR356515": "2026-12-17",
   "wd:salesforce:/job/India---Hyderabad/Customer-Success-Manager--Marketing-Cloud_JR358525-1": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Customer-Success-Manager--Mulesoft-exp-mandatory_JR351592": "2026-12-21",
   "wd:salesforce:/job/India---Hyderabad/Customer-Success-Manager--Salesforce-Commerce-Cloud---Demandware-exp-mandatory-_JR331777": "2026-12-15",
   "wd:salesforce:/job/India---Hyderabad/Customer-Success-Manager--Salesforce-technical-exp-mandatory-_JR323967": "2026-12-21",
   "wd:salesforce:/job/India---Hyderabad/Customer-Success-Manager--Tableau-Exp-Mandatory--AMER-Shift_JR365355": "2026-12-16",
@@ -1042,6 +1044,7 @@
   "wd:salesforce:/job/India---Hyderabad/Senior-Technical-Consultant_JR347355": "2026-12-15",
   "wd:salesforce:/job/India---Hyderabad/Senior-Technical-Consultant_JR362083": "2026-12-15",
   "wd:salesforce:/job/India---Hyderabad/Social-Experience-Analyst_JR367933": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Software-Engineering-MTS--Salesforce-Developer_JR366273": "2026-12-21",
   "wd:salesforce:/job/India---Hyderabad/Software-Engineering-PMTS--Full-Stack-_JR368588-1": "2026-12-16",
   "wd:salesforce:/job/India---Hyderabad/Success-Architect-Service-FY27-Q3-5_JR352696": "2026-12-15",
   "wd:salesforce:/job/India---Hyderabad/Systems-Engineer---Workday---Finance-ERP_JR363887": "2026-12-15",
@@ -1053,7 +1056,9 @@
   "wd:salesforce:/job/India---Mumbai/Cloud-Account-Executive---Marketing-cloud--BFSI_JR369762": "2026-12-15",
   "wd:salesforce:/job/India---Mumbai/Customer-Success-Manager--Marketing-cloud_JR353553": "2026-12-15",
   "wd:salesforce:/job/India---Mumbai/Distinguished--Enterprise-Architect_JR369875": "2026-12-15",
+  "wd:salesforce:/job/India---Mumbai/Enterprise-Account-Executive---IT-ITES_JR371840": "2026-12-21",
   "wd:salesforce:/job/India---Mumbai/Named-Account-Executive---Automotive-Industry_JR355536": "2026-12-15",
+  "wd:salesforce:/job/India---Mumbai/Named-Account-Executive---Healthcare---Realestate_JR371842": "2026-12-21",
   "wd:salesforce:/job/India---Mumbai/Named-Account-Executive---Public-Sector_JR368147": "2026-12-15",
   "wd:salesforce:/job/India---Mumbai/Principal--Account-SE---IT-ITES_JR344881": "2026-12-21",
   "wd:salesforce:/job/India---Mumbai/Solution-Builder--Strategic-Builder--MUM_JR371412": "2026-12-21",
@@ -1966,10 +1971,10 @@
    },
    "facets_day": "2026-12-15",
    "complete": true,
-   "attempt": "2026-12-21T06:00:47.383083+00:00"
+   "attempt": "2026-12-21T18:00:49.127016+00:00"
   },
   "wd/Mastercard": {
-   "attempt": "2026-12-21T06:01:00.499594+00:00",
+   "attempt": "2026-12-21T18:01:02.401692+00:00",
    "facets": {
     "locations": [
      "8eab563831bf10acb97b7fba5feff76e",
@@ -2337,7 +2342,7 @@
  },
  "stats": {
   "day": "2026-12-21",
-  "runs": 47,
-  "sent": 7
+  "runs": 48,
+  "sent": 8
  }
 }
