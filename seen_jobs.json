@@ -1991,7 +1991,7 @@
    "complete": true
   },
   "wd/Adobe": {
-   "attempt": "2026-12-20T19:30:55.751276+00:00",
+   "attempt": "2026-12-21T08:01:10.874763+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2305,7 +2305,7 @@
  },
  "stats": {
   "day": "2026-12-21",
-  "runs": 27,
+  "runs": 28,
   "sent": 4
  }
 }
