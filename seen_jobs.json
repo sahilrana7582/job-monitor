@@ -458,7 +458,7 @@
   "wd:cisco:/job/Mumbai-India/Account-Executive---Portfolio--Service-Provider_2031882": "2026-12-20",
   "wd:cisco:/job/New-Delhi-India/Account-Executive---Portfolio_2032209": "2026-12-20",
   "wd:cisco:/job/New-Delhi-India/Senior-Security-Solutions-Engineer---Splunk_2033217": "2026-12-20",
-  "wd:crowdstrike:/job/India---Bangalore/Full-Stack-Engineer-III--Remote-_R30167": "2026-12-20",
+  "wd:crowdstrike:/job/India---Bangalore/Full-Stack-Engineer-III--Remote-_R30167": "2026-12-21",
   "wd:crowdstrike:/job/India---Bangalore/Infrastructure-Engineer--TechOps-CICD_R29461": "2026-12-20",
   "wd:crowdstrike:/job/India---Bangalore/Regional-Sales-Engineer---Bangalore_R31068": "2026-12-20",
   "wd:crowdstrike:/job/India---Bangalore/Regional-Sales-Manager--Digital-Native_R31033": "2026-12-20",
@@ -491,7 +491,7 @@
   "wd:crowdstrike:/job/India---Pune/Specialist-I---Technical-Revenue-Recognition_R30817": "2026-12-20",
   "wd:crowdstrike:/job/India---Pune/Sr-Analyst-2--Deal-Desk_R30995": "2026-12-20",
   "wd:crowdstrike:/job/India---Pune/Sr-Engineer-II---Cloud_R31204": "2026-12-21",
-  "wd:crowdstrike:/job/India---Pune/Sr-Salesforce-Developer_R31186": "2026-12-20",
+  "wd:crowdstrike:/job/India---Pune/Sr-Salesforce-Developer_R31186": "2026-12-21",
   "wd:crowdstrike:/job/India---Pune/Workplace-Services-Coordinator--9-00-PM---06-00-AM-IST-_R30256": "2026-12-20",
   "wd:crowdstrike:/job/India---Remote-AP/Senior-Consultant--Platform-Professional-Services_R30827": "2026-12-21",
   "wd:crowdstrike:/job/India---Remote-KA/Sr-Software-Engineer---C-----Remote-_R23714": "2026-12-20",
@@ -784,24 +784,42 @@
   "wd:motorolasolutions:/job/Bangalore-India-ZIN114/AI-Native-Experience-Designer_R71677": "2026-12-21",
   "wd:motorolasolutions:/job/Bangalore-India-ZIN114/Full-Stack-Developer_R70746": "2026-12-21",
   "wd:motorolasolutions:/job/Bangalore-India-ZIN114/Salesforce-Technical-Lead_R70513": "2026-12-21",
+  "wd:motorolasolutions:/job/Bangalore-India-ZIN122/Senior-AI-Research-Engineer_R67833": "2026-12-21",
   "wd:motorolasolutions:/job/Bangalore-India-ZIN122/Staff-Research-Engineer---3D-Vision---Embodied-AI_R71202": "2026-12-21",
   "wd:motorolasolutions:/job/Bangalore-India/AI-Engineer---Developer--Cloud---Communications-_R70675": "2026-12-21",
   "wd:motorolasolutions:/job/Bangalore-India/AI-Integration-Strategist--Cloud---Communications-_R70824": "2026-12-21",
+  "wd:motorolasolutions:/job/Bangalore-India/Business-Systems-Analyst_R69560": "2026-12-21",
   "wd:motorolasolutions:/job/Bangalore-India/Full-Stack-Developer--IT-_R71772": "2026-12-21",
   "wd:motorolasolutions:/job/Bangalore-India/Fullstack-Engineer-4--years-JAVA--Angular-Spring--SpringBoot--Restful-web-services--MySql--Gradle--Maven-_R70694": "2026-12-21",
   "wd:motorolasolutions:/job/Bangalore-India/IT---Full-Stack-Developer_R71769": "2026-12-21",
   "wd:motorolasolutions:/job/Bangalore-India/Industrial-Design-Intern_R71591": "2026-12-21",
-  "wd:motorolasolutions:/job/Bangalore-India/Senior--Manager-Software-Engineering_R68140": "2026-12-20",
+  "wd:motorolasolutions:/job/Bangalore-India/JAVA-NodeJS-Angular-Developer_R69466": "2026-12-21",
+  "wd:motorolasolutions:/job/Bangalore-India/Principal-Solutions-Architect---Observability-and-AI_R68437": "2026-12-21",
+  "wd:motorolasolutions:/job/Bangalore-India/Senior--Manager-Software-Engineering_R68140": "2026-12-21",
   "wd:motorolasolutions:/job/Bangalore-India/Senior-Accountant-Semi-qualified-chartered-accountant-4-6-Years-_R71405": "2026-12-21",
+  "wd:motorolasolutions:/job/Bangalore-India/Senior-Cloud-Ops-Engineer--Cloud--Devops---Kubernetes-_R69693": "2026-12-21",
+  "wd:motorolasolutions:/job/Bangalore-India/Senior-Software-Engineer-Angular--Java--Spring-boot-_R67240": "2026-12-21",
+  "wd:motorolasolutions:/job/Bangalore-India/Senior-Software-Engineer-Manual-Testing--Automation--Selenium--C---Python---Tool--Wireshark--Postman--OpenSSL----Deployment--Windows---Linux-packages---Protocols--VOIP-SIP-RTP-RTCP-UDP-TCP----Virtual-machines-VMware-RHEL-KVM--Networking--OS-Windows-Linux-_R67213": "2026-12-21",
+  "wd:motorolasolutions:/job/Bangalore-India/Senior-software-Engineer-C--C----Python--Node--C---SIP-RTP-RTCP-_R68233": "2026-12-21",
+  "wd:motorolasolutions:/job/Bangalore-India/Senior-software-Engineer_R67214": "2026-12-21",
   "wd:motorolasolutions:/job/Bangalore-India/Software-Engineer---Site-Reliability-Engineering---Cloud-Platform-and-Services_R70889": "2026-12-21",
   "wd:motorolasolutions:/job/Bangalore-India/Software-Engineer--Elastic-Search-or-any-enterprise-observability-tools-Prometheus-Grafana-Cloud-On-prem-Observability-Azure-AWS-GCP-advanced-concepts-Kubernetes--Linux-and-Docker-DevOps-advanced-Agentic-AI-fundamentals-_R69469-1": "2026-12-21",
+  "wd:motorolasolutions:/job/Bangalore-India/Software-Engineer--Java--Android-Kotlin-IOS-Javascript-_R68277": "2026-12-21",
   "wd:motorolasolutions:/job/Bangalore-India/Software-Engineer-Go-Python--AWS-GCP-Azure--Bigquery-Kubernetes---Docker-CI-CD-_R70892": "2026-12-21",
+  "wd:motorolasolutions:/job/Bangalore-India/Software-Engineer-II--Java--Android-Kotlin-IOS-Javascript-_R68235": "2026-12-21",
   "wd:motorolasolutions:/job/Bangalore-India/Software-Engineer-I_R69349": "2026-12-21",
   "wd:motorolasolutions:/job/Bangalore-India/Software-Engineer-Python-Perl--Any-database--Microsevices--Kubernetes-_R68186": "2026-12-21",
   "wd:motorolasolutions:/job/Bangalore-India/Software-Engineer_R69470": "2026-12-21",
   "wd:motorolasolutions:/job/Bangalore-India/Sr-Database-Development-Lead_R71771": "2026-12-21",
+  "wd:motorolasolutions:/job/Bangalore-India/Sr-Software-Engineer_R67114": "2026-12-21",
+  "wd:motorolasolutions:/job/Bangalore-India/Technical-Product-Manager_R68278": "2026-12-21",
   "wd:motorolasolutions:/job/Bangalore-offsite-India/Oracle-Incentive-Compensation-Product-Owner_R70485-1": "2026-12-21",
-  "wd:motorolasolutions:/job/Gurgaon-India/Channel-Account-Manager---Government---PSU_R69808": "2026-12-20",
+  "wd:motorolasolutions:/job/Bangalore-offsite-India/Oracle-Service-Contracts-Business-System-Analyst_R69951": "2026-12-21",
+  "wd:motorolasolutions:/job/Bangalore-offsite-India/Oracle-Service-Contracts-Technical-Lead-TL-_R70088-1": "2026-12-21",
+  "wd:motorolasolutions:/job/Gurgaon-India/Channel-Account-Manager---Government---PSU_R69808": "2026-12-21",
+  "wd:motorolasolutions:/job/Gurgaon-India/Regional-Sales-Head_R63690": "2026-12-21",
+  "wd:motorolasolutions:/job/Gurgaon-India/Sales-Engineer_R69376-1": "2026-12-21",
+  "wd:motorolasolutions:/job/India-Offsite-ZIN99/Senior-Developer-Analyst--ServiceNow-_R62431-1": "2026-12-21",
   "wd:ms:/job/Bengaluru-India/Corporate-Actions--Director--Product-Support---Services-IM_PT-JR045603": "2026-12-21",
   "wd:ms:/job/Bengaluru-India/Lead-AI-Engineer---Director--Software-Engineering_PT-JR046884-1": "2026-12-16",
   "wd:ms:/job/Bengaluru-India/Lead-Software-Engineer---Vice-President--Cyber-Security_PT-JR046975": "2026-12-16",
@@ -1215,29 +1233,42 @@
   "wd:target:/job/Tower-02-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Director-Product-Management_R0000483366": "2026-12-20",
   "wd:target:/job/Tower-02-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Industrial-Engineer_R0000483719": "2026-12-20",
   "wd:target:/job/Tower-02-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Lead-Engineer--Backend_R0000387028": "2026-12-18",
-  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Associate-Editorial-Operations-Administrator--Bangalore_JREQ202697": "2026-12-20",
-  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Associate-Solutions-Architect--M-A-_JREQ202802": "2026-12-20",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Analyst---Master-Data_JREQ206380": "2026-12-21",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Associate-Editorial-Operations-Administrator--Bangalore_JREQ202697": "2026-12-21",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Associate-Solutions-Architect--M-A-_JREQ202802": "2026-12-21",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Billing-Specialist---SAP_JREQ206723": "2026-12-21",
   "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Correspondent---Tech--Media---Telecommunications--TMT-_JREQ202860-1": "2026-12-19",
   "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Correspondent--Companies---GCCs--India_JREQ205696": "2026-12-20",
-  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Director--Supplier---Contract-Management_JREQ205243-1": "2026-12-20",
-  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Internal-Audit---Senior---Manager_JREQ206716": "2026-12-20",
-  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Lead-AI-Forward-Engineer_JREQ197282": "2026-12-20",
-  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Lead-Penetration-Tester_JREQ206221-1": "2026-12-20",
-  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Lead-Security-Engineer_JREQ202804": "2026-12-20",
-  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Polling-Correspondent_JREQ204519": "2026-12-20",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Director--Supplier---Contract-Management_JREQ205243-1": "2026-12-21",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Internal-Audit---Senior---Manager_JREQ206716": "2026-12-21",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Lead-AI-Forward-Engineer_JREQ197282": "2026-12-21",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Lead-Data-Governance---Quality-Analyst_JREQ198991": "2026-12-21",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Lead-Penetration-Tester_JREQ206221-1": "2026-12-21",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Lead-Security-Engineer_JREQ202804": "2026-12-21",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Polling-Correspondent_JREQ204519": "2026-12-21",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Security-Engineer_JREQ202805": "2026-12-21",
   "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Senior-Business-Development-Manager---Hunting-for-SaaS-Sales_JREQ204470": "2026-12-20",
-  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Senior-DevOps-Engineer_JREQ206177-1": "2026-12-20",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Senior-DevOps-Engineer_JREQ206177-1": "2026-12-21",
   "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Senior-Lead-Analysts---Data-Management-and-Modeling_JREQ203595": "2026-12-19",
-  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Senior-Privacy-Engineer---Automation---Data-Mapping_JREQ204436": "2026-12-20",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Senior-Lead-Analysts---Data-Management-and-Modeling_JREQ204517": "2026-12-21",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Senior-Privacy-Engineer---Automation---Data-Mapping_JREQ204436": "2026-12-21",
   "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Senior-Software-Engineer---AI-I_JREQ199503": "2026-12-19",
-  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Senior-Software-Engineer-I_JREQ204760": "2026-12-20",
-  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Senior-Software-Engineer-I_JREQ204786-1": "2026-12-20",
-  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Staff-Engineer-I_JREQ206432": "2026-12-20",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Senior-Software-Engineer-I_JREQ204760": "2026-12-21",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Senior-Software-Engineer-I_JREQ204786-1": "2026-12-21",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Senior-Workplace-Engineer--Employee-Technology-Services_JREQ203664": "2026-12-21",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Software-Engineer_JREQ204702": "2026-12-21",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Staff-Engineer-I_JREQ206432": "2026-12-21",
+  "wd:thomsonreuters:/job/India-Bengaluru-Karnataka/Staff-Software-Engineer-AI_JREQ205749": "2026-12-21",
   "wd:thomsonreuters:/job/India-Hyderabad-Telangana/Analyst---Global-Trade-Content_JREQ203845": "2026-12-20",
-  "wd:thomsonreuters:/job/India-Hyderabad-Telangana/Associate-QA---E-File-Analyst--1120---1065-Tax-Forms-_JREQ206223": "2026-12-20",
-  "wd:thomsonreuters:/job/India-Hyderabad-Telangana/Implementation-Consultant--ERP_JREQ206731": "2026-12-20",
-  "wd:thomsonreuters:/job/India-Hyderabad-Telangana/Manager--Sales-Operations_JREQ205076": "2026-12-20",
-  "wd:thomsonreuters:/job/United-States-of-America-Eagan-Minnesota/Lead-Applied-Scientist_JREQ198519-1": "2026-12-20",
+  "wd:thomsonreuters:/job/India-Hyderabad-Telangana/Associate-QA---E-File-Analyst--1120---1065-Tax-Forms-_JREQ206223": "2026-12-21",
+  "wd:thomsonreuters:/job/India-Hyderabad-Telangana/Data-Scientist---Machine-Learning---Customer-Analytics_JREQ206627-1": "2026-12-21",
+  "wd:thomsonreuters:/job/India-Hyderabad-Telangana/IT-Workplace-Management-Specialist_JREQ205729": "2026-12-21",
+  "wd:thomsonreuters:/job/India-Hyderabad-Telangana/Implementation-Consultant--ERP_JREQ206731": "2026-12-21",
+  "wd:thomsonreuters:/job/India-Hyderabad-Telangana/Implementation-Specialist--ERP----SAP-ABAP-_JREQ199021": "2026-12-21",
+  "wd:thomsonreuters:/job/India-Hyderabad-Telangana/Manager--Sales-Operations_JREQ205076": "2026-12-21",
+  "wd:thomsonreuters:/job/India-Hyderabad-Telangana/Software-Engineer-I_JREQ204719": "2026-12-21",
+  "wd:thomsonreuters:/job/India-Hyderabad-Telangana/Staff-Software-Engineer-I_JREQ201904": "2026-12-21",
+  "wd:thomsonreuters:/job/United-States-of-America-Eagan-Minnesota/Lead-Applied-Scientist_JREQ198519-1": "2026-12-21",
   "wd:transunion:/job/Hyderabad/Lead-AI-Platform-Engineer--Python--Cloud---GenAI-_19042808": "2026-12-20",
   "wd:transunion:/job/Mumbai---One-World-Center/AVP-Business-Development---Commercial_19042615": "2026-12-20",
   "wd:transunion:/job/Mumbai---One-World-Center/Consumer-Interactive-Market-Development-Sr-Advisor--INTL_19042536": "2026-12-20",
@@ -1596,6 +1627,8 @@
   "wd:wf:/job/Bengaluru-India/Credit-Portfolio-Associate_R-591944": "2026-12-20",
   "wd:wf:/job/Bengaluru-India/Customer-Resolution-Representative_R-586388": "2026-12-16",
   "wd:wf:/job/Bengaluru-India/Information-Security-Senior-Manager_R-569713": "2026-12-16",
+  "wd:wf:/job/Bengaluru-India/Institutional-Investment-Operations-Associate_R-584632": "2026-12-21",
+  "wd:wf:/job/Bengaluru-India/Institutional-Investment-Operations-Associate_R-592077": "2026-12-21",
   "wd:wf:/job/Bengaluru-India/Institutional-Investment-Operations-Specialist---EMEA-Transaction-Reporting-QA--EMIR--MiFID--SFTR--MAS--HKMA_R-587214": "2026-12-16",
   "wd:wf:/job/Bengaluru-India/Institutional-Investment-Operations-Specialist_R-591939": "2026-12-21",
   "wd:wf:/job/Bengaluru-India/Lead-Analytics-Consultant_R-591007": "2026-12-20",
@@ -1603,10 +1636,13 @@
   "wd:wf:/job/Bengaluru-India/Lead-Business-Growth-Strategy-Consultant---Technology-Mergers--acquisitions_R-590998-1": "2026-12-20",
   "wd:wf:/job/Bengaluru-India/Lead-Commercial-Loan-Servicing-Representative_R-570949": "2026-12-16",
   "wd:wf:/job/Bengaluru-India/Lead-Fraud---Claims-Operations-Representative_R-589617": "2026-12-16",
+  "wd:wf:/job/Bengaluru-India/Lead-Fraud---Claims-Operations-Representative_R-592511-1": "2026-12-21",
+  "wd:wf:/job/Bengaluru-India/Lead-Fraud---Claims-Operations-Representative_R-592883": "2026-12-21",
   "wd:wf:/job/Bengaluru-India/Lead-Institutional-Investment-Operations-Specialist_R-591287": "2026-12-20",
   "wd:wf:/job/Bengaluru-India/Lead-Quantitative-Analytics-Specialist_R-576548": "2026-12-21",
   "wd:wf:/job/Bengaluru-India/Lead-Software-Engineer_R-564800-1": "2026-12-16",
   "wd:wf:/job/Bengaluru-India/Lead-Software-Engineer_R-585309": "2026-12-16",
+  "wd:wf:/job/Bengaluru-India/Lead-Software-Engineer_R-593716-1": "2026-12-21",
   "wd:wf:/job/Bengaluru-India/Lead-Specialty-Software-Engineer---Algorithmic-Trading--Java_R-564520": "2026-12-16",
   "wd:wf:/job/Bengaluru-India/Lead-Specialty-Software-Engineer---SRE--DevOps--Agentic-AI--Python_R-588758": "2026-12-16",
   "wd:wf:/job/Bengaluru-India/Lead-Systems-Operations-Engineer_R-564797-1": "2026-12-16",
@@ -1618,6 +1654,7 @@
   "wd:wf:/job/Bengaluru-India/Retail-Investment-Research-Analyst_R-593036": "2026-12-21",
   "wd:wf:/job/Bengaluru-India/Securities-Operations-Associate---Trade-Settlement_R-585164": "2026-12-21",
   "wd:wf:/job/Bengaluru-India/Securities-Operations-Associate-Accounts-Payable_R-591452": "2026-12-21",
+  "wd:wf:/job/Bengaluru-India/Securities-Operations-Associate_R-587983": "2026-12-21",
   "wd:wf:/job/Bengaluru-India/Securities-Operations-Associate_R-589934": "2026-12-21",
   "wd:wf:/job/Bengaluru-India/Securities-Operations-Associate_R-591387": "2026-12-16",
   "wd:wf:/job/Bengaluru-India/Securities-Operations-Associate_R-591458": "2026-12-21",
@@ -1631,8 +1668,10 @@
   "wd:wf:/job/Bengaluru-India/Senior-Commercial-Valuations-Coordinator_R-592514-1": "2026-12-20",
   "wd:wf:/job/Bengaluru-India/Senior-Information-Security-Engineer_R-564928-1": "2026-12-16",
   "wd:wf:/job/Bengaluru-India/Senior-Infrastructure-Engineer_R-564802-1": "2026-12-16",
+  "wd:wf:/job/Bengaluru-India/Senior-Institutional-Investment-Operations-Representative_R-580934": "2026-12-21",
   "wd:wf:/job/Bengaluru-India/Senior-Lead-Technology-Business-Services-Consultant---Executive-Data-Story-Telling_R-578490": "2026-12-16",
   "wd:wf:/job/Bengaluru-India/Senior-Loan-Documentation-Processor--_R-576252": "2026-12-21",
+  "wd:wf:/job/Bengaluru-India/Senior-Network-Engineer_R-555294": "2026-12-21",
   "wd:wf:/job/Bengaluru-India/Senior-Network-Engineer_R-564925-1": "2026-12-16",
   "wd:wf:/job/Bengaluru-India/Senior-Product---valuations-Control-Analyst_R-591281": "2026-12-20",
   "wd:wf:/job/Bengaluru-India/Senior-Secured-Lending-Underwriter_R-584733": "2026-12-16",
@@ -1666,6 +1705,8 @@
   "wd:wf:/job/Hyderabad-India/Lead-Software-Engineer---Java-with-React-JS_R-585255": "2026-12-16",
   "wd:wf:/job/Hyderabad-India/Lead-Software-Engineer---Observability--Python--MongoDB--AI-Framework_R-588466": "2026-12-16",
   "wd:wf:/job/Hyderabad-India/Lead-Software-Engineer_R-593328": "2026-12-21",
+  "wd:wf:/job/Hyderabad-India/Lead-Software-Engineer_R-593704": "2026-12-21",
+  "wd:wf:/job/Hyderabad-India/Lead-Software-Engineer_R-593710": "2026-12-21",
   "wd:wf:/job/Hyderabad-India/Principal-Engineer_R-593025": "2026-12-21",
   "wd:wf:/job/Hyderabad-India/Securities-Operations-Associate-Manager_R-580406": "2026-12-20",
   "wd:wf:/job/Hyderabad-India/Securities-Operations-Manager_R-585719-1": "2026-12-21",
@@ -1677,11 +1718,12 @@
   "wd:wf:/job/Hyderabad-India/Senior-Commercial-Lending-Servicing-Representative_R-586290": "2026-12-21",
   "wd:wf:/job/Hyderabad-India/Senior-Commercial-Valuations-Coordinator_R-592460": "2026-12-20",
   "wd:wf:/job/Hyderabad-India/Senior-Information-Security-Engineer_R-564930-1": "2026-12-16",
+  "wd:wf:/job/Hyderabad-India/Senior-Operations-Processor_R-587936-1": "2026-12-21",
   "wd:wf:/job/Hyderabad-India/Senior-Operations-Processor_R-590853-1": "2026-12-21",
   "wd:wf:/job/Hyderabad-India/Senior-Software-Engineer---Test-Automation--Karate--Cucumber_R-591610": "2026-12-20",
   "wd:wf:/job/Hyderabad-India/Senior-Specialty-Software-Engineer---Java--E-Trading_R-564518-1": "2026-12-16",
   "wd:wf:/job/Hyderabad-India/Senior-Trade-Services-Processor_R-562392": "2026-12-16",
-  "wd:wf:/job/Hyderabad-India/Senior-Trade-Services-Specialist_R-576086": "2026-12-16",
+  "wd:wf:/job/Hyderabad-India/Senior-Trade-Services-Specialist_R-576086": "2026-12-21",
   "wd:wf:/job/Hyderabad-India/Software-Engineering-Senior-Manager---Java--Kafka--Mongo-DB--Payments_R-593678-1": "2026-12-21",
   "wd:wf:/job/Hyderabad-India/Software-Engineering-Senior-Manager---Payments-Architecture--MTS_R-593317": "2026-12-21",
   "wd:wf:/job/Hyderabad-India/Software-Engineering-Senior-Manager---Payments-Technology_R-593679": "2026-12-21",
@@ -1726,11 +1768,49 @@
    "family": "Backend",
    "needs_stack": true,
    "added": "2026-12-21"
+  },
+  "wd:wf:/job/Hyderabad-India/Senior-Software-Engineer_R-593714": {
+   "id": "wd:wf:/job/Hyderabad-India/Senior-Software-Engineer_R-593714",
+   "company": "Wells Fargo",
+   "title": "Senior Software Engineer",
+   "location": "Hyderabad, India",
+   "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Senior-Software-Engineer_R-593714",
+   "date": "2026-12-21",
+   "india": true,
+   "meta": [
+    "wd",
+    "wf.wd1.myworkdayjobs.com",
+    "wf",
+    "WellsFargoJobs",
+    "/job/Hyderabad-India/Senior-Software-Engineer_R-593714"
+   ],
+   "family": "Software Engineer",
+   "needs_stack": true,
+   "added": "2026-12-21"
+  },
+  "wd:wf:/job/Bengaluru-India/Senior-Software-Engineer_R-593707": {
+   "id": "wd:wf:/job/Bengaluru-India/Senior-Software-Engineer_R-593707",
+   "company": "Wells Fargo",
+   "title": "Senior Software Engineer",
+   "location": "Bengaluru, India",
+   "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/Senior-Software-Engineer_R-593707",
+   "date": "2026-12-21",
+   "india": true,
+   "meta": [
+    "wd",
+    "wf.wd1.myworkdayjobs.com",
+    "wf",
+    "WellsFargoJobs",
+    "/job/Bengaluru-India/Senior-Software-Engineer_R-593707"
+   ],
+   "family": "Software Engineer",
+   "needs_stack": true,
+   "added": "2026-12-21"
   }
  },
  "queue": [],
  "retries": {
-  "wd:crowdstrike:/job/India---Pune-World-Trade-Center---Tower-5/Engineer-II---SIEM-Integrations_R28246": 1
+  "wd:crowdstrike:/job/India---Pune-World-Trade-Center---Tower-5/Engineer-II---SIEM-Integrations_R28246": 2
  },
  "fail_counts": {
   "gh/razorpaysoftwareprivatelimited": 0,
@@ -1836,7 +1916,8 @@
   "wd/Equifax": 0,
   "wd/TransUnion": 0,
   "wd/Motorola Solutions": 0,
-  "wd/Vertex": 0
+  "wd/Vertex": 0,
+  "wd/Thomson Reuters": 0
  },
  "baselined": [
   "gh/razorpaysoftwareprivatelimited",
@@ -2142,7 +2223,7 @@
    "facets_day": "2026-12-16"
   },
   "wd/Wells Fargo": {
-   "attempt": "2026-12-21T10:01:10.327154+00:00",
+   "attempt": "2026-12-21T23:30:42.651648+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2152,7 +2233,7 @@
    "complete": true
   },
   "wd/CrowdStrike": {
-   "attempt": "2026-12-21T10:01:12.274169+00:00",
+   "attempt": "2026-12-21T23:30:44.606858+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2162,13 +2243,14 @@
    "complete": true
   },
   "wd/Motorola Solutions": {
-   "attempt": "2026-12-21T10:01:27.254177+00:00",
+   "attempt": "2026-12-21T23:30:48.546267+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
     ]
    },
-   "facets_day": "2026-12-20"
+   "facets_day": "2026-12-20",
+   "complete": true
   },
   "wd/Thomson Reuters": {
    "facets": {
@@ -2180,10 +2262,11 @@
     ]
    },
    "facets_day": "2026-12-15",
-   "attempt": "2026-12-21T10:31:01.486264+00:00"
+   "attempt": "2026-12-21T23:30:53.114435+00:00",
+   "complete": true
   },
   "wd/Broadcom": {
-   "attempt": "2026-12-21T11:01:08.215592+00:00",
+   "attempt": "2026-12-21T23:31:06.340471+00:00",
    "facets": {
     "locations": [
      "2a204116f85f01189cd964af936b70fb",
@@ -2351,7 +2434,7 @@
  },
  "stats": {
   "day": "2026-12-22",
-  "runs": 10,
+  "runs": 11,
   "sent": 0
  }
 }
