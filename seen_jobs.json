@@ -1271,6 +1271,8 @@
   "wd:visa:/job/IN---Bengaluru-India/Sr-Finance-Analyst--Accounts-Receivable--Billing--Pricing--Cash-Application---6-12-years-_REF091567W": "2026-12-20",
   "wd:visa:/job/IN---Bengaluru-India/Sr-Fraud-Analyst--payments-fraud--data-compromise--payment-security---6-12-years-_REF090348W-1": "2026-12-20",
   "wd:visa:/job/IN---Bengaluru-India/Sr-Manager---Data-Platform-Engineering_REF088269W": "2026-12-20",
+  "wd:visa:/job/IN---Bengaluru-India/Sr-SW-Engineer---3---5-years-of-exp-in-Java--Spring-Boot--Microservices--Angular---React--GenAI-_REF091845W": "2026-12-21",
+  "wd:visa:/job/IN---Bengaluru-India/Sr-Software-Engineer---Full-Stack---ServiceNow--React--Nodejs--Python--ITSM--4-6-years-_REF089018W-1": "2026-12-21",
   "wd:visa:/job/IN---Bengaluru-India/Sr-Software-Engineer--3---6-years-of-experience-in-Oracle-EBS--R12-development-_REF083128W": "2026-12-20",
   "wd:visa:/job/IN---Bengaluru-India/Sr-Systems-Analyst_REF088843W": "2026-12-20",
   "wd:visa:/job/IN---Bengaluru-India/Staff-Data-Engineer_REF089058W": "2026-12-20",
@@ -1640,44 +1642,6 @@
   "wd:workday:/job/India-Mumbai/Principal-Solutions-Consultant---HCM_JR-0112141": "2026-12-20"
  },
  "backlog": {
-  "wd:visa:/job/IN---Bengaluru-India/Sr-SW-Engineer---3---5-years-of-exp-in-Java--Spring-Boot--Microservices--Angular---React--GenAI-_REF091845W": {
-   "id": "wd:visa:/job/IN---Bengaluru-India/Sr-SW-Engineer---3---5-years-of-exp-in-Java--Spring-Boot--Microservices--Angular---React--GenAI-_REF091845W",
-   "company": "Visa",
-   "title": "Sr. SW Engineer ( 3 - 5 years of exp in Java, Spring Boot, Microservices, Angular / React, GenAI)",
-   "location": "IN - Bengaluru, India",
-   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-SW-Engineer---3---5-years-of-exp-in-Java--Spring-Boot--Microservices--Angular---React--GenAI-_REF091845W",
-   "date": "2026-12-18",
-   "india": true,
-   "meta": [
-    "wd",
-    "visa.wd5.myworkdayjobs.com",
-    "visa",
-    "Visa",
-    "/job/IN---Bengaluru-India/Sr-SW-Engineer---3---5-years-of-exp-in-Java--Spring-Boot--Microservices--Angular---React--GenAI-_REF091845W"
-   ],
-   "family": "Java",
-   "needs_stack": false,
-   "added": "2026-12-20"
-  },
-  "wd:visa:/job/IN---Bengaluru-India/Sr-Software-Engineer---Full-Stack---ServiceNow--React--Nodejs--Python--ITSM--4-6-years-_REF089018W-1": {
-   "id": "wd:visa:/job/IN---Bengaluru-India/Sr-Software-Engineer---Full-Stack---ServiceNow--React--Nodejs--Python--ITSM--4-6-years-_REF089018W-1",
-   "company": "Visa",
-   "title": "Sr. Software Engineer ( 3 - 5 years of exp in NodeJs, Python, React, GenAI)",
-   "location": "IN - Bengaluru, India",
-   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Software-Engineer---Full-Stack---ServiceNow--React--Nodejs--Python--ITSM--4-6-years-_REF089018W-1",
-   "date": "2026-12-18",
-   "india": true,
-   "meta": [
-    "wd",
-    "visa.wd5.myworkdayjobs.com",
-    "visa",
-    "Visa",
-    "/job/IN---Bengaluru-India/Sr-Software-Engineer---Full-Stack---ServiceNow--React--Nodejs--Python--ITSM--4-6-years-_REF089018W-1"
-   ],
-   "family": "React",
-   "needs_stack": false,
-   "added": "2026-12-20"
-  },
   "wd:hpe:/job/Bengaluru-Karntaka-India/Systems-Software-Engineer_1219784-1": {
    "id": "wd:hpe:/job/Bengaluru-Karntaka-India/Systems-Software-Engineer_1219784-1",
    "company": "HPE",
@@ -2281,7 +2245,7 @@
    "attempt": "2026-12-21T02:16:11.086793+00:00"
   },
   "wd/S&P Global": {
-   "attempt": "2026-12-20T14:30:53.280411+00:00",
+   "attempt": "2026-12-21T02:30:57.020856+00:00",
    "facets": {
     "Location_Country": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2337,7 +2301,7 @@
  },
  "stats": {
   "day": "2026-12-21",
-  "runs": 16,
-  "sent": 1
+  "runs": 17,
+  "sent": 3
  }
 }
