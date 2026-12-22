@@ -1892,7 +1892,7 @@
   "lv/cred": 0,
   "lv/fampay": 0,
   "as/openai": 0,
-  "lv/hevodata": 1,
+  "lv/hevodata": 0,
   "lv/meesho": 0,
   "sr/grab": 0,
   "sr/Freshworks": 0,
@@ -2394,7 +2394,7 @@
    "complete": true
   },
   "wd/LSEG": {
-   "attempt": "2026-12-22T02:30:55.186757+00:00"
+   "attempt": "2026-12-22T15:30:58.210648+00:00"
   },
   "wd/S&P Global": {
    "attempt": "2026-12-22T03:01:02.189688+00:00",
@@ -2453,7 +2453,7 @@
  },
  "stats": {
   "day": "2026-12-22",
-  "runs": 42,
+  "runs": 43,
   "sent": 0
  }
 }
