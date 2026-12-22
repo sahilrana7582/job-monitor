@@ -1893,7 +1893,7 @@
   "lv/fampay": 0,
   "as/openai": 0,
   "lv/hevodata": 0,
-  "lv/meesho": 0,
+  "lv/meesho": 1,
   "sr/grab": 0,
   "sr/Freshworks": 0,
   "sr/unacademy": 0,
@@ -2397,7 +2397,7 @@
    "attempt": "2026-12-22T15:30:58.210648+00:00"
   },
   "wd/S&P Global": {
-   "attempt": "2026-12-22T03:01:02.189688+00:00",
+   "attempt": "2026-12-22T16:00:58.869666+00:00",
    "facets": {
     "Location_Country": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2453,7 +2453,7 @@
  },
  "stats": {
   "day": "2026-12-22",
-  "runs": 43,
+  "runs": 44,
   "sent": 0
  }
 }
