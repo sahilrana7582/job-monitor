@@ -1465,6 +1465,7 @@
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--DISTINGUISHED--SOFTWARE-ENGINEER_R-2594766-1": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--Director--Software-Engineering_R-2708585": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--SENIOR--SOFTWARE-ENGINEER_R-2636013": "2026-12-15",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--SENIOR--SOFTWARE-ENGINEER_R-2648870": "2026-12-22",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--SENIOR-MANAGER--SOFTWARE-ENGINEERING_R-2623188": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--STAFF--DATA-ENGINEER_R-2688971-1": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--STAFF--DATA-ENGINEER_R-2690219": "2026-12-15",
@@ -1486,6 +1487,8 @@
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728569": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728537": "2026-12-17",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728545": "2026-12-22",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728548": "2026-12-22",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728551": "2026-12-22",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728556-1": "2026-12-22",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--TEAM-LEADER--CONTACT-CENTER_R-2711108": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/Analyst-II--Technology-Operations_R-2712670-1": "2026-12-15",
@@ -1571,7 +1574,7 @@
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP2/Staff-Software-Engineer---Backend_R-2444083": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP2/XMLNAME--IND--PRINCIPAL--SOFTWARE-ENGINEER_R-2650514": "2026-12-22",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP2/XMLNAME--IND--Principal--Software-Engineer_R-2663144": "2026-12-15",
-  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP2/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2558008": "2026-12-15",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP2/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2558008": "2026-12-22",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP2/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2597765": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP2/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2658118": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP2/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2725924": "2026-12-15",
@@ -1581,6 +1584,7 @@
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PW-II/DISTINGUISHED--SOFTWARE-ENGINEER_R-2657165-1": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PW-II/PRINCIPAL--DATA-ENGINEER_R-2657130": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PW-II/PRINCIPAL--DATA-SCIENTIST_R-2656082": "2026-12-15",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PW-II/PRINCIPAL--SOFTWARE-ENGINEER-SAP-Payroll---Technical-_R-2632757": "2026-12-22",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PW-II/PRINCIPAL--SOFTWARE-ENGINEER_R-2657092": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PW-II/PRINCIPAL--SOFTWARE-ENGINEER_R-2693742": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PW-II/PRINCIPAL--TECHNICAL-PROGRAM-MANAGER_R-2719666": "2026-12-17",
@@ -1787,20 +1791,22 @@
   "wd:wf:/job/Hyderabad-India/Technology-Director_R-588245": "2026-12-16",
   "wd:wf:/job/Hyderabad-India/Test-Coordinator---Senior-Technology-Business-Systems-Consultant_R-588513": "2026-12-21",
   "wd:wf:/job/Hyderabad-India/Wealth-Underwriting-Assistant-CRE--Spreading--pre-underwriting_R-588269": "2026-12-16",
-  "wd:workday:/job/INDPune/Adaptive-Planning-Consultant---Workday-Success-Plans_JR-0109485": "2026-12-20",
-  "wd:workday:/job/INDPune/Machine-Learning-Engineer_JR-0111307-1": "2026-12-20",
-  "wd:workday:/job/INDPune/Payroll-Analyst_JR-0112509": "2026-12-20",
-  "wd:workday:/job/INDPune/Senior--Functional-Consultant--Talent--Learning--Recruiting----Workday-Success-Plans_JR-0109748": "2026-12-20",
-  "wd:workday:/job/INDPune/Senior-Functional-Consultant---Compensation--Advanced-Compensation--Human-Capital-Management---Workday-Success-Plans_JR-0109477-1": "2026-12-20",
-  "wd:workday:/job/INDPune/Senior-Functional-Consultant---HCM-and-Security---Workday-Advisory-Services_JR-0109750": "2026-12-20",
-  "wd:workday:/job/INDPune/Senior-Workday--Consultant--Multiple-roles---Comp---adv-Comp--Talent-Performance--Workday-Advisory-Services_JR-0108618": "2026-12-20",
+  "wd:workday:/job/INDPune/Adaptive-Planning-Consultant---Workday-Success-Plans_JR-0109485": "2026-12-22",
+  "wd:workday:/job/INDPune/Machine-Learning-Engineer_JR-0111307-1": "2026-12-22",
+  "wd:workday:/job/INDPune/Manager--Technical-Support-Delivery_JR-0112482": "2026-12-22",
+  "wd:workday:/job/INDPune/Payroll-Analyst_JR-0112509": "2026-12-22",
+  "wd:workday:/job/INDPune/Senior--Functional-Consultant--Talent--Learning--Recruiting----Workday-Success-Plans_JR-0109748": "2026-12-22",
+  "wd:workday:/job/INDPune/Senior-DataOps-Engineer_JR-0111885-1": "2026-12-22",
+  "wd:workday:/job/INDPune/Senior-Functional-Consultant---Compensation--Advanced-Compensation--Human-Capital-Management---Workday-Success-Plans_JR-0109477-1": "2026-12-22",
+  "wd:workday:/job/INDPune/Senior-Functional-Consultant---HCM-and-Security---Workday-Advisory-Services_JR-0109750": "2026-12-22",
+  "wd:workday:/job/INDPune/Senior-Workday--Consultant--Multiple-roles---Comp---adv-Comp--Talent-Performance--Workday-Advisory-Services_JR-0108618": "2026-12-22",
   "wd:workday:/job/INDPune/Sr-Associate-Corporate-Card---Expense-Analyst_JR-0111964": "2026-12-16",
-  "wd:workday:/job/INDPune/Sr-Associate-Technical-Support-Engineer_JR-0111967": "2026-12-16",
-  "wd:workday:/job/INDPune/Sr-Collaboration-Engineer_JR-0110517-1": "2026-12-20",
-  "wd:workday:/job/INDPune/Sr-HCM-Functional-Consultant---Workday-Success-Plans_JR-0109156": "2026-12-20",
-  "wd:workday:/job/INDPune/Technical---Revenue-Accounting-Lead_JR-0111450": "2026-12-20",
-  "wd:workday:/job/India-Mumbai/Adaptive-Planning-Sales-Specialist_JR-0111950-1": "2026-12-20",
-  "wd:workday:/job/India-Mumbai/Enterprise-Account-Executive---Large-Enterprise_JR-0106386": "2026-12-20",
+  "wd:workday:/job/INDPune/Sr-Associate-Technical-Support-Engineer_JR-0111967": "2026-12-22",
+  "wd:workday:/job/INDPune/Sr-Collaboration-Engineer_JR-0110517-1": "2026-12-22",
+  "wd:workday:/job/INDPune/Sr-HCM-Functional-Consultant---Workday-Success-Plans_JR-0109156": "2026-12-22",
+  "wd:workday:/job/INDPune/Technical---Revenue-Accounting-Lead_JR-0111450": "2026-12-22",
+  "wd:workday:/job/India-Mumbai/Adaptive-Planning-Sales-Specialist_JR-0111950-1": "2026-12-22",
+  "wd:workday:/job/India-Mumbai/Enterprise-Account-Executive---Large-Enterprise_JR-0106386": "2026-12-22",
   "wd:workday:/job/India-Mumbai/Principal-Solutions-Consultant---HCM_JR-0112141": "2026-12-20"
  },
  "backlog": {},
@@ -2070,7 +2076,7 @@
    "facets_day": "2026-12-16"
   },
   "wd/Workday": {
-   "attempt": "2026-12-22T07:01:18.053074+00:00",
+   "attempt": "2026-12-22T19:30:52.692010+00:00",
    "facets": {
     "locations": [
      "91e43cc2ca1a01d1a4aa05e58d0e252b",
@@ -2088,10 +2094,10 @@
    },
    "facets_day": "2026-12-15",
    "complete": true,
-   "attempt": "2026-12-22T07:30:43.556992+00:00"
+   "attempt": "2026-12-22T19:30:55.567082+00:00"
   },
   "wd/Intel": {
-   "attempt": "2026-12-22T07:30:58.833645+00:00",
+   "attempt": "2026-12-22T19:31:08.705384+00:00",
    "facets": {
     "locations": [
      "1e4a4eb3adf101f44070f976bf8184cf",
@@ -2428,7 +2434,7 @@
  },
  "stats": {
   "day": "2026-12-23",
-  "runs": 2,
+  "runs": 3,
   "sent": 0
  }
 }
