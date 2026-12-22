@@ -397,21 +397,23 @@
   "wd:broadridge:/job/Hyderabad-Hi-Tec-City/Technology-Specialist_JR1046262": "2026-12-16",
   "wd:broadridge:/job/Mumbai---Times-Square---Andheri-East/MS-SQL-Developer_JR1088097": "2026-12-17",
   "wd:broadridge:/job/Mumbai---Times-Square---Andheri-East/Technical-Account-Manager_JR1085619": "2026-12-17",
-  "wd:ciena:/job/Gurugram/AI-Engineer-Cyber-Security-Transformation_R031817": "2026-12-20",
-  "wd:ciena:/job/Gurugram/Analyst--Treasury-Operations_R032085": "2026-12-20",
-  "wd:ciena:/job/Gurugram/Analyst-Service-Business-operations_R031887": "2026-12-20",
-  "wd:ciena:/job/Gurugram/Manager--Treasury-Operations_R032026": "2026-12-20",
-  "wd:ciena:/job/Gurugram/Senior-Manager--Credit-Management_R032025": "2026-12-20",
+  "wd:ciena:/job/Gurugram/AI-Engineer-Cyber-Security-Transformation_R031817": "2026-12-22",
+  "wd:ciena:/job/Gurugram/AI-Security-Engineer---Cyber-Security_R032341": "2026-12-22",
+  "wd:ciena:/job/Gurugram/Analyst--Treasury-Operations_R032085": "2026-12-22",
+  "wd:ciena:/job/Gurugram/Analyst-Service-Business-operations_R031887": "2026-12-22",
+  "wd:ciena:/job/Gurugram/Manager--Treasury-Operations_R032026": "2026-12-22",
+  "wd:ciena:/job/Gurugram/Senior-Associate---Marketing_R032321": "2026-12-22",
+  "wd:ciena:/job/Gurugram/Senior-Manager--Credit-Management_R032025": "2026-12-22",
   "wd:ciena:/job/Gurugram/Software-Developer---Python---Go_R032234": "2026-12-18",
-  "wd:ciena:/job/Gurugram/Software-Engineer--C-Netconf-Yang_R032028": "2026-12-20",
-  "wd:ciena:/job/Gurugram/Software-Program-Manager---Telecom_R032294": "2026-12-20",
-  "wd:ciena:/job/Gurugram/Specialist--Commercial-Management_R031903": "2026-12-20",
-  "wd:ciena:/job/Gurugram/Talent-Sourcer_R031904": "2026-12-20",
-  "wd:ciena:/job/Mumbai/Account-Manager-Leader_R031574-1": "2026-12-20",
-  "wd:ciena:/job/Mumbai/Senior-Systems-Engineer_R031621": "2026-12-20",
-  "wd:ciena:/job/Remote-Philippines/Compliance-Operations---Technology-Analyst_R031880": "2026-12-20",
-  "wd:ciena:/job/Remote-Philippines/Insider-Risk-Senior-Associate--Corporate-Security-_R032136": "2026-12-20",
-  "wd:ciena:/job/Remote-Philippines/Insider-Risk-Specialist--Corporate-Security-_R032135": "2026-12-20",
+  "wd:ciena:/job/Gurugram/Software-Engineer--C-Netconf-Yang_R032028": "2026-12-22",
+  "wd:ciena:/job/Gurugram/Software-Program-Manager---Telecom_R032294": "2026-12-22",
+  "wd:ciena:/job/Gurugram/Specialist--Commercial-Management_R031903": "2026-12-22",
+  "wd:ciena:/job/Gurugram/Talent-Sourcer_R031904": "2026-12-22",
+  "wd:ciena:/job/Mumbai/Account-Manager-Leader_R031574-1": "2026-12-22",
+  "wd:ciena:/job/Mumbai/Senior-Systems-Engineer_R031621": "2026-12-22",
+  "wd:ciena:/job/Remote-Philippines/Compliance-Operations---Technology-Analyst_R031880": "2026-12-22",
+  "wd:ciena:/job/Remote-Philippines/Insider-Risk-Senior-Associate--Corporate-Security-_R032136": "2026-12-22",
+  "wd:ciena:/job/Remote-Philippines/Insider-Risk-Specialist--Corporate-Security-_R032135": "2026-12-22",
   "wd:cisco:/job/Bangalore-India/ASIC-Engineer---Spring-Internship-hiring_2032859-1": "2026-12-16",
   "wd:cisco:/job/Bangalore-India/ASIC-Engineer--RTL-2-GDS--power-integrity--static-timing---physical-verification--5-to-7-Years_2034073-1": "2026-12-20",
   "wd:cisco:/job/Bangalore-India/ASIC-Engineer--RTL-2-GDS--power-integrity--static-timing---physical-verification--8--Years_2033841": "2026-12-20",
@@ -503,6 +505,7 @@
   "wd:crowdstrike:/job/India---Pune/Engineer-II---SIEM-Integrations_R28246": "2026-12-20",
   "wd:crowdstrike:/job/India---Pune/Engineer-II---SRE_R29229": "2026-12-20",
   "wd:crowdstrike:/job/India---Pune/GBS-Team-Leader-1--Corporate-Travel-Desk--6-00-PM-to-3-00-AM-IST-_R29715-1": "2026-12-20",
+  "wd:crowdstrike:/job/India---Pune/Manager--Engineering---Vulnerability-Detection_R29752": "2026-12-22",
   "wd:crowdstrike:/job/India---Pune/SME-1--Captive-Finance-Accounting_R31149": "2026-12-20",
   "wd:crowdstrike:/job/India---Pune/SME-1--Commission-Accounting--Statutory-Audit_R31148": "2026-12-20",
   "wd:crowdstrike:/job/India---Pune/Specialist-2--International-Payroll_R30992": "2026-12-20",
@@ -1808,25 +1811,6 @@
    "family": "Software Engineer",
    "needs_stack": true,
    "added": "2026-12-21"
-  },
-  "wd:crowdstrike:/job/India---Pune/Manager--Engineering---Vulnerability-Detection_R29752": {
-   "id": "wd:crowdstrike:/job/India---Pune/Manager--Engineering---Vulnerability-Detection_R29752",
-   "company": "CrowdStrike",
-   "title": "Sr. Engineer - Vulnerability Detection",
-   "location": "India - Pune",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/India---Pune/Manager--Engineering---Vulnerability-Detection_R29752",
-   "date": "2026-12-22",
-   "india": true,
-   "meta": [
-    "wd",
-    "crowdstrike.wd5.myworkdayjobs.com",
-    "crowdstrike",
-    "crowdstrikecareers",
-    "/job/India---Pune/Manager--Engineering---Vulnerability-Detection_R29752"
-   ],
-   "family": "Software Engineer",
-   "needs_stack": true,
-   "added": "2026-12-22"
   }
  },
  "queue": [],
@@ -2427,7 +2411,7 @@
    "facets_day": "2026-12-16"
   },
   "wd/Ciena": {
-   "attempt": "2026-12-22T04:30:52.903457+00:00",
+   "attempt": "2026-12-22T17:30:44.844591+00:00",
    "facets": {
     "locations": [
      "9eac21cde25301502614d907edad62e4",
@@ -2439,7 +2423,7 @@
    "complete": true
   },
   "wd/Sprinklr": {
-   "attempt": "2026-12-22T05:01:20.409247+00:00"
+   "attempt": "2026-12-22T17:30:57.986824+00:00"
   },
   "wd/Medtronic": {
    "facets": {
@@ -2453,7 +2437,7 @@
  },
  "stats": {
   "day": "2026-12-22",
-  "runs": 46,
+  "runs": 47,
   "sent": 0
  }
 }
