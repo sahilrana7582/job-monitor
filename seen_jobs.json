@@ -445,6 +445,7 @@
   "wd:cisco:/job/Bangalore-India/Software-Engineer---Intersight-Software-and-Product-Security_2027719-1": "2026-12-20",
   "wd:cisco:/job/Bangalore-India/Software-Engineer---LLMs--MCPs--APIs--orchestration--telemetry-and-distributed-systems_2031494": "2026-12-20",
   "wd:cisco:/job/Bangalore-India/Software-Engineer---Python--Go-and-Java---cloud-platforms------7-10-Years-_2029845-1": "2026-12-20",
+  "wd:cisco:/job/Bangalore-India/Software-Engineer--5-8-years---Golang--Nodejs--and-Python-_2029682": "2026-12-22",
   "wd:cisco:/job/Bangalore-India/Software-Engineer--Embedded-C--forwarding-protocols---4-10-years---Bangalore-_2025101-1": "2026-12-20",
   "wd:cisco:/job/Bangalore-India/Software-Engineer--IS-IS--BGP--SR-and-MPLS--CCIE--8---Years_2033001-1": "2026-12-20",
   "wd:cisco:/job/Bangalore-India/Software-Engineer_2025669": "2026-12-16",
@@ -1808,25 +1809,6 @@
    "needs_stack": true,
    "added": "2026-12-21"
   },
-  "wd:cisco:/job/Bangalore-India/Software-Engineer--5-8-years---Golang--Nodejs--and-Python-_2029682": {
-   "id": "wd:cisco:/job/Bangalore-India/Software-Engineer--5-8-years---Golang--Nodejs--and-Python-_2029682",
-   "company": "Cisco",
-   "title": "Software Engineer (5-8 years | CASB & DLP)",
-   "location": "Bangalore, India",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer--5-8-years---Golang--Nodejs--and-Python-_2029682",
-   "date": "2026-12-21",
-   "india": true,
-   "meta": [
-    "wd",
-    "cisco.wd5.myworkdayjobs.com",
-    "cisco",
-    "Cisco_Careers",
-    "/job/Bangalore-India/Software-Engineer--5-8-years---Golang--Nodejs--and-Python-_2029682"
-   ],
-   "family": "Software Engineer",
-   "needs_stack": true,
-   "added": "2026-12-22"
-  },
   "wd:crowdstrike:/job/India---Pune/Manager--Engineering---Vulnerability-Detection_R29752": {
    "id": "wd:crowdstrike:/job/India---Pune/Manager--Engineering---Vulnerability-Detection_R29752",
    "company": "CrowdStrike",
@@ -1910,7 +1892,7 @@
   "lv/cred": 0,
   "lv/fampay": 0,
   "as/openai": 0,
-  "lv/hevodata": 0,
+  "lv/hevodata": 1,
   "lv/meesho": 0,
   "sr/grab": 0,
   "sr/Freshworks": 0,
@@ -2399,7 +2381,7 @@
    "complete": true
   },
   "wd/BlackRock": {
-   "attempt": "2026-12-22T02:01:03.559195+00:00",
+   "attempt": "2026-12-22T15:01:22.890979+00:00",
    "facets": {
     "locations": [
      "131d7f8fcf9f0108d331d757f750f5cd",
@@ -2471,7 +2453,7 @@
  },
  "stats": {
   "day": "2026-12-22",
-  "runs": 41,
+  "runs": 42,
   "sent": 0
  }
 }
