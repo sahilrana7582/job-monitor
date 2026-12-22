@@ -1721,6 +1721,7 @@
   "wd:wf:/job/Hyderabad-India/Senior-Operations-Processor_R-587936-1": "2026-12-21",
   "wd:wf:/job/Hyderabad-India/Senior-Operations-Processor_R-590853-1": "2026-12-21",
   "wd:wf:/job/Hyderabad-India/Senior-Software-Engineer---Test-Automation--Karate--Cucumber_R-591610": "2026-12-20",
+  "wd:wf:/job/Hyderabad-India/Senior-Software-Engineer_R-593714": "2026-12-22",
   "wd:wf:/job/Hyderabad-India/Senior-Specialty-Software-Engineer---Java--E-Trading_R-564518-1": "2026-12-16",
   "wd:wf:/job/Hyderabad-India/Senior-Trade-Services-Processor_R-562392": "2026-12-16",
   "wd:wf:/job/Hyderabad-India/Senior-Trade-Services-Specialist_R-576086": "2026-12-21",
@@ -1766,25 +1767,6 @@
     "/job/India---Pune-World-Trade-Center---Tower-5/Engineer-II---SIEM-Integrations_R28246"
    ],
    "family": "Backend",
-   "needs_stack": true,
-   "added": "2026-12-21"
-  },
-  "wd:wf:/job/Hyderabad-India/Senior-Software-Engineer_R-593714": {
-   "id": "wd:wf:/job/Hyderabad-India/Senior-Software-Engineer_R-593714",
-   "company": "Wells Fargo",
-   "title": "Senior Software Engineer",
-   "location": "Hyderabad, India",
-   "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Hyderabad-India/Senior-Software-Engineer_R-593714",
-   "date": "2026-12-21",
-   "india": true,
-   "meta": [
-    "wd",
-    "wf.wd1.myworkdayjobs.com",
-    "wf",
-    "WellsFargoJobs",
-    "/job/Hyderabad-India/Senior-Software-Engineer_R-593714"
-   ],
-   "family": "Software Engineer",
    "needs_stack": true,
    "added": "2026-12-21"
   },
@@ -2378,7 +2360,7 @@
    "attempt": "2026-12-22T02:30:55.186757+00:00"
   },
   "wd/S&P Global": {
-   "attempt": "2026-12-21T14:30:56.633870+00:00",
+   "attempt": "2026-12-22T03:01:02.189688+00:00",
    "facets": {
     "Location_Country": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2434,7 +2416,7 @@
  },
  "stats": {
   "day": "2026-12-22",
-  "runs": 17,
+  "runs": 18,
   "sent": 0
  }
 }
