@@ -1867,7 +1867,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 5,
+  "gh/coursera": 6,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2454,7 +2454,7 @@
    "complete": true
   },
   "wd/Sprinklr": {
-   "attempt": "2026-12-23T07:01:21.075671+00:00"
+   "attempt": "2026-12-23T21:00:59.084764+00:00"
   },
   "wd/Medtronic": {
    "facets": {
@@ -2468,7 +2468,7 @@
  },
  "stats": {
   "day": "2026-12-24",
-  "runs": 5,
+  "runs": 6,
   "sent": 0
  }
 }
