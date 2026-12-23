@@ -1491,6 +1491,7 @@
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/Senior-Intrusion-Analyst_R-2705250": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/Software-Engineer-III--BigData-_R-2639895": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/Software-Engineer-III_R-2653928-1": "2026-12-15",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/Software-Engineer-III_R-2744072": "2026-12-23",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/Staff--Software-Engineer_R-2656780": "2026-12-23",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/Staff--Software-Engineer_R-2656841": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/Staff--Software-Engineer_R-2680094": "2026-12-17",
@@ -1541,6 +1542,7 @@
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/Principal--Software-Engineer_R-2697241": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--DATA-ENGINEER_R-2729259": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--DATA-ENGINEER_R-2729260": "2026-12-15",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--DATA-ENGINEER_R-2734909": "2026-12-23",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--DATA-ENGINEER_R-2738274": "2026-12-17",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--DATA-SCIENTIST_R-2727691": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--SOFTWARE-ENGINEER--Spark--Hive--BigQuery--Python-_R-2699088": "2026-12-15",
@@ -1570,6 +1572,7 @@
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--SOFTWARE-ENGINEER_R-2719577": "2026-12-22",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--SOFTWARE-ENGINEER_R-2724901-1": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--SOFTWARE-ENGINEER_R-2724909": "2026-12-15",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/Senior--Software-Engineer_R-2655406": "2026-12-23",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/Senior--Software-Engineer_R-2663393-1": "2026-12-17",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/Senior--Software-Engineer_R-2697285": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/Senior--Software-Engineer_R-2712666": "2026-12-17",
@@ -1868,7 +1871,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 10,
+  "gh/coursera": 11,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2127,10 +2130,10 @@
    },
    "facets_day": "2026-12-23",
    "complete": true,
-   "attempt": "2026-12-23T09:30:46.948108+00:00"
+   "attempt": "2026-12-23T23:30:38.120381+00:00"
   },
   "wd/Intel": {
-   "attempt": "2026-12-23T09:31:00.185940+00:00",
+   "attempt": "2026-12-23T23:30:51.236676+00:00",
    "facets": {
     "locations": [
      "1e4a4eb3adf101f44070f976bf8184cf",
@@ -2469,7 +2472,7 @@
  },
  "stats": {
   "day": "2026-12-24",
-  "runs": 10,
+  "runs": 11,
   "sent": 0
  }
 }
