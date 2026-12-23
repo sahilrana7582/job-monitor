@@ -546,6 +546,16 @@
   "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer---Intermediate_J00180161-1": "2026-12-20",
   "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-II_J00179309-1": "2026-12-20",
   "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-II_J00180147": "2026-12-20",
+  "wd:fmr:/job/Bangalore-Karnataka/Director---Legal---Company-Secretary_2134248": "2026-12-23",
+  "wd:fmr:/job/Bangalore-Karnataka/Director--Engineering---QRIT_2137919-4": "2026-12-23",
+  "wd:fmr:/job/Bangalore-Karnataka/Equity-Portfolio-Analyst---Equity-Research_2138655": "2026-12-23",
+  "wd:fmr:/job/Bangalore-Karnataka/Principal--Full-Stack-Engineer---Digital-Assets_2134453": "2026-12-23",
+  "wd:fmr:/job/Bangalore-Karnataka/Principal--Performance-Delivery_2139090": "2026-12-23",
+  "wd:fmr:/job/Bangalore-Karnataka/Principal-Software-Engineer---UI-Angular----Digital-Assets_2134454": "2026-12-23",
+  "wd:fmr:/job/Bangalore-Karnataka/Principal-Systems-Analyst---Geneva_2136899-2": "2026-12-23",
+  "wd:fmr:/job/Bangalore-Karnataka/Product-Manager---Digital-Assets-Trading_2138109": "2026-12-23",
+  "wd:fmr:/job/Bangalore-Karnataka/Product-Manager---Senior-Manager-Product-Support_2133900": "2026-12-23",
+  "wd:fmr:/job/EMBASSY-MANYATA-BUSINESS-PARK-BLD-F2-Bangalore-India/Principal-Systems-Analyst---Geneva_2136351": "2026-12-23",
   "wd:hpe:/job/Bengaluru-Karntaka-India/AI-Systems-Engineer-Storage_1219939-2": "2026-12-21",
   "wd:hpe:/job/Bengaluru-Karntaka-India/AI-Systems-Engineer-Storage_1219946-3": "2026-12-21",
   "wd:hpe:/job/Bengaluru-Karntaka-India/Last-Time-Buy-Component-Planner_1219671-2": "2026-12-21",
@@ -1919,7 +1929,8 @@
   "wd/TransUnion": 0,
   "wd/Motorola Solutions": 0,
   "wd/Vertex": 0,
-  "wd/Thomson Reuters": 0
+  "wd/Thomson Reuters": 0,
+  "wd/Fidelity": 0
  },
  "baselined": [
   "gh/razorpaysoftwareprivatelimited",
@@ -2028,7 +2039,8 @@
   "wd/Equifax",
   "wd/TransUnion",
   "wd/Motorola Solutions",
-  "wd/HPE"
+  "wd/HPE",
+  "wd/Fidelity"
  ],
  "wd": {
   "wd/NVIDIA": {
@@ -2401,16 +2413,17 @@
    "complete": true
   },
   "wd/Fidelity": {
-   "attempt": "2026-12-22T17:01:05.306671+00:00",
+   "attempt": "2026-12-23T06:30:56.104648+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
     ]
    },
-   "facets_day": "2026-12-16"
+   "facets_day": "2026-12-16",
+   "complete": true
   },
   "wd/Ciena": {
-   "attempt": "2026-12-22T17:30:44.844591+00:00",
+   "attempt": "2026-12-23T06:31:09.201208+00:00",
    "facets": {
     "locations": [
      "9eac21cde25301502614d907edad62e4",
@@ -2436,7 +2449,7 @@
  },
  "stats": {
   "day": "2026-12-23",
-  "runs": 24,
+  "runs": 25,
   "sent": 0
  }
 }
