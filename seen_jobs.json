@@ -2238,7 +2238,7 @@
    "facets_day": "2026-12-16"
   },
   "wd/Morgan Stanley": {
-   "attempt": "2026-12-22T23:30:51.167595+00:00",
+   "attempt": "2026-12-23T13:31:12.947974+00:00",
    "facets": {
     "Location_Country": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2459,7 +2459,7 @@
  },
  "stats": {
   "day": "2026-12-23",
-  "runs": 38,
+  "runs": 39,
   "sent": 1
  }
 }
