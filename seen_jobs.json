@@ -2244,7 +2244,7 @@
    "complete": true
   },
   "wd/Motorola Solutions": {
-   "attempt": "2026-12-22T12:01:03.794226+00:00",
+   "attempt": "2026-12-23T01:00:54.859355+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2435,7 +2435,7 @@
  },
  "stats": {
   "day": "2026-12-23",
-  "runs": 13,
+  "runs": 14,
   "sent": 0
  }
 }
