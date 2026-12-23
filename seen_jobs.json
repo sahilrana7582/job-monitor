@@ -2369,7 +2369,7 @@
    "facets_day": "2026-12-21"
   },
   "wd/Equifax": {
-   "attempt": "2026-12-23T03:30:48.614694+00:00",
+   "attempt": "2026-12-23T17:30:54.159930+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2462,7 +2462,7 @@
  },
  "stats": {
   "day": "2026-12-23",
-  "runs": 46,
+  "runs": 47,
   "sent": 2
  }
 }
