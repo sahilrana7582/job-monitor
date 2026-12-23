@@ -2353,7 +2353,7 @@
    "complete": true
   },
   "wd/TransUnion": {
-   "attempt": "2026-12-22T14:30:57.290958+00:00",
+   "attempt": "2026-12-23T04:01:11.474812+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2435,7 +2435,7 @@
  },
  "stats": {
   "day": "2026-12-23",
-  "runs": 19,
+  "runs": 20,
   "sent": 0
  }
 }
