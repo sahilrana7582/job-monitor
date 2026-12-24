@@ -1357,13 +1357,13 @@
   "wd:thomsonreuters:/job/India-Hyderabad-Telangana/Software-Engineer-I_JREQ204719": "2026-12-21",
   "wd:thomsonreuters:/job/India-Hyderabad-Telangana/Staff-Software-Engineer-I_JREQ201904": "2026-12-21",
   "wd:thomsonreuters:/job/United-States-of-America-Eagan-Minnesota/Lead-Applied-Scientist_JREQ198519-1": "2026-12-21",
-  "wd:transunion:/job/Hyderabad/Lead-AI-Platform-Engineer--Python--Cloud---GenAI-_19042808": "2026-12-20",
-  "wd:transunion:/job/Mumbai---One-World-Center/AVP-Business-Development---Commercial_19042615": "2026-12-20",
-  "wd:transunion:/job/Mumbai---One-World-Center/Consumer-Interactive-Market-Development-Sr-Advisor--INTL_19042536": "2026-12-20",
-  "wd:transunion:/job/Mumbai---One-World-Center/DVP---Application-Support_19043536-1": "2026-12-20",
-  "wd:transunion:/job/Mumbai---One-World-Center/Sr-Manager---DSA--IT-_19043535-1": "2026-12-20",
-  "wd:transunion:/job/Pune/Lead-Developer---React_19042729": "2026-12-20",
-  "wd:transunion:/job/Pune/Senior-Consultant--FinOps-Strategy--Governance---Value-Realization_19042427": "2026-12-20",
+  "wd:transunion:/job/Hyderabad/Lead-AI-Platform-Engineer--Python--Cloud---GenAI-_19042808": "2026-12-24",
+  "wd:transunion:/job/Mumbai---One-World-Center/AVP-Business-Development---Commercial_19042615": "2026-12-24",
+  "wd:transunion:/job/Mumbai---One-World-Center/Consumer-Interactive-Market-Development-Sr-Advisor--INTL_19042536": "2026-12-24",
+  "wd:transunion:/job/Mumbai---One-World-Center/DVP---Application-Support_19043536-1": "2026-12-24",
+  "wd:transunion:/job/Mumbai---One-World-Center/Sr-Manager---DSA--IT-_19043535-1": "2026-12-24",
+  "wd:transunion:/job/Pune/Lead-Developer---React_19042729": "2026-12-24",
+  "wd:transunion:/job/Pune/Senior-Consultant--FinOps-Strategy--Governance---Value-Realization_19042427": "2026-12-24",
   "wd:vertexinc:/job/Hyderabad-India/Delivery-Director_JR102770-1": "2026-12-21",
   "wd:vertexinc:/job/Hyderabad-India/Delivery-Innovitaion-Associate_JR102792": "2026-12-21",
   "wd:vertexinc:/job/Hyderabad-India/Director---Software-Engineering_JR102707-1": "2026-12-21",
@@ -1877,7 +1877,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 27,
+  "gh/coursera": 28,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2395,7 +2395,7 @@
    "complete": true
   },
   "wd/TransUnion": {
-   "attempt": "2026-12-23T18:01:14.252141+00:00",
+   "attempt": "2026-12-24T08:00:58.367212+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2405,7 +2405,7 @@
    "complete": true
   },
   "wd/BlackRock": {
-   "attempt": "2026-12-23T18:30:54.209329+00:00",
+   "attempt": "2026-12-24T08:01:11.486929+00:00",
    "facets": {
     "locations": [
      "131d7f8fcf9f0108d331d757f750f5cd",
@@ -2478,7 +2478,7 @@
  },
  "stats": {
   "day": "2026-12-24",
-  "runs": 27,
+  "runs": 28,
   "sent": 1
  }
 }
