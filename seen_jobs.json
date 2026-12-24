@@ -1895,7 +1895,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 56,
+  "gh/coursera": 57,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2436,7 +2436,7 @@
    "complete": true
   },
   "wd/LSEG": {
-   "attempt": "2026-12-24T08:30:52.995550+00:00"
+   "attempt": "2026-12-24T22:30:50.211039+00:00"
   },
   "wd/S&P Global": {
    "attempt": "2026-12-24T09:00:59.821572+00:00",
@@ -2496,7 +2496,7 @@
  },
  "stats": {
   "day": "2026-12-25",
-  "runs": 8,
+  "runs": 9,
   "sent": 0
  }
 }
