@@ -208,6 +208,7 @@
   "sr:NielsenIQ:744000168777668": "2026-12-24",
   "sr:NielsenIQ:744000168857419": "2026-12-24",
   "sr:NielsenIQ:744000168857699": "2026-12-24",
+  "sr:NielsenIQ:744000168890949": "2026-12-24",
   "sr:PHONEPELIMITED:1000000000001523": "2026-12-24",
   "sr:PHONEPELIMITED:1000000000001753": "2026-12-24",
   "sr:PHONEPELIMITED:1000000000001770": "2026-12-24",
@@ -1878,7 +1879,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 36,
+  "gh/coursera": 37,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2119,7 +2120,7 @@
    "facets_day": "2026-12-16"
   },
   "wd/Workday": {
-   "attempt": "2026-12-23T23:00:59.791677+00:00",
+   "attempt": "2026-12-24T12:31:08.909363+00:00",
    "facets": {
     "locations": [
      "91e43cc2ca1a01d1a4aa05e58d0e252b",
@@ -2479,7 +2480,7 @@
  },
  "stats": {
   "day": "2026-12-24",
-  "runs": 36,
+  "runs": 37,
   "sent": 1
  }
 }
