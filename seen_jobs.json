@@ -291,15 +291,16 @@
   "wd:adobe:/job/Remote-India/Renewal-Sales-Specialist_R173883": "2026-12-20",
   "wd:adobe:/job/Remote-India/Sales---Solutions-Specialist_R173917": "2026-12-23",
   "wd:adobe:/job/Remote-India/Senior-Technical-Support-Engineer_R171852": "2026-12-20",
-  "wd:blackline:/job/Bengaluru/QE-Engineer--SAP---Automation---Selenium-Playwright--_002116": "2026-12-23",
-  "wd:blackline:/job/Bengaluru/Senior-Salesforce-Administrator_001911": "2026-12-23",
-  "wd:blackline:/job/Bengaluru/Senior-Software-Engineer---Fullstack--Python-Reactjs-_000273": "2026-12-23",
-  "wd:blackline:/job/Bengaluru/Senior-Software-Engineer---Python-Agentic-AI_001553-1": "2026-12-23",
-  "wd:blackline:/job/Bengaluru/Staff-II-Software-Engineer---C----Python_001729": "2026-12-23",
-  "wd:blackline:/job/Bengaluru/Staff-II-Software-Engineer---C-_001600": "2026-12-23",
-  "wd:blackline:/job/Bengaluru/Value-Assurance-Consultant_002099": "2026-12-23",
-  "wd:blackline:/job/Bengaluru/Value-Assurance-Manager_002081": "2026-12-23",
-  "wd:blackline:/job/Bengaluru/Value-Assurance-Senior-Consultant_002098": "2026-12-23",
+  "wd:blackline:/job/Bengaluru/QE-Engineer--SAP---Automation---Selenium-Playwright--_002116": "2026-12-24",
+  "wd:blackline:/job/Bengaluru/Senior-Data-Engineer--6yrs---9yrs-_002163": "2026-12-24",
+  "wd:blackline:/job/Bengaluru/Senior-Salesforce-Administrator_001911": "2026-12-24",
+  "wd:blackline:/job/Bengaluru/Senior-Software-Engineer---Fullstack--Python-Reactjs-_000273": "2026-12-24",
+  "wd:blackline:/job/Bengaluru/Senior-Software-Engineer---Python-Agentic-AI_001553-1": "2026-12-24",
+  "wd:blackline:/job/Bengaluru/Staff-II-Software-Engineer---C----Python_001729": "2026-12-24",
+  "wd:blackline:/job/Bengaluru/Staff-II-Software-Engineer---C-_001600": "2026-12-24",
+  "wd:blackline:/job/Bengaluru/Value-Assurance-Consultant_002099": "2026-12-24",
+  "wd:blackline:/job/Bengaluru/Value-Assurance-Manager_002081": "2026-12-24",
+  "wd:blackline:/job/Bengaluru/Value-Assurance-Senior-Consultant_002098": "2026-12-24",
   "wd:blackrock:/job/Bengaluru-India/Associate---Fund-Accounting_R266780": "2026-12-20",
   "wd:blackrock:/job/Bengaluru-India/Associate---Fund-Accounting_R267305": "2026-12-20",
   "wd:blackrock:/job/Bengaluru-India/Director---Private-Markets-Data-Services_R266778": "2026-12-20",
@@ -1872,7 +1873,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 16,
+  "gh/coursera": 17,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2231,10 +2232,10 @@
    },
    "facets_day": "2026-12-23",
    "complete": true,
-   "attempt": "2026-12-23T12:30:44.364848+00:00"
+   "attempt": "2026-12-24T02:30:38.145861+00:00"
   },
   "wd/Vertex": {
-   "attempt": "2026-12-23T12:30:57.456960+00:00",
+   "attempt": "2026-12-24T02:30:51.293955+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2473,7 +2474,7 @@
  },
  "stats": {
   "day": "2026-12-24",
-  "runs": 16,
+  "runs": 17,
   "sent": 0
  }
 }
