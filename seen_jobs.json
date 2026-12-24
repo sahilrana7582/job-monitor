@@ -244,6 +244,7 @@
   "sr:ixigo:744000156277867": "2026-12-21",
   "sr:ixigo:744000166373859": "2026-12-24",
   "sr:ixigo:744000168169259": "2026-12-24",
+  "sr:ixigo:744000168853789": "2026-12-24",
   "sr:unacademy:743999672726735": "2026-12-24",
   "sr:wise:744000155771274": "2026-12-24",
   "wd:adobe:/job/Bangalore/Customer-Value-Manager_R174274": "2026-12-23",
@@ -1873,7 +1874,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 20,
+  "gh/coursera": 21,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2272,7 +2273,7 @@
    "complete": true
   },
   "wd/CrowdStrike": {
-   "attempt": "2026-12-23T14:30:57.236398+00:00",
+   "attempt": "2026-12-24T04:30:48.576379+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2474,7 +2475,7 @@
  },
  "stats": {
   "day": "2026-12-24",
-  "runs": 20,
-  "sent": 0
+  "runs": 21,
+  "sent": 1
  }
 }
