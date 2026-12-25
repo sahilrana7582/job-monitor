@@ -1936,7 +1936,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 102,
+  "gh/coursera": 103,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -1984,7 +1984,7 @@
   "sr/cars24": 0,
   "as/airwallex": 0,
   "lv/zeta": 0,
-  "lv/paytm": 1,
+  "lv/paytm": 0,
   "sr/Experian": 0,
   "sr/ixigo": 0,
   "sr/wise": 0,
@@ -2369,7 +2369,7 @@
    "complete": true
   },
   "wd/Broadcom": {
-   "attempt": "2026-12-25T08:00:56.427253+00:00",
+   "attempt": "2026-12-25T21:30:49.769419+00:00",
    "facets": {
     "locations": [
      "2a204116f85f01189cd964af936b70fb",
@@ -2545,7 +2545,7 @@
  },
  "stats": {
   "day": "2026-12-26",
-  "runs": 6,
+  "runs": 7,
   "sent": 0
  }
 }
