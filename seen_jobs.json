@@ -743,7 +743,9 @@
   "wd:jiostar:/job/Mumbai---Urmi/Manager---Entertainment-Ad-Sales--Digital--LCS_JR12668": "2026-12-18",
   "wd:jiostar:/job/Mumbai---Urmi/Manager---Entertainment-Ad-Sales--HGEC-Pay_JR12699": "2026-12-25",
   "wd:jiostar:/job/Mumbai---Urmi/Manager---Entertainment-Ad-Sales--Hindi-Movies-01_JR12679": "2026-12-25",
+  "wd:jiostar:/job/Mumbai---Urmi/Manager---Marketing--Distribution_JR12785": "2026-12-25",
   "wd:jiostar:/job/Mumbai---Urmi/Senior-Creator-Facilitator_JR12673": "2026-12-25",
+  "wd:jiostar:/job/Mumbai---Urmi/Senior-Director---Business-Planning-and-Analysis---Distribution_JR12784": "2026-12-25",
   "wd:jiostar:/job/Mumbai---Urmi/Senior-Director---Entertainment-Ad-Sales--Content-IPs--South-_JR12732": "2026-12-25",
   "wd:jiostar:/job/Mumbai---Urmi/Senior-Director---Entertainment-Ad-Sales--Content-Ips--Hindi-_JR12733": "2026-12-25",
   "wd:jiostar:/job/Mumbai---Urmi/Senior-Director---Entertainment-Client-Strategy-and-Solutions--Digital_JR12607": "2026-12-24",
@@ -1934,7 +1936,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 94,
+  "gh/coursera": 95,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2273,10 +2275,10 @@
     ]
    },
    "facets_day": "2026-12-23",
-   "attempt": "2026-12-25T04:00:50.409578+00:00"
+   "attempt": "2026-12-25T17:30:54.314712+00:00"
   },
   "wd/Sabre": {
-   "attempt": "2026-12-25T04:01:03.527116+00:00",
+   "attempt": "2026-12-25T17:31:07.427255+00:00",
    "facets": {
     "locations": [
      "3f7b85291400100e37ff01c169ce0000"
@@ -2543,7 +2545,7 @@
  },
  "stats": {
   "day": "2026-12-25",
-  "runs": 46,
+  "runs": 47,
   "sent": 0
  }
 }
