@@ -1909,7 +1909,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 60,
+  "gh/coursera": 61,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2110,7 +2110,7 @@
  ],
  "wd": {
   "wd/NVIDIA": {
-   "attempt": "2026-12-24T11:30:58.815381+00:00",
+   "attempt": "2026-12-25T00:30:52.256128+00:00",
    "facets": {
     "locations": [
      "91336993fab910af6d6fb9748af4c1df",
@@ -2519,7 +2519,7 @@
  },
  "stats": {
   "day": "2026-12-25",
-  "runs": 12,
+  "runs": 13,
   "sent": 0
  }
 }
