@@ -1936,7 +1936,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 95,
+  "gh/coursera": 96,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2296,10 +2296,10 @@
    },
    "facets_day": "2026-12-23",
    "complete": true,
-   "attempt": "2026-12-25T04:30:38.462245+00:00"
+   "attempt": "2026-12-25T18:00:42.750537+00:00"
   },
   "wd/Vertex": {
-   "attempt": "2026-12-25T04:30:51.592282+00:00",
+   "attempt": "2026-12-25T18:00:55.905116+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2545,7 +2545,7 @@
  },
  "stats": {
   "day": "2026-12-25",
-  "runs": 47,
+  "runs": 48,
   "sent": 0
  }
 }
