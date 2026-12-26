@@ -1937,7 +1937,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 111,
+  "gh/coursera": 112,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2513,7 +2513,7 @@
    "complete": true
   },
   "wd/Ciena": {
-   "attempt": "2026-12-25T12:30:51.849718+00:00",
+   "attempt": "2026-12-26T02:00:56.340967+00:00",
    "facets": {
     "locations": [
      "9eac21cde25301502614d907edad62e4",
@@ -2546,7 +2546,7 @@
  },
  "stats": {
   "day": "2026-12-26",
-  "runs": 15,
+  "runs": 16,
   "sent": 0
  }
 }
