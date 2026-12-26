@@ -1937,7 +1937,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 124,
+  "gh/coursera": 125,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2468,7 +2468,7 @@
    "complete": true
   },
   "wd/BlackRock": {
-   "attempt": "2026-12-26T00:01:02.188887+00:00",
+   "attempt": "2026-12-26T08:31:10.446542+00:00",
    "facets": {
     "locations": [
      "131d7f8fcf9f0108d331d757f750f5cd",
@@ -2548,7 +2548,7 @@
  },
  "stats": {
   "day": "2026-12-26",
-  "runs": 28,
+  "runs": 29,
   "sent": 0
  }
 }
