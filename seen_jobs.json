@@ -1937,7 +1937,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 112,
+  "gh/coursera": 113,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2525,7 +2525,7 @@
    "complete": true
   },
   "wd/Sprinklr": {
-   "attempt": "2026-12-25T13:00:57.880137+00:00",
+   "attempt": "2026-12-26T02:31:11.450096+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2546,7 +2546,7 @@
  },
  "stats": {
   "day": "2026-12-26",
-  "runs": 16,
+  "runs": 17,
   "sent": 0
  }
 }
