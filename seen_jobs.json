@@ -1937,7 +1937,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 123,
+  "gh/coursera": 124,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2003,8 +2003,8 @@
   "wd/Intel": 0,
   "wd/Visa": 1,
   "wd/Morgan Stanley": 0,
-  "wd/Wells Fargo": 0,
-  "wd/Broadcom": 0,
+  "wd/Wells Fargo": 1,
+  "wd/Broadcom": 1,
   "wd/NVIDIA": 0,
   "wd/Mastercard": 0,
   "wd/Workday": 0,
@@ -2013,17 +2013,19 @@
   "wd/Target": 0,
   "wd/Adobe": 0,
   "wd/PayPal": 0,
-  "wd/CrowdStrike": 0,
+  "wd/CrowdStrike": 1,
   "wd/BlackRock": 0,
   "wd/Cisco": 0,
   "wd/Sabre": 0,
-  "wd/Equifax": 0,
+  "wd/Equifax": 1,
   "wd/TransUnion": 0,
-  "wd/Motorola Solutions": 0,
+  "wd/Motorola Solutions": 1,
   "wd/Vertex": 0,
-  "wd/Thomson Reuters": 0,
+  "wd/Thomson Reuters": 1,
   "wd/Fidelity": 0,
-  "wd/Sprinklr": 0
+  "wd/Sprinklr": 0,
+  "wd/State Street": 1,
+  "wd/HPE": 1
  },
  "baselined": [
   "gh/razorpaysoftwareprivatelimited",
@@ -2327,7 +2329,7 @@
    "facets_day": "2026-12-24"
   },
   "wd/Wells Fargo": {
-   "attempt": "2026-12-25T19:30:49.113943+00:00",
+   "attempt": "2026-12-26T08:00:54.652010+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2337,7 +2339,7 @@
    "complete": true
   },
   "wd/CrowdStrike": {
-   "attempt": "2026-12-25T20:00:55.024526+00:00",
+   "attempt": "2026-12-26T08:00:56.282765+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2347,7 +2349,7 @@
    "complete": true
   },
   "wd/Motorola Solutions": {
-   "attempt": "2026-12-25T20:30:51.814033+00:00",
+   "attempt": "2026-12-26T08:00:57.958097+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2366,11 +2368,11 @@
     ]
    },
    "facets_day": "2026-12-15",
-   "attempt": "2026-12-25T21:00:56.218522+00:00",
+   "attempt": "2026-12-26T08:00:59.595106+00:00",
    "complete": true
   },
   "wd/Broadcom": {
-   "attempt": "2026-12-25T21:30:49.769419+00:00",
+   "attempt": "2026-12-26T08:01:01.262444+00:00",
    "facets": {
     "locations": [
      "2a204116f85f01189cd964af936b70fb",
@@ -2382,7 +2384,7 @@
    "facets_day": "2026-12-16"
   },
   "wd/State Street": {
-   "attempt": "2026-12-25T22:00:53.638560+00:00",
+   "attempt": "2026-12-26T08:01:02.932364+00:00",
    "facets": {
     "locations": [
      "8c182d98fcf801cd1491982e1244be61",
@@ -2401,7 +2403,7 @@
    "facets_day": "2026-12-16"
   },
   "wd/HPE": {
-   "attempt": "2026-12-25T22:30:49.360530+00:00",
+   "attempt": "2026-12-26T08:01:04.554393+00:00",
    "facets": {
     "locations": [
      "e69f9781661b102191993ababeaeab7e",
@@ -2446,7 +2448,7 @@
    "facets_day": "2026-12-21"
   },
   "wd/Equifax": {
-   "attempt": "2026-12-25T23:00:56.087821+00:00",
+   "attempt": "2026-12-26T08:01:06.204424+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2456,7 +2458,7 @@
    "complete": true
   },
   "wd/TransUnion": {
-   "attempt": "2026-12-25T23:30:55.220291+00:00",
+   "attempt": "2026-12-26T08:01:19.321977+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2546,7 +2548,7 @@
  },
  "stats": {
   "day": "2026-12-26",
-  "runs": 27,
+  "runs": 28,
   "sent": 0
  }
 }
