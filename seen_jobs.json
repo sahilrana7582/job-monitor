@@ -2109,7 +2109,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 144,
+  "gh/coursera": 145,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2659,7 +2659,7 @@
    "attempt": "2026-12-26T18:01:11.510651+00:00"
   },
   "wd/S&P Global": {
-   "attempt": "2026-12-26T09:30:54.475056+00:00",
+   "attempt": "2026-12-26T18:30:53.957589+00:00",
    "facets": {
     "Location_Country": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2722,8 +2722,8 @@
   }
  },
  "stats": {
-  "day": "2026-12-26",
-  "runs": 48,
-  "sent": 3
+  "day": "2026-12-27",
+  "runs": 1,
+  "sent": 0
  }
 }
