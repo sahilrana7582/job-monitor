@@ -471,6 +471,7 @@
   "wd:cisco:/job/Bangalore-India/Security-Software-Engineering-Technical-Leader--Cisco-Intersight_2028196-1": "2026-12-20",
   "wd:cisco:/job/Bangalore-India/Senior-Leader--Solutions-Engineer---Security--Bangalore--India--_2030165-1": "2026-12-26",
   "wd:cisco:/job/Bangalore-India/Senior-Site-Reliability-Engineer---Kubernetes--AWS--Kafka---Cassandra-from-7--Years_2034300": "2026-12-26",
+  "wd:cisco:/job/Bangalore-India/Senior-Site-Reliability-Engineer---Python-Go--AWS--Cloud-Infrastructure---Observability-from-4--Years_2034303": "2026-12-26",
   "wd:cisco:/job/Bangalore-India/Site-Reliability-Engineer---Observability--AWS-GCP--Kubernetes--Python-Golang-from-5--Years_2034337": "2026-12-26",
   "wd:cisco:/job/Bangalore-India/Software-Development-Test-Engineer---8-to-12yrs---L2-L3-Networking-SDWAN--Automation--Python_2030453-1": "2026-12-26",
   "wd:cisco:/job/Bangalore-India/Software-Development-Test-Engineer--SD-WAN--security--L2-L3---data-center-networking---8-12-years-_2035038": "2026-12-26",
@@ -1949,25 +1950,6 @@
   "wd:workday:/job/India-Mumbai/Principal-Solutions-Consultant---HCM_JR-0112141": "2026-12-20"
  },
  "backlog": {
-  "wd:cisco:/job/Bangalore-India/Senior-Site-Reliability-Engineer---Python-Go--AWS--Cloud-Infrastructure---Observability-from-4--Years_2034303": {
-   "id": "wd:cisco:/job/Bangalore-India/Senior-Site-Reliability-Engineer---Python-Go--AWS--Cloud-Infrastructure---Observability-from-4--Years_2034303",
-   "company": "Cisco",
-   "title": "Senior Site Reliability Engineer – Python/Go, AWS, Cloud Infrastructure & Observability from 4+ Years",
-   "location": "2 Locations",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Senior-Site-Reliability-Engineer---Python-Go--AWS--Cloud-Infrastructure---Observability-from-4--Years_2034303",
-   "date": "2026-12-23",
-   "india": true,
-   "meta": [
-    "wd",
-    "cisco.wd5.myworkdayjobs.com",
-    "cisco",
-    "Cisco_Careers",
-    "/job/Bangalore-India/Senior-Site-Reliability-Engineer---Python-Go--AWS--Cloud-Infrastructure---Observability-from-4--Years_2034303"
-   ],
-   "family": "Go",
-   "needs_stack": false,
-   "added": "2026-12-26"
-  },
   "wd:cisco:/job/Bangalore-India/Software-Engineer--Python--Go--Ansible---8-12-yrs-_2026953": {
    "id": "wd:cisco:/job/Bangalore-India/Software-Engineer--Python--Go--Ansible---8-12-yrs-_2026953",
    "company": "Cisco",
@@ -2011,7 +1993,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 141,
+  "gh/coursera": 142,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2426,7 +2408,7 @@
    "complete": true
   },
   "wd/Motorola Solutions": {
-   "attempt": "2026-12-26T08:00:57.958097+00:00",
+   "attempt": "2026-12-26T17:01:01.620061+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2625,7 +2607,7 @@
  },
  "stats": {
   "day": "2026-12-26",
-  "runs": 45,
+  "runs": 46,
   "sent": 2
  }
 }
