@@ -2123,26 +2123,26 @@
   "wd:wf:/job/Hyderabad-India/Test-Coordinator---Senior-Technology-Business-Systems-Consultant_R-588513": "2026-12-21",
   "wd:wf:/job/Hyderabad-India/Wealth-Underwriting-Assistant-CRE--Spreading--pre-underwriting_R-588269": "2026-12-16",
   "wd:wf:/job/Hyderabad-India/associate-loan-servicing-representative_R-593682": "2026-12-26",
-  "wd:workday:/job/INDBLRHome-Office/Enterprise-Account-Executive---Large-Enterprise_JR-0111924": "2026-12-26",
-  "wd:workday:/job/INDDELHome-Office/Enterprise-Account-Executive---Large-Enterprise_JR-0111925": "2026-12-26",
-  "wd:workday:/job/INDDELHome-Office/Principal-Partner-Account-Manager_JR-0109742": "2026-12-26",
-  "wd:workday:/job/INDDELHome-Office/Regional-Sales-Director_JR-0112493": "2026-12-26",
-  "wd:workday:/job/INDPune/Adaptive-Planning-Consultant---Workday-Success-Plans_JR-0109485": "2026-12-26",
+  "wd:workday:/job/INDBLRHome-Office/Enterprise-Account-Executive---Large-Enterprise_JR-0111924": "2026-12-27",
+  "wd:workday:/job/INDDELHome-Office/Enterprise-Account-Executive---Large-Enterprise_JR-0111925": "2026-12-27",
+  "wd:workday:/job/INDDELHome-Office/Principal-Partner-Account-Manager_JR-0109742": "2026-12-27",
+  "wd:workday:/job/INDDELHome-Office/Regional-Sales-Director_JR-0112493": "2026-12-27",
+  "wd:workday:/job/INDPune/Adaptive-Planning-Consultant---Workday-Success-Plans_JR-0109485": "2026-12-27",
   "wd:workday:/job/INDPune/Machine-Learning-Engineer_JR-0111307-1": "2026-12-25",
   "wd:workday:/job/INDPune/Manager--Technical-Support-Delivery_JR-0112482": "2026-12-22",
   "wd:workday:/job/INDPune/Payroll-Analyst_JR-0112509": "2026-12-22",
-  "wd:workday:/job/INDPune/Senior--Functional-Consultant--Talent--Learning--Recruiting----Workday-Success-Plans_JR-0109748": "2026-12-26",
+  "wd:workday:/job/INDPune/Senior--Functional-Consultant--Talent--Learning--Recruiting----Workday-Success-Plans_JR-0109748": "2026-12-27",
   "wd:workday:/job/INDPune/Senior-DataOps-Engineer_JR-0111885-1": "2026-12-25",
-  "wd:workday:/job/INDPune/Senior-Functional-Consultant---Compensation--Advanced-Compensation--Human-Capital-Management---Workday-Success-Plans_JR-0109477-1": "2026-12-26",
-  "wd:workday:/job/INDPune/Senior-Functional-Consultant---HCM-and-Security---Workday-Advisory-Services_JR-0109750": "2026-12-26",
-  "wd:workday:/job/INDPune/Senior-Workday--Consultant--Multiple-roles---Comp---adv-Comp--Talent-Performance--Workday-Advisory-Services_JR-0108618": "2026-12-26",
+  "wd:workday:/job/INDPune/Senior-Functional-Consultant---Compensation--Advanced-Compensation--Human-Capital-Management---Workday-Success-Plans_JR-0109477-1": "2026-12-27",
+  "wd:workday:/job/INDPune/Senior-Functional-Consultant---HCM-and-Security---Workday-Advisory-Services_JR-0109750": "2026-12-27",
+  "wd:workday:/job/INDPune/Senior-Workday--Consultant--Multiple-roles---Comp---adv-Comp--Talent-Performance--Workday-Advisory-Services_JR-0108618": "2026-12-27",
   "wd:workday:/job/INDPune/Sr-Associate-Corporate-Card---Expense-Analyst_JR-0111964": "2026-12-16",
   "wd:workday:/job/INDPune/Sr-Associate-Technical-Support-Engineer_JR-0111967": "2026-12-22",
   "wd:workday:/job/INDPune/Sr-Collaboration-Engineer_JR-0110517-1": "2026-12-25",
   "wd:workday:/job/INDPune/Sr-HCM-Functional-Consultant---Workday-Success-Plans_JR-0109156": "2026-12-22",
-  "wd:workday:/job/INDPune/Technical---Revenue-Accounting-Lead_JR-0111450": "2026-12-26",
-  "wd:workday:/job/India-Mumbai/Adaptive-Planning-Sales-Specialist_JR-0111950-1": "2026-12-26",
-  "wd:workday:/job/India-Mumbai/Enterprise-Account-Executive---Large-Enterprise_JR-0106386": "2026-12-26",
+  "wd:workday:/job/INDPune/Technical---Revenue-Accounting-Lead_JR-0111450": "2026-12-27",
+  "wd:workday:/job/India-Mumbai/Adaptive-Planning-Sales-Specialist_JR-0111950-1": "2026-12-27",
+  "wd:workday:/job/India-Mumbai/Enterprise-Account-Executive---Large-Enterprise_JR-0106386": "2026-12-27",
   "wd:workday:/job/India-Mumbai/Principal-Solutions-Consultant---HCM_JR-0112141": "2026-12-20"
  },
  "backlog": {},
@@ -2169,7 +2169,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 189,
+  "gh/coursera": 190,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2414,7 +2414,7 @@
    "facets_day": "2026-12-26"
   },
   "wd/Workday": {
-   "attempt": "2026-12-27T08:00:55.567111+00:00",
+   "attempt": "2026-12-27T17:00:48.009931+00:00",
    "facets": {
     "Location_Country": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2431,10 +2431,10 @@
    },
    "facets_day": "2026-12-23",
    "complete": true,
-   "attempt": "2026-12-27T08:30:38.818905+00:00"
+   "attempt": "2026-12-27T17:00:50.628664+00:00"
   },
   "wd/Intel": {
-   "attempt": "2026-12-27T08:30:54.590531+00:00",
+   "attempt": "2026-12-27T17:01:05.904584+00:00",
    "facets": {
     "locations": [
      "1e4a4eb3adf101f44070f976bf8184cf",
@@ -2783,7 +2783,7 @@
  },
  "stats": {
   "day": "2026-12-27",
-  "runs": 45,
+  "runs": 46,
   "sent": 0
  }
 }
