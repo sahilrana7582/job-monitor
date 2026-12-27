@@ -2169,7 +2169,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 199,
+  "gh/coursera": 200,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2574,7 +2574,7 @@
    "complete": true
   },
   "wd/CrowdStrike": {
-   "attempt": "2026-12-27T10:30:50.031510+00:00",
+   "attempt": "2026-12-27T22:00:55.444103+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2783,7 +2783,7 @@
  },
  "stats": {
   "day": "2026-12-28",
-  "runs": 7,
+  "runs": 8,
   "sent": 0
  }
 }
