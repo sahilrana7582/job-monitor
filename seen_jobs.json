@@ -2169,7 +2169,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 202,
+  "gh/coursera": 203,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2605,7 +2605,7 @@
    "complete": true
   },
   "wd/Broadcom": {
-   "attempt": "2026-12-27T12:00:56.826990+00:00",
+   "attempt": "2026-12-27T23:30:48.501353+00:00",
    "facets": {
     "locations": [
      "2a204116f85f01189cd964af936b70fb",
@@ -2783,7 +2783,7 @@
  },
  "stats": {
   "day": "2026-12-28",
-  "runs": 10,
+  "runs": 11,
   "sent": 0
  }
 }
