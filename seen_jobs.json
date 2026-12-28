@@ -2178,7 +2178,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 240,
+  "gh/coursera": 241,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2225,7 +2225,7 @@
   "sr/unacademy": 0,
   "sr/cars24": 0,
   "as/airwallex": 0,
-  "lv/zeta": 1,
+  "lv/zeta": 0,
   "lv/paytm": 0,
   "sr/Experian": 0,
   "sr/ixigo": 0,
@@ -2423,7 +2423,7 @@
    "facets_day": "2026-12-26"
   },
   "wd/Workday": {
-   "attempt": "2026-12-28T06:00:55.914803+00:00",
+   "attempt": "2026-12-28T18:30:51.784630+00:00",
    "facets": {
     "Location_Country": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2791,8 +2791,8 @@
   }
  },
  "stats": {
-  "day": "2026-12-28",
-  "runs": 48,
-  "sent": 1
+  "day": "2026-12-29",
+  "runs": 1,
+  "sent": 0
  }
 }
