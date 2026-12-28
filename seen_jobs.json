@@ -2210,7 +2210,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 249,
+  "gh/coursera": 250,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2626,7 +2626,7 @@
    "complete": true
   },
   "wd/Motorola Solutions": {
-   "attempt": "2026-12-28T10:30:54.529298+00:00",
+   "attempt": "2026-12-28T23:00:59.033530+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2825,7 +2825,7 @@
  },
  "stats": {
   "day": "2026-12-29",
-  "runs": 9,
+  "runs": 10,
   "sent": 0
  }
 }
