@@ -1789,6 +1789,7 @@
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2711086": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--Software-Engineer-III_R-2732514-1": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--Software-Engineer-III_R-2738258-1": "2026-12-24",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/XMLNAME--IND--Software-Engineer-II_R-2740575-1": "2026-12-28",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/DIRECTOR--CONTACT-CENTER_R-2701354": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2387318": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/Senior-Resolution-Coordinator--Contact-Center_R-2352807": "2026-12-15",
@@ -1804,6 +1805,12 @@
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728569": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728571": "2026-12-27",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728572": "2026-12-27",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728512": "2026-12-28",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728514": "2026-12-28",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728515": "2026-12-28",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728516": "2026-12-28",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728517-1": "2026-12-28",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728527": "2026-12-28",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728537": "2026-12-17",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728539-1": "2026-12-27",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728541": "2026-12-27",
@@ -1858,6 +1865,8 @@
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--SOFTWARE-ENGINEER_R-2719577": "2026-12-22",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--SOFTWARE-ENGINEER_R-2724901-1": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--SOFTWARE-ENGINEER_R-2724909": "2026-12-15",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--SOFTWARE-ENGINEER_R-2740501": "2026-12-28",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--SOFTWARE-ENGINEER_R-2740503": "2026-12-28",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/Senior--Software-Engineer_R-2655406": "2026-12-24",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/Senior--Software-Engineer_R-2663393-1": "2026-12-17",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/Senior--Software-Engineer_R-2697285": "2026-12-15",
@@ -1944,6 +1953,7 @@
   "wd:walmart:/job/IN-TN-CHENNAI-Home-Office-Capita-Land/SOFTWARE-ENGINEER-III--iOS-Engineer-_R-2604865": "2026-12-15",
   "wd:walmart:/job/IN-TN-CHENNAI-Home-Office-Capita-Land/STAFF--DATA-ENGINEER_R-2690211": "2026-12-15",
   "wd:walmart:/job/IN-TN-CHENNAI-Home-Office-Capita-Land/STAFF--SOFTWARE-ENGINEER--Fullstack-_R-2675777": "2026-12-15",
+  "wd:walmart:/job/IN-TN-CHENNAI-Home-Office-Capita-Land/STAFF--SOFTWARE-ENGINEER--Health---Wellness-Engineering_R-2740519": "2026-12-28",
   "wd:walmart:/job/IN-TN-CHENNAI-Home-Office-Capita-Land/STAFF--SOFTWARE-ENGINEER_R-2632796": "2026-12-15",
   "wd:walmart:/job/IN-TN-CHENNAI-Home-Office-Capita-Land/STAFF--SOFTWARE-ENGINEER_R-2694951": "2026-12-15",
   "wd:walmart:/job/IN-TN-CHENNAI-Home-Office-Capita-Land/STAFF--SOFTWARE-ENGINEER_R-2707466": "2026-12-17",
@@ -2178,7 +2188,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 241,
+  "gh/coursera": 242,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2440,10 +2450,10 @@
    },
    "facets_day": "2026-12-23",
    "complete": true,
-   "attempt": "2026-12-28T06:30:41.271857+00:00"
+   "attempt": "2026-12-28T19:00:49.862893+00:00"
   },
   "wd/Intel": {
-   "attempt": "2026-12-28T06:30:54.453018+00:00",
+   "attempt": "2026-12-28T19:01:02.999346+00:00",
    "facets": {
     "locations": [
      "1e4a4eb3adf101f44070f976bf8184cf",
@@ -2792,7 +2802,7 @@
  },
  "stats": {
   "day": "2026-12-29",
-  "runs": 1,
+  "runs": 2,
   "sent": 0
  }
 }
