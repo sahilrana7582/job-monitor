@@ -1691,6 +1691,7 @@
   "wd:visa:/job/IN---Bengaluru-India/Sr-SW-Engineer---3---5-years-of-exp-in-Java--Spring-Boot--Microservices--Angular---React--GenAI-_REF091845W": "2026-12-28",
   "wd:visa:/job/IN---Bengaluru-India/Sr-Software-Engineer---Full-Stack---ServiceNow--React--Nodejs--Python--ITSM--4-6-years-_REF089018W-1": "2026-12-21",
   "wd:visa:/job/IN---Bengaluru-India/Sr-Software-Engineer--3---6-years-of-experience-in-Oracle-EBS--R12-development-_REF083128W": "2026-12-28",
+  "wd:visa:/job/IN---Bengaluru-India/Sr-Software-Engineer--3--years--Golang--Event-Driven-_REF091962W": "2026-12-28",
   "wd:visa:/job/IN---Bengaluru-India/Sr-Systems-Analyst--Semantic-Data-Modeling--Databricks---dbt--Data-Governance--Financial-Analysis---6-9-years-_REF091617W": "2026-12-28",
   "wd:visa:/job/IN---Bengaluru-India/Sr-Systems-Analyst_REF088843W": "2026-12-21",
   "wd:visa:/job/IN---Bengaluru-India/Staff-Data-Engineer_REF089058W": "2026-12-27",
@@ -2151,27 +2152,7 @@
   "wd:workday:/job/India-Mumbai/Enterprise-Account-Executive---Large-Enterprise_JR-0106386": "2026-12-27",
   "wd:workday:/job/India-Mumbai/Principal-Solutions-Consultant---HCM_JR-0112141": "2026-12-20"
  },
- "backlog": {
-  "wd:visa:/job/IN---Bengaluru-India/Sr-Software-Engineer--3--years--Golang--Event-Driven-_REF091962W": {
-   "id": "wd:visa:/job/IN---Bengaluru-India/Sr-Software-Engineer--3--years--Golang--Event-Driven-_REF091962W",
-   "company": "Visa",
-   "title": "Sr. Software Engineer (3+ years, Golang, Event Driven)",
-   "location": "IN - Bengaluru, India",
-   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Software-Engineer--3--years--Golang--Event-Driven-_REF091962W",
-   "date": "2026-12-28",
-   "india": true,
-   "meta": [
-    "wd",
-    "visa.wd5.myworkdayjobs.com",
-    "visa",
-    "Visa",
-    "/job/IN---Bengaluru-India/Sr-Software-Engineer--3--years--Golang--Event-Driven-_REF091962W"
-   ],
-   "family": "Go",
-   "needs_stack": false,
-   "added": "2026-12-28"
-  }
- },
+ "backlog": {},
  "queue": [],
  "retries": {},
  "fail_counts": {
@@ -2195,7 +2176,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 228,
+  "gh/coursera": 229,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2664,7 +2645,7 @@
    "facets_day": "2026-12-26"
   },
   "wd/HPE": {
-   "attempt": "2026-12-28T00:30:49.779907+00:00",
+   "attempt": "2026-12-28T12:30:52.783069+00:00",
    "facets": {
     "locations": [
      "e69f9781661b102191993ababeaeab7e",
@@ -2809,7 +2790,7 @@
  },
  "stats": {
   "day": "2026-12-28",
-  "runs": 36,
-  "sent": 0
+  "runs": 37,
+  "sent": 1
  }
 }
