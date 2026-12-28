@@ -1196,17 +1196,17 @@
   "wd:salesforce:/job/India---Bangalore/Director---Technical-Consulting----Salesforce-Financial-Services-Cloud--_JR343709-1": "2026-12-15",
   "wd:salesforce:/job/India---Bangalore/Director--Strategy---Programs_JR368053": "2026-12-17",
   "wd:salesforce:/job/India---Bangalore/Director--Technical-Consulting---FSC-Cloud-and--Financial-Services_JR371259": "2026-12-15",
-  "wd:salesforce:/job/India---Bangalore/Director--Technical-Consulting--AI---Data_JR372173": "2026-12-20",
+  "wd:salesforce:/job/India---Bangalore/Director--Technical-Consulting--AI---Data_JR372173": "2026-12-28",
   "wd:salesforce:/job/India---Bangalore/Director--Technical-Consulting--Salesforce-Field-Service-Data-Cloud-_JR356454": "2026-12-15",
   "wd:salesforce:/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314": "2026-12-27",
-  "wd:salesforce:/job/India---Bangalore/Manager--Technical-Consulting--Slack_JR363642": "2026-12-15",
+  "wd:salesforce:/job/India---Bangalore/Manager--Technical-Consulting--Slack_JR363642": "2026-12-28",
   "wd:salesforce:/job/India---Bangalore/Manager--Technical-Consulting_JR359325": "2026-12-15",
   "wd:salesforce:/job/India---Bangalore/Manager-Senior-Manager---Technical-Consulting--Revenue-Cloud-Comms-Cloud-exp-_JR372187": "2026-12-28",
   "wd:salesforce:/job/India---Bangalore/Manager-Technical-Consulting--Salesforce-Financial-Services-_JR372339": "2026-12-28",
   "wd:salesforce:/job/India---Bangalore/Named-Account-Executive---Automotive-Industry_JR371839": "2026-12-28",
   "wd:salesforce:/job/India---Bangalore/Principal-Member-of-Technical-Staff--PMTS----Core-Metadata-Platform--Informatica-CDGC-_JR339999": "2026-12-23",
   "wd:salesforce:/job/India---Bangalore/Salesforce-DevOps---Technical-Architect_JR353962": "2026-12-15",
-  "wd:salesforce:/job/India---Bangalore/Salesforce-Health-Cloud---Manager---Senior-Manager_JR372194": "2026-12-18",
+  "wd:salesforce:/job/India---Bangalore/Salesforce-Health-Cloud---Manager---Senior-Manager_JR372194": "2026-12-28",
   "wd:salesforce:/job/India---Bangalore/Salesforce-Platform-Security-Architect---Security-Hub_JR372343-1": "2026-12-15",
   "wd:salesforce:/job/India---Bangalore/Salesforce-Senior-Technical-Consultant--SF-B2B-Commerce-Cloud-exp-mandatory-_JR368748": "2026-12-15",
   "wd:salesforce:/job/India---Bangalore/Salesforce-Technical-Architect----Life-Sciences-Industry-exp-mandate-_JR336963": "2026-12-15",
@@ -1214,7 +1214,7 @@
   "wd:salesforce:/job/India---Bangalore/Salesforce-Technical-Architect--Consumer-goods--REX-or-TPM-or-CG-Cloud-exp-mandatory-_JR327810": "2026-12-22",
   "wd:salesforce:/job/India---Bangalore/Salesforce-Technical-Architect--FSC-Cloud-exp-mandatory-_JR372183": "2026-12-28",
   "wd:salesforce:/job/India---Bangalore/Salesforce-Technical-Architect--Revenue-Cloud-Or-Salesforce-CPQ-_JR327393": "2026-12-15",
-  "wd:salesforce:/job/India---Bangalore/Senior-Manager--Technical-Consulting---Claudeforce---AIForce_JR372345-1": "2026-12-18",
+  "wd:salesforce:/job/India---Bangalore/Senior-Manager--Technical-Consulting---Claudeforce---AIForce_JR372345-1": "2026-12-28",
   "wd:salesforce:/job/India---Bangalore/Senior-Manager--Technical-Consulting--Telecom-Comms-domain--Salesforce-Technical-Architect-exp-mandatory-_JR359305": "2026-12-15",
   "wd:salesforce:/job/India---Bangalore/Senior-Manager--Workplace-Events_JR372353": "2026-12-18",
   "wd:salesforce:/job/India---Bangalore/Senior-Salesforce-Developer-Consultant--Health-Cloud-_JR370474": "2026-12-15",
@@ -1273,6 +1273,7 @@
   "wd:salesforce:/job/India---Hyderabad/Salesforce-Technical-Architect_JR369742": "2026-12-22",
   "wd:salesforce:/job/India---Hyderabad/Salesforce-Technical-Consultant---Life-Sciences_JR358505": "2026-12-15",
   "wd:salesforce:/job/India---Hyderabad/Salesforce-Technical-Manager_JR334118": "2026-12-15",
+  "wd:salesforce:/job/India---Hyderabad/Security-Solution-Product-Manager--Office-of-the-CISO_JR368736": "2026-12-28",
   "wd:salesforce:/job/India---Hyderabad/Senior-Manager--Technical-Consulting---Consumer-goods_JR371760": "2026-12-21",
   "wd:salesforce:/job/India---Hyderabad/Senior-Salesforce-Developer--SMTS_JR373781": "2026-12-26",
   "wd:salesforce:/job/India---Hyderabad/Senior-Salesforce-Project-Manager--Salesforce-Implementation-Experience-Mandatory-_JR355896": "2026-12-28",
@@ -2177,7 +2178,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 239,
+  "gh/coursera": 240,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2224,7 +2225,7 @@
   "sr/unacademy": 0,
   "sr/cars24": 0,
   "as/airwallex": 0,
-  "lv/zeta": 0,
+  "lv/zeta": 1,
   "lv/paytm": 0,
   "sr/Experian": 0,
   "sr/ixigo": 0,
@@ -2407,10 +2408,10 @@
    },
    "facets_day": "2026-12-23",
    "complete": true,
-   "attempt": "2026-12-28T05:30:52.971997+00:00"
+   "attempt": "2026-12-28T18:01:05.776137+00:00"
   },
   "wd/Mastercard": {
-   "attempt": "2026-12-28T05:31:06.099875+00:00",
+   "attempt": "2026-12-28T18:01:19.955477+00:00",
    "facets": {
     "locations": [
      "8eab563831bf10acb97b7fba5feff76e",
@@ -2791,7 +2792,7 @@
  },
  "stats": {
   "day": "2026-12-28",
-  "runs": 47,
+  "runs": 48,
   "sent": 1
  }
 }
