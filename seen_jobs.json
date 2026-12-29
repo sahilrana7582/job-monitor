@@ -2211,7 +2211,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 259,
+  "gh/coursera": 260,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2259,7 +2259,7 @@
   "sr/cars24": 0,
   "as/airwallex": 0,
   "lv/zeta": 0,
-  "lv/paytm": 0,
+  "lv/paytm": 1,
   "sr/Experian": 0,
   "sr/ixigo": 0,
   "sr/wise": 0,
@@ -2783,7 +2783,7 @@
    "complete": true
   },
   "wd/Fidelity": {
-   "attempt": "2026-12-28T15:30:52.948008+00:00",
+   "attempt": "2026-12-29T04:00:57.395675+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2826,7 +2826,7 @@
  },
  "stats": {
   "day": "2026-12-29",
-  "runs": 19,
+  "runs": 20,
   "sent": 0
  }
 }
