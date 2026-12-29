@@ -1397,6 +1397,7 @@
   "wd:sprinklr:/job/India---Karnataka---Bangalore/Sr-Implementation-Consultant_111806-JOB-1": "2026-12-29",
   "wd:sprinklr:/job/India---Karnataka---Bangalore/Sr-Managed-Services-Consultant--AMER-shift-_113091-JOB": "2026-12-29",
   "wd:statestreet:/job/Bangalore-India/AML-KYC-MI---Technology-Officer---Manager_R-800018": "2026-12-17",
+  "wd:statestreet:/job/Bangalore-India/Access-Management---Vice-President_R-797754": "2026-12-29",
   "wd:statestreet:/job/Bangalore-India/Alpha-Business-PMO---Manager_R-802420": "2026-12-17",
   "wd:statestreet:/job/Bangalore-India/Alpha-Business-PMO---Team-Lead_R-802448": "2026-12-17",
   "wd:statestreet:/job/Bangalore-India/Business-Risk-Management---Central-Testing---Emerging-Lead_R-800790": "2026-12-29",
@@ -1429,6 +1430,7 @@
   "wd:statestreet:/job/Bangalore-India/Investments-Support-Analyst---SME-IC_R-802549": "2026-12-26",
   "wd:statestreet:/job/Bangalore-India/Job-Posting-Title-Anti-Money-Laundering---Manager_R-800020": "2026-12-17",
   "wd:statestreet:/job/Bangalore-India/Lead-Scrum-Master---Project-Manager--Global-Markets-Technology----Assistant-Vice-President_R-802066": "2026-12-17",
+  "wd:statestreet:/job/Bangalore-India/Middle-Office---Assistant-Vice-President_R-797689": "2026-12-29",
   "wd:statestreet:/job/Bangalore-India/Middle-Office---Assistant-Vice-President_R-802329": "2026-12-17",
   "wd:statestreet:/job/Bangalore-India/Product-Development-Data-Analyst-and-Client-Reporting-Specialist--Assistant-Vice-President_R-800570-1": "2026-12-26",
   "wd:statestreet:/job/Bangalore-India/QA-Automation---Manager_R-799770-1": "2026-12-29",
@@ -1485,6 +1487,7 @@
   "wd:statestreet:/job/Hyderabad-India/Lead-Product-Owner--Business-Data-Analyst----Manager_R-802121": "2026-12-17",
   "wd:statestreet:/job/Hyderabad-India/Middle-Office---Officer_R-801872": "2026-12-29",
   "wd:statestreet:/job/Hyderabad-India/Middle-Office---Officer_R-802314": "2026-12-17",
+  "wd:statestreet:/job/Hyderabad-India/Oracle-ERP-Consultant---Senior-Associate_R-792865": "2026-12-29",
   "wd:statestreet:/job/Hyderabad-India/Platform-Engineering-Middleware-Web-SRE---Assistant-Vice-President_R-801095": "2026-12-17",
   "wd:statestreet:/job/Hyderabad-India/Primary-Systems-Analyst--Officer_R-801499": "2026-12-29",
   "wd:statestreet:/job/Hyderabad-India/Principal-Engineer---Knowledge--Data---RAG-Engineering--Assistant-Vice-President_R-800062": "2026-12-17",
@@ -2221,7 +2224,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 276,
+  "gh/coursera": 277,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2671,7 +2674,7 @@
    "facets_day": "2026-12-26"
   },
   "wd/State Street": {
-   "attempt": "2026-12-29T00:30:42.119488+00:00",
+   "attempt": "2026-12-29T12:30:55.899899+00:00",
    "facets": {
     "locations": [
      "8c182d98fcf801cd1491982e1244be61",
@@ -2691,7 +2694,7 @@
    "facets_day": "2026-12-26"
   },
   "wd/HPE": {
-   "attempt": "2026-12-29T00:30:55.269593+00:00",
+   "attempt": "2026-12-29T12:31:09.021526+00:00",
    "facets": {
     "locations": [
      "e69f9781661b102191993ababeaeab7e",
@@ -2836,7 +2839,7 @@
  },
  "stats": {
   "day": "2026-12-29",
-  "runs": 36,
+  "runs": 37,
   "sent": 1
  }
 }
