@@ -619,8 +619,13 @@
   "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Principal-Engineer---Agentic-Engineering_J00178117-1": "2026-12-20",
   "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer---Career_J00179311": "2026-12-29",
   "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer---Intermediate_J00180161-1": "2026-12-20",
+  "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-II_J00179308-1": "2026-12-29",
   "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-II_J00179309-1": "2026-12-20",
   "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-II_J00180147": "2026-12-20",
+  "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-II_J00180775-1": "2026-12-29",
+  "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-II_J00180776-1": "2026-12-29",
+  "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-I_J00180778-1": "2026-12-29",
+  "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-I_J00180782-1": "2026-12-29",
   "wd:fmr:/job/Bangalore-Karnataka/Director---Legal---Company-Secretary_2134248": "2026-12-27",
   "wd:fmr:/job/Bangalore-Karnataka/Director--Engineering---QRIT_2137919-4": "2026-12-27",
   "wd:fmr:/job/Bangalore-Karnataka/Equity-Portfolio-Analyst---Equity-Research_2138655": "2026-12-27",
@@ -1850,6 +1855,10 @@
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728548": "2026-12-22",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728551": "2026-12-22",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728556-1": "2026-12-24",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2747683": "2026-12-29",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2747684": "2026-12-29",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2747686": "2026-12-29",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2747689": "2026-12-29",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--TEAM-LEADER--CONTACT-CENTER_R-2711108": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/Analyst-II--Technology-Operations_R-2712670-1": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-PTPP1/DISTINGUISHED--SOFTWARE-ENGINEER---WFS-ICC-Atlas-Platform_R-2658131": "2026-12-15",
@@ -2204,103 +2213,7 @@
   "wd:workday:/job/India-Mumbai/Enterprise-Account-Executive---Large-Enterprise_JR-0106386": "2026-12-27",
   "wd:workday:/job/India-Mumbai/Principal-Solutions-Consultant---HCM_JR-0112141": "2026-12-20"
  },
- "backlog": {
-  "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-I_J00180782-1": {
-   "id": "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-I_J00180782-1",
-   "company": "Equifax",
-   "title": "Software Engineer I",
-   "location": "IND-Trivandrum-Equifax Analytics-PEC",
-   "url": "https://equifax.wd5.myworkdayjobs.com/External/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-I_J00180782-1",
-   "date": "2026-12-29",
-   "india": true,
-   "meta": [
-    "wd",
-    "equifax.wd5.myworkdayjobs.com",
-    "equifax",
-    "External",
-    "/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-I_J00180782-1"
-   ],
-   "family": "Software Engineer",
-   "needs_stack": true,
-   "added": "2026-12-29"
-  },
-  "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-II_J00180776-1": {
-   "id": "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-II_J00180776-1",
-   "company": "Equifax",
-   "title": "Software Engineer II",
-   "location": "IND-Trivandrum-Equifax Analytics-PEC",
-   "url": "https://equifax.wd5.myworkdayjobs.com/External/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-II_J00180776-1",
-   "date": "2026-12-29",
-   "india": true,
-   "meta": [
-    "wd",
-    "equifax.wd5.myworkdayjobs.com",
-    "equifax",
-    "External",
-    "/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-II_J00180776-1"
-   ],
-   "family": "Software Engineer",
-   "needs_stack": true,
-   "added": "2026-12-29"
-  },
-  "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-II_J00180775-1": {
-   "id": "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-II_J00180775-1",
-   "company": "Equifax",
-   "title": "Software Engineer II",
-   "location": "IND-Trivandrum-Equifax Analytics-PEC",
-   "url": "https://equifax.wd5.myworkdayjobs.com/External/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-II_J00180775-1",
-   "date": "2026-12-29",
-   "india": true,
-   "meta": [
-    "wd",
-    "equifax.wd5.myworkdayjobs.com",
-    "equifax",
-    "External",
-    "/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-II_J00180775-1"
-   ],
-   "family": "Software Engineer",
-   "needs_stack": true,
-   "added": "2026-12-29"
-  },
-  "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-I_J00180778-1": {
-   "id": "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-I_J00180778-1",
-   "company": "Equifax",
-   "title": "Software Engineer I",
-   "location": "IND-Trivandrum-Equifax Analytics-PEC",
-   "url": "https://equifax.wd5.myworkdayjobs.com/External/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-I_J00180778-1",
-   "date": "2026-12-29",
-   "india": true,
-   "meta": [
-    "wd",
-    "equifax.wd5.myworkdayjobs.com",
-    "equifax",
-    "External",
-    "/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-I_J00180778-1"
-   ],
-   "family": "Software Engineer",
-   "needs_stack": true,
-   "added": "2026-12-29"
-  },
-  "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-II_J00179308-1": {
-   "id": "wd:equifax:/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-II_J00179308-1",
-   "company": "Equifax",
-   "title": "Software Engineer II",
-   "location": "2 Locations",
-   "url": "https://equifax.wd5.myworkdayjobs.com/External/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-II_J00179308-1",
-   "date": "2026-12-29",
-   "india": true,
-   "meta": [
-    "wd",
-    "equifax.wd5.myworkdayjobs.com",
-    "equifax",
-    "External",
-    "/job/IND-Trivandrum-Equifax-Analytics-PEC/Software-Engineer-II_J00179308-1"
-   ],
-   "family": "Software Engineer",
-   "needs_stack": true,
-   "added": "2026-12-29"
-  }
- },
+ "backlog": {},
  "queue": [],
  "retries": {},
  "fail_counts": {
@@ -2324,7 +2237,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 289,
+  "gh/coursera": 290,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2586,10 +2499,10 @@
    },
    "facets_day": "2026-12-23",
    "complete": true,
-   "attempt": "2026-12-29T07:00:47.726992+00:00"
+   "attempt": "2026-12-29T19:01:02.991290+00:00"
   },
   "wd/Intel": {
-   "attempt": "2026-12-29T07:01:00.836090+00:00",
+   "attempt": "2026-12-29T19:01:16.127815+00:00",
    "facets": {
     "locations": [
      "1e4a4eb3adf101f44070f976bf8184cf",
@@ -2939,7 +2852,7 @@
  },
  "stats": {
   "day": "2026-12-30",
-  "runs": 1,
-  "sent": 0
+  "runs": 2,
+  "sent": 2
  }
 }
