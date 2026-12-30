@@ -1793,7 +1793,7 @@
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--PRINCIPAL--SOFTWARE-ENGINEER_R-2370470": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--PRINCIPAL--SOFTWARE-ENGINEER_R-2727238": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--SENIOR--SOFTWARE-ENGINEER_R-2655375-1": "2026-12-20",
-  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--SENIOR--SOFTWARE-ENGINEER_R-2736153": "2026-12-29",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--SENIOR--SOFTWARE-ENGINEER_R-2736153": "2026-12-30",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2370464": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2600904-1": "2026-12-17",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--STAFF--SOFTWARE-ENGINEER_R-2614527": "2026-12-15",
@@ -1813,6 +1813,7 @@
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/STAFF--SOFTWARE-ENGINEER_R-2550498": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/STAFF--SOFTWARE-ENGINEER_R-2569444": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/STAFF--SOFTWARE-ENGINEER_R-2656777": "2026-12-15",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/STAFF--SOFTWARE-ENGINEER_R-2679386": "2026-12-30",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/STAFF--SOFTWARE-ENGINEER_R-2707446": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/SYSTEMS-AND-INFRASTRUCTURE-ENGINEER-III--INFORMATION-SECURITY_R-2690210": "2026-12-15",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-Building-11/Senior-Intrusion-Analyst_R-2705250": "2026-12-15",
@@ -1870,6 +1871,7 @@
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728548": "2026-12-22",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728551": "2026-12-22",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2728556-1": "2026-12-24",
+  "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2747679": "2026-12-30",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2747683": "2026-12-29",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2747684": "2026-12-29",
   "wd:walmart:/job/IN-KA-BANGALORE-Home-Office-CUMULUS/XMLNAME--IND--SENIOR-RESOLUTION-COORDINATOR--CONTACT-CENTER_R-2747686": "2026-12-30",
@@ -2025,6 +2027,7 @@
   "wd:walmart:/job/IN-TN-CHENNAI-Home-Office-Capita-Land/Staff--Software-Engineer_R-2697257": "2026-12-15",
   "wd:walmart:/job/IN-TN-CHENNAI-Home-Office-Capita-Land/Staff--Software-Engineer_R-2697259": "2026-12-15",
   "wd:walmart:/job/IN-TN-CHENNAI-Home-Office-Capita-Land/Staff--Software-Engineer_R-2716700": "2026-12-30",
+  "wd:walmart:/job/IN-TN-CHENNAI-Home-Office-Capita-Land/Staff--Software-Engineer_R-2716701-1": "2026-12-30",
   "wd:walmart:/job/IN-TN-CHENNAI-Home-Office-Capita-Land/Systems-and-Infrastructure-Engineer-III_R-2706380": "2026-12-15",
   "wd:walmart:/job/IN-TN-CHENNAI-Home-Office-Capita-Land/XMLNAME--IND--PRINCIPAL--SOFTWARE-ENGINEER_R-2715252": "2026-12-15",
   "wd:walmart:/job/IN-TN-CHENNAI-Home-Office-Capita-Land/XMLNAME--IND--SENIOR--SOFTWARE-ENGINEER_R-2707494": "2026-12-15",
@@ -2252,7 +2255,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 337,
+  "gh/coursera": 338,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2514,10 +2517,10 @@
    },
    "facets_day": "2026-12-23",
    "complete": true,
-   "attempt": "2026-12-30T07:00:45.750229+00:00"
+   "attempt": "2026-12-30T19:00:46.967393+00:00"
   },
   "wd/Intel": {
-   "attempt": "2026-12-30T07:00:50.034141+00:00",
+   "attempt": "2026-12-30T19:01:00.037068+00:00",
    "facets": {
     "locations": [
      "1e4a4eb3adf101f44070f976bf8184cf",
@@ -2873,7 +2876,7 @@
  },
  "stats": {
   "day": "2026-12-31",
-  "runs": 1,
+  "runs": 2,
   "sent": 0
  }
 }
