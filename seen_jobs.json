@@ -2252,7 +2252,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 325,
+  "gh/coursera": 326,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2777,7 +2777,7 @@
    "complete": true
   },
   "wd/TransUnion": {
-   "attempt": "2026-12-30T01:31:07.165154+00:00",
+   "attempt": "2026-12-30T13:00:56.360054+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2867,7 +2867,7 @@
  },
  "stats": {
   "day": "2026-12-30",
-  "runs": 37,
+  "runs": 38,
   "sent": 3
  }
 }
