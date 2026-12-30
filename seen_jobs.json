@@ -1213,6 +1213,7 @@
   "wd:paypal:/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139725": "2026-12-27",
   "wd:paypal:/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139726-1": "2026-12-30",
   "wd:paypal:/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139727-1": "2026-12-27",
+  "wd:paypal:/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139729": "2026-12-30",
   "wd:paypal:/job/Chennai-Tamil-Nadu-India/Sr-Staff-Software-Engineer_R0138916-1": "2026-12-19",
   "wd:paypal:/job/Chennai-Tamil-Nadu-India/Staff-Data-Scientist_R0138621": "2026-12-30",
   "wd:paypal:/job/Chennai-Tamil-Nadu-India/Staff-Machine-Learning-Engineer_R0139559-1": "2026-12-30",
@@ -2222,27 +2223,7 @@
   "wd:workday:/job/India-Mumbai/Enterprise-Account-Executive---Large-Enterprise_JR-0106386": "2026-12-27",
   "wd:workday:/job/India-Mumbai/Principal-Solutions-Consultant---HCM_JR-0112141": "2026-12-20"
  },
- "backlog": {
-  "wd:paypal:/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139729": {
-   "id": "wd:paypal:/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139729",
-   "company": "PayPal",
-   "title": "Sr Software Engineer",
-   "location": "Chennai, Tamil Nadu, India",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139729",
-   "date": "2026-12-29",
-   "india": true,
-   "meta": [
-    "wd",
-    "paypal.wd1.myworkdayjobs.com",
-    "paypal",
-    "jobs",
-    "/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139729"
-   ],
-   "family": "Software Engineer",
-   "needs_stack": true,
-   "added": "2026-12-30"
-  }
- },
+ "backlog": {},
  "queue": [],
  "retries": {},
  "fail_counts": {
@@ -2266,7 +2247,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 314,
+  "gh/coursera": 315,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2561,7 +2542,7 @@
    "facets_day": "2026-12-27"
   },
   "wd/Target": {
-   "attempt": "2026-12-29T20:01:12.894144+00:00",
+   "attempt": "2026-12-30T07:30:58.221340+00:00",
    "facets": {
     "locations": [
      "daccab9f1d2501dacfb791d63b57fc1f",
@@ -2881,7 +2862,7 @@
  },
  "stats": {
   "day": "2026-12-30",
-  "runs": 26,
-  "sent": 2
+  "runs": 27,
+  "sent": 3
  }
 }
