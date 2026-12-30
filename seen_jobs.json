@@ -2241,7 +2241,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 308,
+  "gh/coursera": 309,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2289,7 +2289,7 @@
   "sr/cars24": 0,
   "as/airwallex": 0,
   "lv/zeta": 0,
-  "lv/paytm": 1,
+  "lv/paytm": 0,
   "sr/Experian": 0,
   "sr/ixigo": 0,
   "sr/wise": 0,
@@ -2835,7 +2835,7 @@
    "complete": true
   },
   "wd/Sprinklr": {
-   "attempt": "2026-12-29T16:31:10.934979+00:00",
+   "attempt": "2026-12-30T04:30:58.398307+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2856,7 +2856,7 @@
  },
  "stats": {
   "day": "2026-12-30",
-  "runs": 20,
+  "runs": 21,
   "sent": 2
  }
 }
