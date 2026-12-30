@@ -755,6 +755,7 @@
   "wd:jiostar:/job/Bengaluru---EGL/Assistant-Manager---Entertainment-Client-Strategy-and-Solutions--Digital_JR12667": "2026-12-21",
   "wd:jiostar:/job/Bengaluru---EGL/Associate-Director---Content-Strategy-and-Analytics--Digital_JR12622": "2026-12-30",
   "wd:jiostar:/job/Bengaluru---EGL/Associate-Director---Entertainment--Digital-Agency-Partnerships_JR11893": "2026-12-30",
+  "wd:jiostar:/job/Bengaluru---EGL/Associate-Director---Growth--Digital_JR12742": "2026-12-30",
   "wd:jiostar:/job/Bengaluru---EGL/Manager---Entertainment-Ad-Sales--Digital_JR12708": "2026-12-30",
   "wd:jiostar:/job/Bengaluru---EGL/Senior-Director---Entertainment-Ad-Sales--Telugu_JR12500": "2026-12-15",
   "wd:jiostar:/job/Bengaluru---EGL/Senior-Executive---Entertainment-Ad-Sales--Malayalam_JR12706-1": "2026-12-30",
@@ -798,6 +799,7 @@
   "wd:jiostar:/job/Bengaluru/Manager---GTM---Revenue-Growth--Commerce_JR12753": "2026-12-30",
   "wd:jiostar:/job/Bengaluru/Staff-Software-Development-Engineer--Backend----Viewer-Experience_JR10189": "2026-12-18",
   "wd:jiostar:/job/Bengaluru/Visionscaper--Evergreen-_JR12542": "2026-12-18",
+  "wd:jiostar:/job/Chennai---Kochar-Jade/Manager---Entertainment-PRS--Tamil-GEC_JR11931": "2026-12-30",
   "wd:jiostar:/job/Gurugram---HQ-27/Assistant-Manager---Ad-Sales--Sports_JR12711-1": "2026-12-30",
   "wd:jiostar:/job/Gurugram---Star-Center/Assistant-Manager---Entertainment-Ad-Sales--HGEC-Pay_JR12159": "2026-12-25",
   "wd:jiostar:/job/Gurugram---Star-Center/Assistant-Manager---Entertainment-Ad-Sales--Hindi-Movies-01_JR12675-1": "2026-12-28",
@@ -810,6 +812,7 @@
   "wd:jiostar:/job/Mumbai---OUC/Assistant-Manager---Analytics_JR12735": "2026-12-28",
   "wd:jiostar:/job/Mumbai---OUC/Assistant-Manager---Creative-Communication--Copy---English-Cluster_JR12654": "2026-12-19",
   "wd:jiostar:/job/Mumbai---OUC/Assistant-Manager---Marketing--Sports_JR12770": "2026-12-22",
+  "wd:jiostar:/job/Mumbai---OUC/Associate-Director---Business-Strategy-and-Operations_JR12789": "2026-12-30",
   "wd:jiostar:/job/Mumbai---OUC/Associate-Director---Consumer-Marketing--Digital_JR12772-1": "2026-12-30",
   "wd:jiostar:/job/Mumbai---OUC/Associate-Director---Content-Investment---ROI-Insights_JR10089": "2026-12-30",
   "wd:jiostar:/job/Mumbai---OUC/Associate-Director---Editorial--Sports_JR12768": "2026-12-30",
@@ -2258,7 +2261,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 342,
+  "gh/coursera": 343,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2602,10 +2605,10 @@
     ]
    },
    "facets_day": "2026-12-23",
-   "attempt": "2026-12-30T08:30:43.613389+00:00"
+   "attempt": "2026-12-30T21:30:42.996778+00:00"
   },
   "wd/Sabre": {
-   "attempt": "2026-12-30T08:30:56.723911+00:00",
+   "attempt": "2026-12-30T21:30:56.225074+00:00",
    "facets": {
     "locations": [
      "3f7b85291400100e37ff01c169ce0000"
@@ -2879,7 +2882,7 @@
  },
  "stats": {
   "day": "2026-12-31",
-  "runs": 6,
+  "runs": 7,
   "sent": 0
  }
 }
