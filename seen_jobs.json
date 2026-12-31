@@ -2297,7 +2297,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 352,
+  "gh/coursera": 353,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2845,7 +2845,7 @@
    "complete": true
   },
   "wd/LSEG": {
-   "attempt": "2026-12-30T14:00:59.832838+00:00",
+   "attempt": "2026-12-31T02:30:55.496718+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2918,7 +2918,7 @@
  },
  "stats": {
   "day": "2026-12-31",
-  "runs": 16,
+  "runs": 17,
   "sent": 0
  }
 }
