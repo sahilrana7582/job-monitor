@@ -2278,7 +2278,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 365,
+  "gh/coursera": 366,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2584,7 +2584,7 @@
    "facets_day": "2026-12-26"
   },
   "wd/Cisco": {
-   "attempt": "2026-12-30T21:00:58.621555+00:00",
+   "attempt": "2026-12-31T09:01:10.866700+00:00",
    "facets": {
     "locations": [
      "0696c83bbe641001f4f0800dae0d0000",
@@ -2899,7 +2899,7 @@
  },
  "stats": {
   "day": "2026-12-31",
-  "runs": 29,
+  "runs": 30,
   "sent": 0
  }
 }
