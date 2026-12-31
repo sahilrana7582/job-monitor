@@ -2298,7 +2298,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 372,
+  "gh/coursera": 373,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2813,7 +2813,7 @@
    "facets_day": "2026-12-21"
   },
   "wd/Equifax": {
-   "attempt": "2026-12-31T01:00:59.040818+00:00",
+   "attempt": "2026-12-31T12:30:46.686260+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2919,7 +2919,7 @@
  },
  "stats": {
   "day": "2026-12-31",
-  "runs": 36,
+  "runs": 37,
   "sent": 0
  }
 }
