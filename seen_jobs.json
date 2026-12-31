@@ -2298,7 +2298,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 376,
+  "gh/coursera": 377,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2864,7 +2864,7 @@
    "facets_day": "2026-12-25"
   },
   "wd/Broadridge": {
-   "attempt": "2026-12-31T03:30:48.559505+00:00",
+   "attempt": "2026-12-31T14:30:50.187224+00:00",
    "facets": {
     "locations": [
      "ca5f893b912e1027bd691f5cead50f69",
@@ -2919,7 +2919,7 @@
  },
  "stats": {
   "day": "2026-12-31",
-  "runs": 40,
+  "runs": 41,
   "sent": 0
  }
 }
