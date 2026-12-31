@@ -2298,7 +2298,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 379,
+  "gh/coursera": 380,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2914,12 +2914,12 @@
     ]
    },
    "facets_day": "2026-12-25",
-   "attempt": "2026-12-31T04:30:58.132508+00:00"
+   "attempt": "2026-12-31T16:01:19.149625+00:00"
   }
  },
  "stats": {
   "day": "2026-12-31",
-  "runs": 43,
+  "runs": 44,
   "sent": 0
  }
 }
