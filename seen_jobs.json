@@ -2302,7 +2302,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 386,
+  "gh/coursera": 387,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2646,10 +2646,10 @@
     ]
    },
    "facets_day": "2026-12-31",
-   "attempt": "2026-12-31T09:30:44.016997+00:00"
+   "attempt": "2026-12-31T19:30:43.949760+00:00"
   },
   "wd/Sabre": {
-   "attempt": "2026-12-31T09:30:57.420751+00:00",
+   "attempt": "2026-12-31T19:30:45.698311+00:00",
    "facets": {
     "locations": [
      "3f7b85291400100e37ff01c169ce0000"
@@ -2667,10 +2667,10 @@
    },
    "facets_day": "2026-12-31",
    "complete": true,
-   "attempt": "2026-12-31T09:31:01.055424+00:00"
+   "attempt": "2026-12-31T19:30:47.494507+00:00"
   },
   "wd/Vertex": {
-   "attempt": "2026-12-31T09:31:14.224850+00:00",
+   "attempt": "2026-12-31T19:31:00.724776+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2923,7 +2923,7 @@
  },
  "stats": {
   "day": "2027-01-01",
-  "runs": 2,
+  "runs": 3,
   "sent": 3
  }
 }
