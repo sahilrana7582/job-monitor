@@ -1670,13 +1670,13 @@
   "wd:thomsonreuters:/job/India-Hyderabad-Telangana/Staff-Software-Engineer-I_JREQ201904": "2026-12-26",
   "wd:thomsonreuters:/job/United-Kingdom-London/Senior-Product-Manager--CRM---GTM-Systems_JREQ206478-1": "2026-12-31",
   "wd:thomsonreuters:/job/United-States-of-America-Eagan-Minnesota/Lead-Applied-Scientist_JREQ198519-1": "2026-12-21",
-  "wd:transunion:/job/Hyderabad/Lead-AI-Platform-Engineer--Python--Cloud---GenAI-_19042808": "2026-12-27",
-  "wd:transunion:/job/Mumbai---One-World-Center/AVP-Business-Development---Commercial_19042615": "2026-12-27",
-  "wd:transunion:/job/Mumbai---One-World-Center/Consumer-Interactive-Market-Development-Sr-Advisor--INTL_19042536": "2026-12-27",
+  "wd:transunion:/job/Hyderabad/Lead-AI-Platform-Engineer--Python--Cloud---GenAI-_19042808": "2026-12-31",
+  "wd:transunion:/job/Mumbai---One-World-Center/AVP-Business-Development---Commercial_19042615": "2026-12-31",
+  "wd:transunion:/job/Mumbai---One-World-Center/Consumer-Interactive-Market-Development-Sr-Advisor--INTL_19042536": "2026-12-31",
   "wd:transunion:/job/Mumbai---One-World-Center/DVP---Application-Support_19043536-1": "2026-12-27",
   "wd:transunion:/job/Mumbai---One-World-Center/Sr-Manager---DSA--IT-_19043535-1": "2026-12-27",
-  "wd:transunion:/job/Pune/Lead-Developer---React_19042729": "2026-12-27",
-  "wd:transunion:/job/Pune/Senior-Consultant--FinOps-Strategy--Governance---Value-Realization_19042427": "2026-12-27",
+  "wd:transunion:/job/Pune/Lead-Developer---React_19042729": "2026-12-31",
+  "wd:transunion:/job/Pune/Senior-Consultant--FinOps-Strategy--Governance---Value-Realization_19042427": "2026-12-31",
   "wd:vertexinc:/job/Hyderabad-India/AI-Platform-Developer_JR102795-1": "2026-12-30",
   "wd:vertexinc:/job/Hyderabad-India/Commercial-Data-Architect_JR102794-1": "2026-12-30",
   "wd:vertexinc:/job/Hyderabad-India/Cross-Enterprise-Team-Lead---Tax-Technology_JR102773-1": "2026-12-30",
@@ -2298,7 +2298,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 373,
+  "gh/coursera": 374,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2823,17 +2823,17 @@
    "complete": true
   },
   "wd/TransUnion": {
-   "attempt": "2026-12-31T01:30:50.251731+00:00",
+   "attempt": "2026-12-31T13:00:50.984574+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
     ]
    },
-   "facets_day": "2026-12-20",
+   "facets_day": "2026-12-31",
    "complete": true
   },
   "wd/BlackRock": {
-   "attempt": "2026-12-31T02:01:00.125483+00:00",
+   "attempt": "2026-12-31T13:01:04.144310+00:00",
    "facets": {
     "locations": [
      "131d7f8fcf9f0108d331d757f750f5cd",
@@ -2919,7 +2919,7 @@
  },
  "stats": {
   "day": "2026-12-31",
-  "runs": 37,
+  "runs": 38,
   "sent": 0
  }
 }
