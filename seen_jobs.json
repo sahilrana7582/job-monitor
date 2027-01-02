@@ -2331,7 +2331,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 458,
+  "gh/coursera": 459,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2407,13 +2407,13 @@
   "wd/Target": 0,
   "wd/Adobe": 0,
   "wd/PayPal": 0,
-  "wd/CrowdStrike": 0,
+  "wd/CrowdStrike": 1,
   "wd/BlackRock": 0,
   "wd/Cisco": 0,
   "wd/Sabre": 0,
   "wd/Equifax": 0,
   "wd/TransUnion": 0,
-  "wd/Motorola Solutions": 0,
+  "wd/Motorola Solutions": 1,
   "wd/Vertex": 0,
   "wd/Thomson Reuters": 0,
   "wd/Fidelity": 0,
@@ -2737,7 +2737,7 @@
    "complete": true
   },
   "wd/CrowdStrike": {
-   "attempt": "2027-01-01T20:30:50.446416+00:00",
+   "attempt": "2027-01-02T07:30:38.385092+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2747,7 +2747,7 @@
    "complete": true
   },
   "wd/Motorola Solutions": {
-   "attempt": "2027-01-01T20:31:03.742231+00:00",
+   "attempt": "2027-01-02T07:30:40.018456+00:00",
    "facets": {
     "locationCountry": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2764,7 +2764,7 @@
     ]
    },
    "facets_day": "2026-12-26",
-   "attempt": "2027-01-01T21:00:54.082326+00:00",
+   "attempt": "2027-01-02T07:30:53.217513+00:00",
    "complete": true
   },
   "wd/Broadcom": {
@@ -2951,7 +2951,7 @@
  },
  "stats": {
   "day": "2027-01-02",
-  "runs": 26,
+  "runs": 27,
   "sent": 0
  }
 }
