@@ -2331,7 +2331,7 @@
   "gh/datadog": 0,
   "gh/newrelic": 0,
   "gh/cleoindia": 0,
-  "gh/coursera": 456,
+  "gh/coursera": 457,
   "gh/databricks": 0,
   "gh/pubmatic": 0,
   "gh/zetaglobal": 0,
@@ -2717,7 +2717,7 @@
    "facets_day": "2026-12-25"
   },
   "wd/Morgan Stanley": {
-   "attempt": "2027-01-01T20:00:52.506525+00:00",
+   "attempt": "2027-01-02T06:30:45.756876+00:00",
    "facets": {
     "Location_Country": [
      "c4f78be1a8f14da0ab49ce1162348a5e"
@@ -2951,7 +2951,7 @@
  },
  "stats": {
   "day": "2027-01-02",
-  "runs": 24,
+  "runs": 25,
   "sent": 0
  }
 }
